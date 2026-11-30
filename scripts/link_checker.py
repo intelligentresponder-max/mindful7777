@@ -102,6 +102,13 @@ def get_all_files():
         if ".git" not in f.parts
         and "node_modules" not in f.parts
         and "output" not in f.parts
+        # Fremdcode (z. B. ffmpeg.wasm) – TODOs dort sind nicht unsere
+        and "vendor" not in f.parts
+        # VIP-Klartext (gitignored), Links sind relativ zu vip/index.html
+        and "_quelle" not in f.parts
+        # archiv/ = eingefrorene Altstaende, verweisen auf geloeschte Seiten
+        # (z. B. pages/) und werden von keiner aktiven Seite verlinkt
+        and f.relative_to(REPO_ROOT).parts[0] != "archiv"
         and f.name not in IGNORE_FILES
     ]
 
@@ -109,14 +116,21 @@ def extract_links(content, file_path):
     """Extrahiert alle href, src, action Attribute aus HTML/CSS/JS."""
     links = []
     patterns = [
-        r'href=["\']([^"\']+)["\']',
-        r'src=["\']([^"\']+)["\']',
-        r'action=["\']([^"\']+)["\']',
-        r'url\(["\']?([^"\')\s]+)["\']?\)',   # CSS url()
-        r'import\s+["\']([^"\']+)["\']',       # JS import
+        (r'href=["\']([^"\']+)["\']', re.IGNORECASE),
+        (r'src=["\']([^"\']+)["\']', re.IGNORECASE),
+        (r'action=["\']([^"\']+)["\']', re.IGNORECASE),
+        # CSS url(): nur kleingeschrieben und nicht Teil eines Bezeichners,
+        # sonst trifft es JS wie new URL(location.href) / createObjectURL(blob)
+        (r'(?<![\w.$])url\(["\']?([^"\')\s]+)["\']?\)', 0),
+        (r'import\s+["\']([^"\']+)["\']', 0),     # JS import
     ]
-    for pat in patterns:
-        for m in re.finditer(pat, content, re.IGNORECASE):
+    for pat, flags in patterns:
+        for m in re.finditer(pat, content, flags):
+            # In JS zusammengesetzte Strings ('result-' + type + '.html')
+            # sind keine statischen Pfade
+            if content[m.end():m.end() + 3].lstrip().startswith("+") or \
+               content[max(0, m.start(1) - 4):m.start(1) - 1].rstrip().endswith("+"):
+                continue
             links.append(m.group(1).strip())
     return links
 
@@ -265,6 +279,9 @@ def check_placeholders(files):
         content = f.read_text(encoding="utf-8", errors="ignore")
         for regex, label in compiled:
             for m in regex.finditer(content):
+                # href="#" an einem Element mit id, dessen href per JS gesetzt wird
+                if label == "Leerer href-Anker" and _js_sets_href(content, m.start()):
+                    continue
                 line_num = content[:m.start()].count("\n") + 1
                 snippet = content[m.start():m.start()+60].replace("\n", " ").strip()
                 issues.append({
@@ -274,6 +291,20 @@ def check_placeholders(files):
                     "type": label,
                 })
     return issues
+
+def _js_sets_href(content, pos):
+    """True, wenn das <a> um pos eine id hat und ein Skript dessen href setzt."""
+    tag_start = content.rfind("<", 0, pos)
+    tag_end = content.find(">", pos)
+    m = re.search(r'\bid=["\']([^"\']+)["\']', content[tag_start:tag_end])
+    if not m:
+        return False
+    el = re.escape(m.group(1))
+    if re.search(r"getElementById\(['\"]" + el + r"['\"]\)\.href\s*=", content):
+        return True
+    # const claim = document.getElementById('claimBtn'); ... claim.href =
+    v = re.search(r"(\w+)\s*=\s*document\.getElementById\(['\"]" + el + r"['\"]\)", content)
+    return bool(v and re.search(r"\b" + re.escape(v.group(1)) + r"\.href\s*=", content))
 
 def check_audio_players(files):
     """Modul 4: Unfertige Audio-Player."""
@@ -301,6 +332,15 @@ def check_audio_players(files):
                     ctx = content[ctx_start:m.start()]
                     if "<script" in ctx or "convertkit" in snippet or "cloudflare" in snippet:
                         continue
+                    # Leerer Player mit id wird per JS befuellt (Rendern, Upload, Playlist)
+                    idm = re.match(r'<audio[^>]*\bid=["\']([^"\']+)', m.group(0), re.IGNORECASE)
+                    if idm:
+                        id_re = re.compile(r"getElementById\(['\"]" + re.escape(idm.group(1)) + r"['\"]\)|\$\(['\"]#?" + re.escape(idm.group(1)) + r"['\"]\)")
+                        # JS kann inline oder in eigenen Modulen neben der Seite liegen
+                        scripts = [content] + [j.read_text(encoding="utf-8", errors="ignore") for j in f.parent.rglob("*.js")
+                                               if "node_modules" not in j.parts and "vendor" not in j.parts]
+                        if any(id_re.search(sc) for sc in scripts):
+                            continue
                     line_num = content[:m.start()].count("\n") + 1
                     issues.append({
                         "file": str(f.relative_to(REPO_ROOT)),

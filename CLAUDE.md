@@ -56,6 +56,15 @@ Repo zeigen jetzt auf Ko-fi. Ausnahme: `intern/links_0.html` und
 `intern/links_2.html` verlinken bewusst noch auf das Gumroad-Verkaeufer-
 Dashboard fuer Andres eigene Verwaltung/Historie, nicht fuer Kunden.
 
+### Buch (Amazon) + VIP für Leser — Stand 30.11.2026
+- Rolle der Website: Infoseite zum Buch (Amazon), Blog, VIP-Bereich für Leser
+- buch.html: Buchseite, Amazon-Button + Kit-Anmeldung (Leser-Bonus)
+- assets/buch-config.js: EINZIGE Stelle für Titel, Amazon-Links (noch leer), Kit-Formular-ID
+- vip/index.html: Passwortabfrage; Inhalt nur verschlüsselt in vip/inhalt.enc.json
+- Pflege/Passwortwechsel: node scripts/vip-tresor.mjs (Anleitung docs/kit-vip-einrichtung.md)
+- vip/_quelle/ = Klartext, gitignored — Passwort NIE ins Repo (Repo ist öffentlich)
+- Passwort-Mail verschickt Kit automatisch nach Double-Opt-in
+
 ### Aktive Produkt-Links
 - VIP Membership (77,77 €/Mo): vip.html (Ko-fi-Links entfernt 17.11.2026, Zahlweg offen)
 - Lead Magnet, Sock-Anchor Bundle, sonstige Downloads: Buttons zeigen intern auf lead-magnet.html bzw. vip.html (Platzhalter, Auslieferung offen)
@@ -183,7 +192,9 @@ ffmpeg -i voice_raw.mp3 -i theta_base.mp3 \
 
 ## VIP-Passwort-System
 
-sessionStorage client-side Guard auf allen vip/-Seiten:
+vip/index.html entschlüsselt vip/inhalt.enc.json (PBKDF2-SHA256 310k → AES-GCM)
+und legt den abgeleiteten Schlüssel als sessionStorage 'vip-access' ab.
+Weitere vip/-Seiten nutzen den Guard nur als Komfort (kein Schutz):
 ```javascript
 if (!sessionStorage.getItem('vip-access')) {
   window.location.href = '/mindful7777/vip/';

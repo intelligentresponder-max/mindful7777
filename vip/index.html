@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title data-i18n="meta.title">VIP-Bereich · mindful7777</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.bar a.brand{color:inherit;text-decoration:none}
+.bar-nav{display:flex;gap:20px;margin-left:auto;margin-right:18px}
+.bar-nav a{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:inherit;text-decoration:none;opacity:.8}
+.bar-nav a:hover,.bar-nav a[aria-current]{opacity:1;color:var(--gold)}
+@media(max-width:520px){.bar-nav{gap:12px;margin-right:10px}.bar-nav a{font-size:.7rem}}
+
+.gate{max-width:520px;margin:clamp(40px,10vw,90px) auto;padding:0 18px;text-align:center}
+.gate .lock{width:46px;height:46px;margin:0 auto 18px;color:var(--gold)}
+.gate h1{font-size:clamp(1.8rem,6vw,2.6rem)}
+.gate p{color:var(--ink-soft);margin-top:12px}
+.gate form{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.gate input{flex:1 1 220px;min-width:0;font:inherit;font-family:var(--mono);padding:14px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.gate input:focus{outline:2px solid var(--gold);outline-offset:2px}
+.msg{min-height:1.5em;margin-top:12px;font-size:.9rem}
+.msg.err{color:var(--beta)}
+.gate .alt{margin-top:22px;font-size:.92rem}
+
+#content{display:none;padding-top:clamp(36px,7vw,72px)}
+#content.on{display:block}
+#content .sub{color:var(--ink-soft);margin-top:14px;font-size:1.08rem}
+.vip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:30px 0}
+.vip-card{display:block;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:.16s}
+a.vip-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:var(--glow-gold)}
+.vip-card .k{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;color:var(--gold-deep);text-transform:uppercase}
+.vip-card h3{margin:6px 0;font-size:1.06rem}
+.vip-card p{color:var(--ink-soft);font-size:.92rem}
+.vip-card.is-soon{border-style:dashed;opacity:.8}
+.vip-note{color:var(--ink-soft);font-size:.92rem}
+.logout{font:inherit;font-family:var(--mono);font-size:.78rem;background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;color:var(--ink-soft);margin:30px 0 10px}
+.logout:hover{border-color:var(--gold);color:var(--ink)}
+.site-footer a{color:inherit;margin:0 8px}
+</style>
+</head>
+<body>
+<div class="watermark-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
+
+<div class="bar">
+  <a class="brand" href="../index.html">mindful<b>7777</b></a>
+  <nav class="bar-nav">
+    <a href="../00-blog-index.html">Blog</a>
+    <a href="../buch.html" data-i18n="nav.book">Buch</a>
+    <a href="../vip.html" aria-current="page">VIP</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Sprache / Language">
+    <button data-lang="de" aria-pressed="true">DE</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</div>
+
+<section class="gate" id="gate">
+  <svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+  <p class="eyebrow" data-i18n="gate.eyebrow">Für Leser des Buchs</p>
+  <h1 data-i18n="gate.h">VIP-Bereich</h1>
+  <p data-i18n="gate.p">Gib das Passwort aus deiner Willkommensmail ein.</p>
+  <form id="pwform" autocomplete="off">
+    <label for="pw" class="eyebrow" style="position:absolute;left:-9999px" data-i18n="gate.label">Passwort</label>
+    <input type="password" id="pw" required placeholder="M7-…" autocomplete="current-password">
+    <button class="cta-btn" type="submit" id="go" data-i18n="gate.btn">Entsperren</button>
+  </form>
+  <div class="msg" id="msg" role="status" aria-live="polite"></div>
+  <p class="alt" data-i18n="gate.alt">Noch kein Passwort? <a href="../vip.html#zugang">Hier kostenlos anfordern →</a></p>
+</section>
+
+<main class="container" id="content">
+  <div id="vip-inhalt"></div>
+  <button class="logout" id="logout" type="button" data-i18n="logout">Abmelden</button>
+</main>
+
+<footer class="site-footer">
+  <a href="../index.html" data-i18n="f.home">Startseite</a> ·
+  <a href="../impressum.html" id="imp" data-i18n="f.imp">Impressum</a> ·
+  <a href="../datenschutz.html" id="ds" data-i18n="f.ds">Datenschutz</a>
+  <p style="margin-top:10px">WHY NOT? BE THE CHANGE.</p>
+</footer>
+
+<script>
+/* Der Inhalt liegt nur verschlüsselt in inhalt.enc.json (AES-GCM 256, Schlüssel per
+   PBKDF2-SHA256 aus dem Passwort). Ohne Passwort ist er nicht lesbar – auch nicht im
+   Quelltext oder auf GitHub. Pflege: scripts/vip-tresor.mjs */
+const KEY_STORE='vip-access';
+const i18n={en:{
+  "meta.title":"VIP area · mindful7777","nav.book":"Book",
+  "gate.eyebrow":"For readers of the book","gate.h":"VIP area",
+  "gate.p":"Enter the password from your welcome email.","gate.label":"Password","gate.btn":"Unlock",
+  "gate.alt":'No password yet? <a href="../vip.html#zugang">Request it for free →</a>',
+  "logout":"Log out","f.home":"Home","f.imp":"Legal notice","f.ds":"Privacy"
+}};
+const T={de:{wrong:'Das Passwort passt nicht. Bitte prüfe es in deiner Willkommensmail.',busy:'Wird entsperrt …',load:'Der Inhalt konnte nicht geladen werden. Bitte später erneut versuchen.',old:'Das Passwort hat sich geändert. Bitte gib das neue aus deiner letzten Mail ein.'},
+         en:{wrong:'That password does not match. Please check your welcome email.',busy:'Unlocking …',load:'The content could not be loaded. Please try again later.',old:'The password has changed. Please enter the new one from your latest email.'}};
+let lang='de';
+const nodes=document.querySelectorAll('[data-i18n]');const defaults={};
+nodes.forEach(n=>defaults[n.dataset.i18n]=n.innerHTML);
+function showLang(){
+  document.querySelectorAll('#vip-inhalt [data-lang]').forEach(el=>el.hidden=el.dataset.lang!==lang);
+}
+function setLang(l){
+  lang=l==='en'?'en':'de';const d=i18n[lang]||{};
+  nodes.forEach(n=>{const k=n.dataset.i18n,v=d[k]??defaults[k];if(n.tagName==='TITLE')n.textContent=v;else n.innerHTML=v;});
+  document.documentElement.lang=lang;
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));
+  document.getElementById('imp').href=lang==='en'?'../impressum-en.html':'../impressum.html';
+  document.getElementById('ds').href=lang==='en'?'../datenschutz-en.html':'../datenschutz.html';
+  showLang();
+  try{localStorage.setItem('m7_lang',lang);}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+try{setLang(new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de');}catch(e){setLang('de');}
+
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const b64=u=>btoa(String.fromCharCode(...new Uint8Array(u)));
+let box=null;
+async function loadBox(){
+  if(box)return box;
+  const r=await fetch('inhalt.enc.json',{cache:'no-cache'});
+  if(!r.ok)throw new Error('load');
+  return box=await r.json();
+}
+async function deriveRaw(pw,b){
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw.normalize('NFC')),'PBKDF2',false,['deriveBits']);
+  return crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:unb64(b.salt),iterations:b.iter},base,256);
+}
+async function openBox(raw,b){
+  const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(b.iv)},key,unb64(b.ct));
+  return new TextDecoder().decode(pt);
+}
+function reveal(html){
+  document.getElementById('vip-inhalt').innerHTML=html; // eigener, verschlüsselter Inhalt
+  showLang();
+  document.getElementById('gate').hidden=true;
+  document.getElementById('content').classList.add('on');
+}
+const msg=document.getElementById('msg');
+document.getElementById('pwform').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const pw=document.getElementById('pw').value.trim();const go=document.getElementById('go');
+  msg.className='msg';msg.textContent=T[lang].busy;go.disabled=true;
+  try{
+    const b=await loadBox();const raw=await deriveRaw(pw,b);
+    let html;try{html=await openBox(raw,b);}catch(_){msg.className='msg err';msg.textContent=T[lang].wrong;return;}
+    try{sessionStorage.setItem(KEY_STORE,JSON.stringify({s:b.salt,k:b64(raw)}));}catch(_){}
+    msg.textContent='';reveal(html);
+  }catch(_){msg.className='msg err';msg.textContent=T[lang].load;}
+  finally{go.disabled=false;}
+});
+document.getElementById('logout').addEventListener('click',()=>{
+  try{sessionStorage.removeItem(KEY_STORE);}catch(_){}
+  location.reload();
+});
+// Bereits in dieser Sitzung entsperrt?
+(async()=>{
+  let saved=null;try{saved=JSON.parse(sessionStorage.getItem(KEY_STORE)||'null');}catch(_){}
+  if(!saved||!saved.k)return;
+  try{
+    const b=await loadBox();
+    if(saved.s!==b.salt){sessionStorage.removeItem(KEY_STORE);msg.textContent=T[lang].old;return;}
+    reveal(await openBox(unb64(saved.k),b));
+  }catch(_){try{sessionStorage.removeItem(KEY_STORE);}catch(e){}}
+})();
+</script>
+</body>
+</html>
