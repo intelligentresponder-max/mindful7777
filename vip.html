@@ -1,631 +1,231 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>VIP Protocol Stack · mindful7777</title>
-  <link rel="canonical" href="https://intelligentresponder-max.github.io/mindful7777/vip.html" />
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="VIP Protocol Stack · mindful7777">
-  <meta property="og:description" content="7 Protokolle. Kein Esoterik-Bullshit. Science-based. Freiwilliger Beitrag — faire Bezahlung für tiefe Hypnose.">
-  <meta property="og:url" content="https://intelligentresponder-max.github.io/mindful7777/vip.html">
-  <meta property="og:image" content="https://intelligentresponder-max.github.io/mindful7777/assets/images/og-vip.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="description" content="7 Protokolle. Kein Esoterik-Bullshit. Science-based. Freiwilliger Beitrag — faire Bezahlung für tiefe Hypnose." />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.title">VIP-Bereich für Leser · mindful7777</title>
+<meta name="description" data-i18n="meta.desc" content="Kostenlos für Leser des Buchs: Werkzeuge, Vorlagen und neue Protokolle aus dem mindful7777-Stack. Zugang per Passwort, das du per E-Mail bekommst.">
+<link rel="canonical" href="https://intelligentresponder-max.github.io/mindful7777/vip.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VIP-Bereich für Leser · mindful7777">
+<meta property="og:description" content="Kostenlos für Leser des Buchs: Werkzeuge, Vorlagen und neue Protokolle – Zugang per E-Mail.">
+<meta property="og:url" content="https://intelligentresponder-max.github.io/mindful7777/vip.html">
+<meta property="og:image" content="https://intelligentresponder-max.github.io/mindful7777/assets/images/og-vip.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="mindful7777">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.bar a.brand{color:inherit;text-decoration:none}
+.bar-nav{display:flex;gap:20px;margin-left:auto;margin-right:18px}
+.bar-nav a{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:inherit;text-decoration:none;opacity:.8}
+.bar-nav a:hover,.bar-nav a[aria-current]{opacity:1;color:var(--gold)}
+@media(max-width:520px){.bar-nav{gap:12px;margin-right:10px}.bar-nav a{font-size:.7rem}}
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+.hero-vip{text-align:center}
+.hero-vip .sub{margin-inline:auto}
+.badge{display:inline-block;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+  border:1px solid var(--gold);color:var(--gold-deep);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:26px}
+.cta-btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.cta-btn.ghost:hover{background:var(--gold);box-shadow:none}
 
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:24px 0}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--mono);color:var(--gold-deep);font-size:.8rem;margin-bottom:6px}
 
-  <style>
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    :root{
-      --bg:#060608;
-      --surface:#0f0f13;
-      --surface2:#16161c;
-      --gold:#d4af37;
-      --gold2:#e8cc6a;
-      --gold-dim:rgba(212,175,55,.12);
-      --border:rgba(212,175,55,.18);
-      --border2:rgba(212,175,55,.08);
-      --text:#e4e0d8;
-      --muted:rgba(228,224,216,.5);
-      --white:#fff;
-      --red:#c84b4b;
-      --green:#4ba87d;
-      --shadow:0 20px 60px rgba(0,0,0,.4);
-    }
-    body{background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;overflow-x:hidden}
-    a{color:inherit;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:24px 0}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.item .k{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep)}
+.item h3{margin:6px 0;font-size:1.05rem}
+.item p{color:var(--ink-soft);font-size:.92rem}
+.item.soon{border-style:dashed}
 
-    /* grain */
-    body::after{content:"";position:fixed;inset:0;opacity:.018;pointer-events:none;z-index:9999;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.stack{display:grid;gap:12px;margin:24px 0}
+.proto{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+@media(max-width:560px){.proto{grid-template-columns:1fr;gap:6px}}
+.proto .num{font-family:var(--mono);font-size:.8rem;color:var(--gold-deep)}
+.st{display:inline-block;margin-top:6px;font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:3px 9px}
+.st.live{background:rgba(63,182,168,.14);color:#1f7f74}
+.st.prod{background:rgba(212,165,116,.2);color:var(--gold-deep)}
+.st.plan{background:rgba(27,40,69,.07);color:var(--ink-soft)}
+.proto h3{font-size:1.04rem;margin-bottom:4px}
+.proto p{color:var(--ink-soft);font-size:.92rem}
+.note{color:var(--ink-soft);font-size:.9rem}
 
-    /* ── NAV ── */
-    nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;background:rgba(6,6,8,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
-    .nav-logo{font-family:"Playfair Display",serif;font-size:18px;color:var(--gold);letter-spacing:.04em}
-    .nav-right{display:flex;gap:12px;align-items:center}
-    .nav-home{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);transition:color .2s}
-    .nav-home:hover{color:var(--gold)}
-    .lang-toggle{display:flex;gap:4px;border:1px solid var(--border);padding:3px}
-    .lang-btn{background:none;border:none;color:var(--muted);font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.1em;padding:5px 10px;cursor:pointer;transition:all .2s}
-    .lang-btn.active{background:var(--gold);color:#000}
-    .lang-btn:not(.active):hover{color:var(--gold)}
+.obj{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:24px 0}
+.obj div{border-left:3px solid var(--gold);padding:4px 0 4px 16px}
+.obj b{font-family:var(--serif);display:block;margin-bottom:4px}
+.obj p{color:var(--ink-soft);font-size:.93rem}
 
-    /* HERO */
-    .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:120px 5% 80px;position:relative;overflow:hidden}
-    .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 40%,rgba(212,175,55,.05) 0%,transparent 70%);pointer-events:none}
-    .hero-grid{max-width:760px;margin:0 auto;display:block;width:100%}
-    .hero-kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
-    .hero-title{font-family:"Playfair Display",serif;font-size:clamp(40px,7vw,80px);font-weight:400;line-height:1.0;max-width:860px;margin-bottom:24px;color:var(--white)}
-    .hero-title em{color:var(--gold);font-style:italic}
-    .hero-sub{font-size:17px;color:var(--muted);max-width:520px;line-height:1.8;margin-bottom:40px}
-    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:56px}
-    .btn-primary{background:var(--gold);color:#000;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;padding:16px 36px;display:inline-block;transition:opacity .2s;border:none;cursor:pointer;font-family:inherit}
-    .btn-primary:hover{opacity:.85}
-    .btn-ghost{border:1px solid var(--border);color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:15px 28px;display:inline-block;transition:all .2s;cursor:pointer;background:transparent;font-family:inherit}
-    .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
-
-    /* Price box in hero */
-    /* PROTOCOL PREVIEW SECTION */
-    .proto-section{padding:100px 5%;background:var(--surface)}
-    .sec-kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
-    .sec-title{font-family:"Playfair Display",serif;font-size:clamp(28px,4vw,50px);font-weight:400;line-height:1.1;margin-bottom:20px;color:var(--white)}
-    .sec-title em{color:var(--gold);font-style:italic}
-    .sec-sub{font-size:15px;color:var(--muted);line-height:1.8;max-width:600px;margin-bottom:56px}
-
-    .proto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2px}
-    .proto-card{background:var(--bg);border:1px solid var(--border2);padding:32px;position:relative;transition:border-color .2s}
-    .proto-card:hover{border-color:var(--border)}
-    .proto-card.live{border-color:rgba(75,168,125,.3)}
-    .proto-card.live:hover{border-color:var(--green)}
-    .proto-num{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.15em;color:rgba(212,175,55,.5);margin-bottom:12px}
-    .proto-status{position:absolute;top:20px;right:20px;font-size:9px;letter-spacing:.15em;text-transform:uppercase;padding:3px 8px;border:1px solid}
-    .proto-status.live{color:var(--green);border-color:rgba(75,168,125,.4);background:rgba(75,168,125,.06)}
-    .proto-status.build{color:var(--gold);border-color:rgba(212,175,55,.3);background:rgba(212,175,55,.06)}
-    .proto-status.planned{color:var(--muted);border-color:rgba(228,224,216,.1);background:transparent}
-    .proto-title{font-family:"Playfair Display",serif;font-size:20px;font-weight:400;color:var(--white);margin-bottom:10px;line-height:1.2;padding-right:60px}
-    .proto-desc{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:16px}
-    .proto-tags{display:flex;flex-wrap:wrap;gap:6px}
-    .proto-tag{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:rgba(212,175,55,.5);border:1px solid rgba(212,175,55,.12);padding:3px 8px}
-    .proto-lock{font-size:11px;color:rgba(228,224,216,.3);margin-top:12px;letter-spacing:.05em}
-    .proto-lock.live{color:var(--green)}
-
-    /* OBJECTION SECTION */
-    .obj-section{padding:80px 5%}
-    .obj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;margin-top:40px}
-    .obj-card{background:var(--surface);border:1px solid var(--border2);padding:28px}
-    .obj-einwand{font-size:12px;color:var(--muted);font-style:italic;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--border2)}
-    .obj-counter{font-size:14px;color:var(--text);line-height:1.6}
-
-    /* (Widget-Stile ungenutzt) */
-
-    footer{border-top:1px solid var(--border2);padding:32px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
-    .footer-logo{font-family:"Playfair Display",serif;color:var(--gold);font-size:14px}
-    .footer-links{display:flex;gap:20px;flex-wrap:wrap}
-    .footer-links a{font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;transition:color .2s}
-    .footer-links a:hover{color:var(--gold)}
-    .footer-copy{font-size:10px;color:rgba(228,224,216,.2);width:100%}
-
-    @media(max-width:600px){
-      .hero{padding:100px 5% 60px}
-      nav{padding:14px 5%}
-      .nav-right{gap:8px}
-      .nav-home{display:none}
-    }
-  </style>
+.access{background:var(--ink);color:var(--bg);padding:clamp(40px,7vw,72px) 0;margin-top:56px;scroll-margin-top:70px}
+.access h2{color:var(--bg);margin-top:0}
+.access p{color:rgba(247,244,238,.82)}
+.access a{color:var(--gold)}
+.signup{background:rgba(247,244,238,.06);border:1px solid rgba(212,165,116,.45);border-radius:var(--radius);padding:22px;margin-top:22px}
+.signup label{display:block;font-size:.85rem;margin-bottom:6px;color:var(--bg)}
+.signup .row{display:flex;gap:10px;flex-wrap:wrap}
+.signup input[type=email]{flex:1 1 220px;min-width:0;font:inherit;padding:14px 16px;border-radius:999px;border:1px solid rgba(247,244,238,.35);background:rgba(247,244,238,.95);color:var(--ink)}
+.signup .cta-btn{background:var(--gold);color:var(--ink)}
+.signup .cta-btn:hover{background:var(--bg)}
+.consent{display:flex!important;gap:10px;align-items:flex-start;margin-top:14px;font-size:.8rem!important;color:rgba(247,244,238,.75)!important}
+.consent input{margin-top:3px;accent-color:var(--gold)}
+.login-line{margin-top:18px;font-size:.92rem}
+.site-footer a{color:inherit;margin:0 8px}
+</style>
 </head>
 <body>
+<div class="watermark-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
 
-<!-- ── NAV (shared) ── -->
-<nav id="mainNav">
-  <a href="index.html" class="nav-logo">mindful<span style="color:var(--muted)">7777</span></a>
-  <div class="nav-right">
-    <a href="index.html" class="nav-home" data-i18n="nav.home">← Startseite</a>
-    <div class="lang-toggle"><button class="lang-btn" data-lang="de" onclick="setLang('de')">DE</button><button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button><button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button><button class="lang-btn" data-lang="es" onclick="setLang('es')">ES</button></div>
+<div class="bar">
+  <a class="brand" href="index.html">mindful<b>7777</b></a>
+  <nav class="bar-nav">
+    <a href="00-blog-index.html">Blog</a>
+    <a href="buch.html" data-i18n="nav.book">Buch</a>
+    <a href="vip.html" aria-current="page">VIP</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Sprache / Language">
+    <button data-lang="de" aria-pressed="true">DE</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
   </div>
-</nav>
+</div>
 
-<!-- ══════════════════════════════════
-     PUBLIC SHELL
-══════════════════════════════════ -->
-<div id="publicShell">
+<header class="hero hero-vip">
+  <span class="badge" data-i18n="hero.badge">Leser-Bonus · kostenlos</span>
+  <h1 data-i18n="hero.h">Der VIP-Bereich für Leser.</h1>
+  <p class="sub" data-i18n="hero.sub">Das Buch erklärt das System. Im VIP-Bereich setzt du es um: Werkzeuge, Vorlagen und neue Protokolle aus dem mindful7777-Stack – messbar, reproduzierbar, on demand.</p>
+  <div class="btn-row">
+    <a class="cta-btn btn-magic" href="#zugang" data-i18n="hero.cta">Zugang anfordern</a>
+    <a class="cta-btn ghost" href="vip/" data-i18n="hero.login">Passwort da? Einloggen →</a>
+  </div>
+</header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-grid">
-      <div>
-        <div class="hero-kicker">mindful7777 · VIP Protocol Stack</div>
-        <h1 class="hero-title" data-i18n="hero.title">7 Protokolle.<br/>1 System.<br/><em>Kein Bullshit.</em></h1>
-        <p class="hero-sub" data-i18n="hero.sub">Lass uns Entspannung als Training aufbauen: Science-based, Vagus-Nerv, Pavlov-Konditionierung, Beta→Theta. Alles, was du brauchst, um dein Nervensystem systematisch zu trainieren — messbar, reproduzierbar, on demand.</p>
-        <div class="hero-actions">
-          <a href="mailto:mindful7777@gmail.com?subject=Anfrage%20mindful7777" class="btn-primary" data-i18n="hero.ctaRequest">✉ Anfragen</a>
-        </div>
-        <p style="font-size:12px;margin-top:10px"><a href="https://intelligentresponder-max.github.io/mindful7777/onboarding/index.html" style="color:var(--gold)" data-i18n="hero.quizLink">Nicht sicher, was zu dir passt? → Ausführliches Erstgespräch</a></p>
+<main class="container">
+  <h2 data-i18n="how.h"><span class="n">01</span>So kommst du rein</h2>
+  <ol class="steps">
+    <li data-i18n="how.s1">Unten deine E-Mail-Adresse eintragen.</li>
+    <li data-i18n="how.s2">Den Link in der Bestätigungsmail anklicken.</li>
+    <li data-i18n="how.s3">Mit dem Passwort aus der Willkommensmail <a href="vip/">einloggen</a>.</li>
+  </ol>
+  <p class="note" data-i18n="how.note">Den Link zu dieser Seite findest du im Buch. Ändert sich das Passwort, bekommst du das neue per Mail.</p>
+
+  <h2 data-i18n="now.h"><span class="n">02</span>Was dich drin erwartet</h2>
+  <div class="grid">
+    <div class="item"><span class="k" data-i18n="now.1.k">Werkzeug</span><h3 data-i18n="now.1.h">Atem-Timer</h3><p data-i18n="now.1.p">Der Taktgeber für die Kopplungsphase des Sock-Anchors: fester Rhythmus, jedes Mal gleich.</p></div>
+    <div class="item"><span class="k" data-i18n="now.2.k">Leitfaden</span><h3 data-i18n="now.2.h">Der 7-Protokolle-Stack</h3><p data-i18n="now.2.p">Wie die Protokolle aufeinander aufbauen – vom ersten Anker bis zum Reset on demand.</p></div>
+    <div class="item"><span class="k">eBook</span><h3 data-i18n="now.3.h">Sock-Anchor zum Nachlesen</h3><p data-i18n="now.3.p">Induktions-Skript, Kalibrierung und Wochenplan zum Durcharbeiten.</p></div>
+    <div class="item"><span class="k">Bonus</span><h3 data-i18n="now.4.h">VIP-Glücksrad</h3><p data-i18n="now.4.p">Einmal am Tag drehen – Impulse und kleine Extras für Mitglieder.</p></div>
+    <div class="item soon"><span class="k" data-i18n="now.5.k">Audio · in Produktion</span><h3 data-i18n="now.5.h">Geführte Sock-Anchor-Session</h3><p data-i18n="now.5.p">Die Audio-Session (DE/EN) wird gerade produziert. Mitglieder bekommen eine Mail, sobald sie online ist.</p></div>
+  </div>
+
+  <h2 data-i18n="stack.h"><span class="n">03</span>Der Stack wächst mit</h2>
+  <p data-i18n="stack.p">Jedes Protokoll ist ein eigenes Training, aufeinander aufgebaut und stapelbar. Neue Protokolle landen im VIP-Bereich – ohne Zusatzkosten für Leser.</p>
+  <div class="stack">
+    <div class="proto"><div><div class="num">7777-1</div><span class="st live" data-i18n="st.live">Live</span></div><div><h3>Sock-Anchor Full Protocol</h3><p data-i18n="p1.p">Das Basisprotokoll: 30-Tage-Konditionierungsplan, Pavlov trifft Vagus-Nerv, 90-Sekunden-Reset on demand. Atem-Timer und eBook sind online, das Audio folgt.</p></div></div>
+    <div class="proto"><div><div class="num">7777-2</div><span class="st prod" data-i18n="st.prod">In Arbeit</span></div><div><h3>Focus-Stack Pre-Work Reset</h3><p data-i18n="p2.p">3 Minuten vor dem Deep-Work-Block: Attention-Anchoring und ein fester Startablauf für reproduzierbaren Fokus.</p></div></div>
+    <div class="proto"><div><div class="num">7777-3</div><span class="st plan" data-i18n="st.plan">Geplant</span></div><div><h3 data-i18n="p3.h">Sleep-Anchor Protocol</h3><p data-i18n="p3.p">Ziel: schneller einschlafen, mit 4-7-8-Atmung, modifizierter PMR-Sequenz und konditioniertem Schlaf-Anker.</p></div></div>
+    <div class="proto"><div><div class="num">7777-4</div><span class="st plan" data-i18n="st.plan">Geplant</span></div><div><h3 data-i18n="p4.h">Stress-Response-Kalibrierung</h3><p data-i18n="p4.p">HRV-basiertes 6-Minuten-Protokoll für Menschen mit dauerhaft hoher Belastung – Einsatzkräfte, Athleten, Schichtarbeiter.</p></div></div>
+    <div class="proto"><div><div class="num">7777-5</div><span class="st plan" data-i18n="st.plan">Geplant</span></div><div><h3 data-i18n="p5.h">Flow-State-Induktion</h3><p data-i18n="p5.p">Drei Induktionssequenzen – kreativ, analytisch, athletisch – für einen stabilen Arbeitszustand.</p></div></div>
+    <div class="proto"><div><div class="num">7777-6 · 7</div><span class="st plan" data-i18n="st.plan">Geplant</span></div><div><h3 data-i18n="p6.h">Script Builder + Community</h3><p data-i18n="p6.p">Persönliche Skripte nach deinen Zielen, Q&amp;A-Archiv und Austausch im Discord FFM-777.</p></div></div>
+  </div>
+
+  <h2 data-i18n="obj.h"><span class="n">04</span><em>Klingt esoterisch?</em> Stimmt nicht.</h2>
+  <div class="obj">
+    <div><b data-i18n="o1.q">„Klingt esoterisch.“</b><p data-i18n="o1.a">Reine Konditionierung, kein Glaube nötig. Pavlov, 1897: ein fester Reiz, eine gelernte Reaktion. Die Socke ist nur der Reiz.</p></div>
+    <div><b data-i18n="o2.q">„Zu simpel.“</b><p data-i18n="o2.a">Pavlov brauchte auch nur eine Glocke. Das Prinzip ist simpel, die Konsequenz nicht: ein Reset, den du jederzeit abrufen kannst.</p></div>
+    <div><b data-i18n="o3.q">„Funktioniert das wirklich?“</b><p data-i18n="o3.a">Der erste Test dauert 90 Sekunden. Miss Einschlafzeit und HRV über drei Wochen – dann siehst du, ob es bei dir greift.</p></div>
+    <div><b data-i18n="o4.q">„Keine Zeit für Protokolle.“</b><p data-i18n="o4.a">90 Sekunden in der Anwendung. Der Aufbau dauert 5 Minuten täglich über 21 Tage.</p></div>
+  </div>
+</main>
+
+<section class="access" id="zugang">
+  <div class="container">
+    <p class="eyebrow" style="color:var(--gold)" data-i18n="acc.eyebrow">Kostenlos für Leser</p>
+    <h2 data-i18n="acc.h">Zugang anfordern</h2>
+    <p data-i18n="acc.p">Trag deine E-Mail-Adresse ein. Nach der Bestätigung bekommst du automatisch deine Willkommensmail mit dem VIP-Passwort.</p>
+    <form class="signup" id="signup" method="post" action="https://app.kit.com/forms/9493952/subscriptions">
+      <label for="email" data-i18n="form.label">Deine E-Mail-Adresse</label>
+      <div class="row">
+        <input type="email" id="email" name="email_address" required autocomplete="email" placeholder="name@beispiel.de">
+        <button class="cta-btn" type="submit" data-i18n="form.submit">Zugang anfordern</button>
       </div>
-    </div>
-  </section>
+      <label class="consent"><input type="checkbox" required> <span data-i18n="form.consent">Ich möchte die Zugangsdaten zum VIP-Bereich und gelegentliche Neuigkeiten zum Buch per E-Mail erhalten. Abmeldung jederzeit über den Link in jeder Mail. Details in der <a href="datenschutz.html#kit">Datenschutzerklärung</a>.</span></label>
+    </form>
+    <p class="login-line" data-i18n="acc.login">Du hast dein Passwort schon? <a href="vip/">Zum Login →</a></p>
+    <p class="login-line" data-i18n="acc.book">Noch kein Buch? <a href="buch.html">Mehr zum Buch →</a> · Lieber persönlich? <a href="fernsitzungen.html">Einzelsitzung anfragen →</a></p>
+  </div>
+</section>
 
-  <!-- PROTOKOLL PREVIEW -->
-  <section class="proto-section">
-    <div style="max-width:1200px;margin:0 auto">
-      <div class="sec-kicker" data-i18n="proto.kicker">Was du bekommst</div>
-      <h2 class="sec-title" data-i18n="proto.title">Das vollständige<br/><em>Protocol System.</em></h2>
-      <p class="sec-sub" data-i18n="proto.sub">Jedes Protokoll ist ein eigenständiges Trainingssystem — aufeinander aufgebaut, stapelbar, wissenschaftlich fundiert.</p>
+<footer class="site-footer">
+  <a href="index.html" data-i18n="f.home">Startseite</a> ·
+  <a href="impressum.html" id="imp" data-i18n="f.imp">Impressum</a> ·
+  <a href="datenschutz.html" id="ds" data-i18n="f.ds">Datenschutz</a>
+  <p style="margin-top:10px" data-i18n="f.copy">© 2026 mindful7777 · Frankfurt · WHY NOT? BE THE CHANGE. · Alle Inhalte dienen der Entspannung. Kein Ersatz für medizinische Beratung.</p>
+</footer>
 
-      <div class="proto-grid">
-        <div class="proto-card live">
-          <div class="proto-num">7777-1</div>
-          <div class="proto-status live">✓ Live</div>
-          <div class="proto-title">Sock-Anchor Full Protocol</div>
-          <div class="proto-desc" data-i18n="proto.card1.desc">Das Basisprotokoll. 30-Tage Konditionierungsplan. Pavlov-Konditionierung trifft Vagus-Nerv. 90-Sekunden Neural Reset — on demand.</div>
-          <div class="proto-tags"><span class="proto-tag">PDF</span><span class="proto-tag">Audio 10min</span><span class="proto-tag">HRV-Tracking</span></div>
-          <div class="proto-lock live" data-i18n="proto.card1.lock">→ Sofort verfügbar nach Login</div>
-        </div>
-        <div class="proto-card build">
-          <div class="proto-num">7777-2</div>
-          <div class="proto-status build">⚙ Build</div>
-          <div class="proto-title">Focus-Stack Pre-Work Reset</div>
-          <div class="proto-desc" data-i18n="proto.card2.desc">3 Minuten vor dem Deep-Work-Block. Gamma-Aktivierung, Attention-Anchoring, Arbeitsgedächtnis-Priming. Für reproduzierbaren Flow-State.</div>
-          <div class="proto-tags"><span class="proto-tag">3 PDFs</span><span class="proto-tag">3 Audios</span><span class="proto-tag">Gamma 40Hz</span></div>
-          <div class="proto-lock" data-i18n="proto.card2.lock">→ Kommt diesen Monat</div>
-        </div>
-        <div class="proto-card">
-          <div class="proto-num">7777-3</div>
-          <div class="proto-status planned">Planned</div>
-          <div class="proto-title" data-i18n="proto.card3.title">Sleep-Anchor Protocol</div>
-          <div class="proto-desc" data-i18n="proto.card3.desc">Einschlafzeit unter 10 Minuten — reproduzierbar. 4-7-8 Atemtechnik + modifizierte PMR-Sequenz + konditionierter Schlaf-Anker.</div>
-          <div class="proto-tags"><span class="proto-tag">PDF</span><span class="proto-tag">Audio</span><span class="proto-tag">Theta 6Hz</span></div>
-          <div class="proto-lock">→ Q3 2026</div>
-        </div>
-        <div class="proto-card">
-          <div class="proto-num">7777-4</div>
-          <div class="proto-status planned">Planned</div>
-          <div class="proto-title" data-i18n="proto.card4.title">Stress-Response Kalibrierung</div>
-          <div class="proto-desc" data-i18n="proto.card4.desc">HRV-basiertes Protokoll für chronisch hohes Cortisol-Niveau. 6 Minuten. Für Einsatzkräfte, Athleten, Schichtarbeiter.</div>
-          <div class="proto-tags"><span class="proto-tag">PDF</span><span class="proto-tag">Audio</span><span class="proto-tag">HRV</span></div>
-          <div class="proto-lock">→ Q3 2026</div>
-        </div>
-        <div class="proto-card">
-          <div class="proto-num">7777-5</div>
-          <div class="proto-status planned">Planned</div>
-          <div class="proto-title" data-i18n="proto.card5.title">Flow-State Induktion</div>
-          <div class="proto-desc" data-i18n="proto.card5.desc">3 differenzierte Induktionssequenzen: kreativ / analytisch / athletisch. 5–8 Minuten Investition, 90 Minuten stabiler Zielzustand.</div>
-          <div class="proto-tags"><span class="proto-tag">3 Varianten</span><span class="proto-tag">PDF</span><span class="proto-tag">Audio</span></div>
-          <div class="proto-lock" data-i18n="proto.card5.lock">→ Q4 2026</div>
-        </div>
-        <div class="proto-card">
-          <div class="proto-num">7777-6 + 7777-7</div>
-          <div class="proto-status planned">Planned</div>
-          <div class="proto-title" data-i18n="proto.card6.title">Custom Script Builder + Community</div>
-          <div class="proto-desc" data-i18n="proto.card6.desc">Persönliches Hypnose-Skript nach deinen Zielen. Monatliche Community Calls. Q&A Archive. Discord FFM-777.</div>
-          <div class="proto-tags"><span class="proto-tag">1:1</span><span class="proto-tag">Discord</span><span class="proto-tag">Live Q&A</span></div>
-          <div class="proto-lock" data-i18n="proto.card6.lock">→ Ab VIP aktiv</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- OBJECTION HANDLING -->
-  <section class="obj-section">
-    <div style="max-width:1200px;margin:0 auto">
-      <div class="sec-kicker" data-i18n="obj.kicker">Häufige Einwände</div>
-      <h2 class="sec-title" style="font-size:clamp(24px,3vw,36px);margin-bottom:0" data-i18n="obj.title"><em>Klingt esoterisch?</em> Stimmt nicht.</h2>
-      <div class="obj-grid">
-        <div class="obj-card">
-          <div class="obj-einwand" data-i18n="obj.card1.q">„Klingt esoterisch."</div>
-          <div class="obj-counter" data-i18n="obj.card1.a">Reine Konditionierung, kein Glaube nötig. Pavlov, 1897: ein fester Reiz, eine gelernte Reaktion. Der Sock ist nur der Reiz.</div>
-        </div>
-        <div class="obj-card">
-          <div class="obj-einwand" data-i18n="obj.card2.q">„Zu simpel."</div>
-          <div class="obj-counter" data-i18n="obj.card2.a">Pavlov brauchte auch nur eine Glocke. Das Prinzip ist simpel. Die Konsequenz nicht: ein automatischer Reset, jederzeit, ohne Willensakt.</div>
-        </div>
-        <div class="obj-card">
-          <div class="obj-einwand" data-i18n="obj.card3.q">„Funktioniert das wirklich?"</div>
-          <div class="obj-counter" data-i18n="obj.card3.a">Der erste Test dauert 90 Sekunden. Je konsequenter du Einschlafzeit und HRV über drei Wochen misst, desto klarer siehst du, ob es bei dir greift.</div>
-        </div>
-        <div class="obj-card">
-          <div class="obj-einwand" data-i18n="obj.card4.q">„Ich habe keine Zeit für Protokolle."</div>
-          <div class="obj-counter" data-i18n="obj.card4.a">Je kürzer das Protokoll, desto leichter bleibst du dabei: 90 Sekunden in der Anwendungsphase. Die Aufbauphase dauert 5 Minuten täglich über 21 Tage. Danach: automatisch.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="footer-logo">mindful7777</div>
-    <div class="footer-links">
-      <a href="index.html" data-i18n="footer.home">Startseite</a>
-      <a href="impressum.html" data-i18n="footer.impressum">Impressum</a>
-      <a href="datenschutz.html" data-i18n="footer.datenschutz">Datenschutz</a>
-      <a href="https://intelligentresponder-max.github.io/mindful7777/00-blog-index.html" data-i18n="footer.blog">Blog</a>
-    </div>
-    <div class="footer-copy" data-i18n="footer.copy">© 2026 mindful7777 · André Schwarz · Frankfurt · WHY NOT? BE THE CHANGE. · Alle Inhalte dienen der Entspannung. Kein Ersatz für medizinische Beratung.</div>
-  </footer>
-
-</div><!-- /publicShell -->
-
+<script src="assets/buch-config.js"></script>
 <script>
-  // ── i18n (DE/EN) ──
-  const LANG_KEY = "m7_lang";
-  const I18N = {
-    de: {
-      "nav.home": "← Startseite",
-      "hero.title": "7 Protokolle.<br/>1 System.<br/><em>Kein Bullshit.</em>",
-      "hero.ctaRequest": "✉ Anfragen",
-      "hero.sub": "Lass uns Entspannung als Training aufbauen: Science-based, Vagus-Nerv, Pavlov-Konditionierung, Beta→Theta. Alles, was du brauchst, um dein Nervensystem systematisch zu trainieren — messbar, reproduzierbar, on demand.",
-      "hero.quizLink": "Nicht sicher, was zu dir passt? → Ausführliches Erstgespräch",
-      "proto.kicker": "Was du bekommst",
-      "proto.title": "Das vollständige<br/><em>Protocol System.</em>",
-      "proto.sub": "Jedes Protokoll ist ein eigenständiges Trainingssystem — aufeinander aufgebaut, stapelbar, wissenschaftlich fundiert.",
-      "proto.card1.desc": "Das Basisprotokoll. 30-Tage Konditionierungsplan. Pavlov-Konditionierung trifft Vagus-Nerv. 90-Sekunden Neural Reset — on demand.",
-      "proto.card1.lock": "→ Sofort verfügbar nach Login",
-      "proto.card2.desc": "3 Minuten vor dem Deep-Work-Block. Gamma-Aktivierung, Attention-Anchoring, Arbeitsgedächtnis-Priming. Für reproduzierbaren Flow-State.",
-      "proto.card2.lock": "→ Kommt diesen Monat",
-      "proto.card3.title": "Sleep-Anchor Protocol",
-      "proto.card3.desc": "Einschlafzeit unter 10 Minuten — reproduzierbar. 4-7-8 Atemtechnik + modifizierte PMR-Sequenz + konditionierter Schlaf-Anker.",
-      "proto.card4.title": "Stress-Response Kalibrierung",
-      "proto.card4.desc": "HRV-basiertes Protokoll für chronisch hohes Cortisol-Niveau. 6 Minuten. Für Einsatzkräfte, Athleten, Schichtarbeiter.",
-      "proto.card5.title": "Flow-State Induktion",
-      "proto.card5.desc": "3 differenzierte Induktionssequenzen: kreativ / analytisch / athletisch. 5–8 Minuten Investition, 90 Minuten stabiler Zielzustand.",
-      "proto.card5.lock": "→ Q4 2026",
-      "proto.card6.title": "Custom Script Builder + Community",
-      "proto.card6.desc": "Persönliches Hypnose-Skript nach deinen Zielen. Monatliche Community Calls. Q&A Archive. Discord FFM-777.",
-      "proto.card6.lock": "→ Ab VIP aktiv",
-      "obj.kicker": "Häufige Einwände",
-      "obj.title": "<em>Klingt esoterisch?</em> Stimmt nicht.",
-      "obj.card1.q": "„Klingt esoterisch.“",
-      "obj.card1.a": "Reine Konditionierung, kein Glaube nötig. Pavlov, 1897: ein fester Reiz, eine gelernte Reaktion. Der Sock ist nur der Reiz.",
-      "obj.card2.q": "„Zu simpel.“",
-      "obj.card2.a": "Pavlov brauchte auch nur eine Glocke. Das Prinzip ist simpel. Die Konsequenz nicht: ein automatischer Reset, jederzeit, ohne Willensakt.",
-      "obj.card3.q": "„Funktioniert das wirklich?\"",
-      "obj.card3.a": "Der erste Test dauert 90 Sekunden. Je konsequenter du Einschlafzeit und HRV über drei Wochen misst, desto klarer siehst du, ob es bei dir greift.",
-      "obj.card4.q": "„Ich habe keine Zeit für Protokolle.\"",
-      "obj.card4.a": "Je kürzer das Protokoll, desto leichter bleibst du dabei: 90 Sekunden in der Anwendungsphase. Die Aufbauphase dauert 5 Minuten täglich über 21 Tage. Danach: automatisch.",
-      "footer.home": "Startseite",
-      "footer.impressum": "Impressum",
-      "footer.datenschutz": "Datenschutz",
-      "footer.copy": "© 2026 mindful7777 · André Schwarz · Frankfurt · WHY NOT? BE THE CHANGE. · Alle Inhalte dienen der Entspannung. Kein Ersatz für medizinische Beratung.",
-      "member.logout": "🔒 Logout",
-      "member.hero.title": "Willkommen zurück.<br/><em>Dein Stack wartet.</em>",
-      "member.hero.sub": "Hier sind alle deine Protokolle. Starte mit 7777-1 wenn du neu bist. Alles andere folgt darauf auf.",
-      "member.stats.protocols": "Protokolle live",
-      "member.stats.daysNum": "21 Tage",
-      "member.stats.days": "Basis-Konditionierung",
-      "member.stats.monthlyNum": "Monatlich",
-      "member.stats.monthly": "Neue Protokolle",
-      "member.proto.kicker": "Deine Protokolle",
-      "member.card1.desc": "Das Basisprotokoll. 30-Tage Konditionierungsplan. Starte hier — alles andere baut darauf auf.",
-      "member.card1.item1": "30-Tage Konditionierungsplan (PDF)",
-      "member.card1.item2": "10-Min Induktions-Audio (MP3)",
-      "member.card1.item3": "HRV-Tracking-Vorlage",
-      "member.card1.item4": "Anker-Install-Sequenz",
-      "member.card1.action": "Download folgt in Kürze",
-      "member.card2.badge": "⚙ In Produktion",
-      "member.card2.desc": "3 Minuten vor dem Deep-Work-Block. Gamma-Aktivierung, Attention-Anchoring. Kommt diesen Monat.",
-      "member.card2.item1": "Pre-Work Reset Protokoll",
-      "member.card2.item2": "Deep-Focus Anker Protokoll",
-      "member.card2.item3": "3 × Audio mit Gamma-Overlay",
-      "member.card2.action": "→ Benachrichtigung anfordern",
-      "member.card3.desc": "Einschlafzeit unter 10 Minuten — reproduzierbar. Theta-Induktion, konditionierter Schlaf-Anker.",
-      "member.card3.item1": "Sleep-Anchor Protokoll",
-      "member.card3.item2": "Einschlaf-Audio mit Theta 6Hz",
-      "member.card4.desc": "HRV-basiert. 6 Minuten. Für Einsatzkräfte, Athleten und alle mit strukturell hohem Cortisol-Niveau.",
-      "member.card4.item1": "Stress-Response Protokoll",
-      "member.card4.item2": "HRV-Reset Audio",
-      "member.card5.desc": "3 Induktionen: kreativ / analytisch / athletisch. 5–8 Min. Danach 90 Min stabiler Zielzustand.",
-      "member.card5.item1": "3 × Flow-Protokoll (Varianten)",
-      "member.card5.item2": "3 × Audio-Induktion",
-      "member.card6.badge": "Ab VIP aktiv",
-      "member.card6.title": "Custom Builder + Community",
-      "member.card6.desc": "Persönliches Skript. Monatliche Live Q&As. Discord FFM-777. Wöchentlicher Content-Rhythmus.",
-      "member.card6.item1": "Discord FFM-777 Einladung",
-      "member.card6.item1status": "Link per Mail",
-      "member.card6.item2": "Monatliches Live Q&A",
-      "member.card6.item2status": "Termine folgen",
-      "member.card6.item3": "Custom Script Builder",
-      "member.card6.action": "→ Discord-Link anfordern",
-      "member.notifyMe": "→ Notify me",
-      "member.status.ready": "Bereit",
-      "member.status.soon": "Bald",
-      "wheel.label": "Nur für VIP-Mitglieder",
-      "wheel.title": "🎁 Dein VIP-Glücksrad wartet",
-      "wheel.cta": "Jetzt drehen →",
-      "upsell.label": "Nächster Level",
-      "upsell.title": "1:1 Custom Session — Persönliches Skript auf Anfrage",
-      "upsell.cta": "Termin anfragen →",
-      "internal.link": "Intern: Warum unsere Texte nie befehlen →",
-    },
-    en: {
-      "nav.home": "← Home",
-      "hero.title": "7 Protocols.<br/>1 System.<br/><em>No bullshit.</em>",
-      "hero.ctaRequest": "✉ Request",
-      "hero.sub": "Let's build relaxation as training: science-based, vagus nerve, Pavlovian conditioning, Beta→Theta. Everything you need to train your nervous system systematically — measurable, reproducible, on demand.",
-      "hero.quizLink": "Not sure what fits you? → In-depth intake quiz",
-      "proto.kicker": "What you get",
-      "proto.title": "The complete<br/><em>Protocol System.</em>",
-      "proto.sub": "Each protocol is a standalone training system — built on top of each other, stackable, scientifically grounded.",
-      "proto.card1.desc": "The base protocol. 30-day conditioning plan. Pavlovian conditioning meets the vagus nerve. 90-second neural reset — on demand.",
-      "proto.card1.lock": "→ Available instantly after login",
-      "proto.card2.desc": "3 minutes before your deep-work block. Gamma activation, attention anchoring, working-memory priming. For reproducible flow state.",
-      "proto.card2.lock": "→ Coming this month",
-      "proto.card3.title": "Sleep-Anchor Protocol",
-      "proto.card3.desc": "Falling asleep in under 10 minutes — reproducibly. 4-7-8 breathing + modified PMR sequence + conditioned sleep anchor.",
-      "proto.card4.title": "Stress-Response Calibration",
-      "proto.card4.desc": "HRV-based protocol for chronically elevated cortisol. 6 minutes. For first responders, athletes, shift workers.",
-      "proto.card5.title": "Flow-State Induction",
-      "proto.card5.desc": "3 differentiated induction sequences: creative / analytical / athletic. 5–8 minutes invested, 90 minutes of stable target state.",
-      "proto.card5.lock": "→ Q4 2026",
-      "proto.card6.title": "Custom Script Builder + Community",
-      "proto.card6.desc": "A personal hypnosis script built around your goals. Monthly community calls. Q&A archive. Discord FFM-777.",
-      "proto.card6.lock": "→ Once VIP is active",
-      "obj.kicker": "Common objections",
-      "obj.title": "<em>Sounds esoteric?</em> It isn't.",
-      "obj.card1.q": "“Sounds esoteric.”",
-      "obj.card1.a": "Pure conditioning, no belief required. Pavlov, 1897: a fixed stimulus, a learned response. The sock is just the stimulus.",
-      "obj.card2.q": "“Too simple.”",
-      "obj.card2.a": "Pavlov only needed a bell. The principle is simple. The consequence isn't: an automatic reset, anytime, without willpower.",
-      "obj.card3.q": "“Does this actually work?”",
-      "obj.card3.a": "The first test takes 90 seconds. The more consistently you track sleep onset time and HRV over three weeks, the clearer you see whether it works for you.",
-      "obj.card4.q": "“I don't have time for protocols.”",
-      "obj.card4.a": "The shorter the protocol, the easier it is to stick with: 90 seconds in the application phase. The build-up phase takes 5 minutes a day over 21 days. After that: automatic.",
-      "footer.home": "Home",
-      "footer.impressum": "Imprint",
-      "footer.datenschutz": "Privacy Policy",
-      "footer.copy": "© 2026 mindful7777 · André Schwarz · Frankfurt · WHY NOT? BE THE CHANGE. · All content is for relaxation purposes. Not a substitute for medical advice.",
-      "member.logout": "🔒 Logout",
-      "member.hero.title": "Welcome back.<br/><em>Your stack awaits.</em>",
-      "member.hero.sub": "Here are all your protocols. Start with 7777-1 if you're new — everything else builds on top of it.",
-      "member.stats.protocols": "Protocols live",
-      "member.stats.daysNum": "21 days",
-      "member.stats.days": "Base conditioning",
-      "member.stats.monthlyNum": "Monthly",
-      "member.stats.monthly": "New protocols",
-      "member.proto.kicker": "Your Protocols",
-      "member.card1.desc": "The base protocol. 30-day conditioning plan. Start here — everything else builds on this.",
-      "member.card1.item1": "30-day conditioning plan (PDF)",
-      "member.card1.item2": "10-min induction audio (MP3)",
-      "member.card1.item3": "HRV tracking template",
-      "member.card1.item4": "Anchor install sequence",
-      "member.card1.action": "Download coming soon",
-      "member.card2.badge": "⚙ In production",
-      "member.card2.desc": "3 minutes before your deep-work block. Gamma activation, attention anchoring. Coming this month.",
-      "member.card2.item1": "Pre-work reset protocol",
-      "member.card2.item2": "Deep-focus anchor protocol",
-      "member.card2.item3": "3 × audio with gamma overlay",
-      "member.card2.action": "→ Notify me",
-      "member.card3.desc": "Falling asleep in under 10 minutes — reproducibly. Theta induction, conditioned sleep anchor.",
-      "member.card3.item1": "Sleep-Anchor protocol",
-      "member.card3.item2": "Sleep audio with theta 6Hz",
-      "member.card4.desc": "HRV-based. 6 minutes. For first responders, athletes, and anyone with structurally elevated cortisol.",
-      "member.card4.item1": "Stress-Response protocol",
-      "member.card4.item2": "HRV reset audio",
-      "member.card5.desc": "3 inductions: creative / analytical / athletic. 5–8 min. Then 90 min of stable target state.",
-      "member.card5.item1": "3 × flow protocol (variants)",
-      "member.card5.item2": "3 × audio induction",
-      "member.card6.badge": "Once VIP is active",
-      "member.card6.title": "Custom Builder + Community",
-      "member.card6.desc": "A personal script. Monthly live Q&As. Discord FFM-777. Weekly content rhythm.",
-      "member.card6.item1": "Discord FFM-777 invite",
-      "member.card6.item1status": "Link by email",
-      "member.card6.item2": "Monthly live Q&A",
-      "member.card6.item2status": "Dates to follow",
-      "member.card6.item3": "Custom Script Builder",
-      "member.card6.action": "→ Request Discord link",
-      "member.notifyMe": "→ Notify me",
-      "member.status.ready": "Ready",
-      "member.status.soon": "Soon",
-      "wheel.label": "VIP members only",
-      "wheel.title": "🎁 Your VIP wheel is waiting",
-      "wheel.cta": "Spin now →",
-      "upsell.label": "Next level",
-      "upsell.title": "1:1 Custom Session — personal script on request",
-      "upsell.cta": "Request appointment →",
-      "internal.link": "Internal: why our copy never gives orders →",
-    },
-    fr: {
-      "nav.home": "← Accueil",
-      "hero.title": "7 protocoles.<br/>1 système.<br/><em>Zéro bullshit.</em>",
-      "hero.ctaRequest": "✉ Demander",
-      "hero.sub": "Construisons la détente comme un entraînement : fondé sur la science, nerf vague, conditionnement pavlovien, Bêta→Thêta. Tout ce qu'il te faut pour entraîner ton système nerveux de façon systématique — mesurable, reproductible, on demand.",
-      "hero.quizLink": "Pas sûr(e) de ce qui te convient ? → Questionnaire approfondi",
-      "proto.kicker": "Ce que tu obtiens",
-      "proto.title": "Le système<br/><em>Protocol complet.</em>",
-      "proto.sub": "Chaque protocole est un système d'entraînement autonome — construit sur les précédents, empilable, scientifiquement fondé.",
-      "proto.card1.desc": "Le protocole de base. Plan de conditionnement sur 30 jours. Le conditionnement pavlovien rencontre le nerf vague. Reset neuronal de 90 secondes — on demand.",
-      "proto.card1.lock": "→ Disponible immédiatement après connexion",
-      "proto.card2.desc": "3 minutes avant ton bloc de deep-work. Activation gamma, ancrage de l'attention, amorçage de la mémoire de travail. Pour un flow-state reproductible.",
-      "proto.card2.lock": "→ Arrive ce mois-ci",
-      "proto.card3.title": "Sleep-Anchor Protocol",
-      "proto.card3.desc": "S'endormir en moins de 10 minutes — de façon reproductible. Respiration 4-7-8 + séquence PMR modifiée + ancre de sommeil conditionnée.",
-      "proto.card4.title": "Calibrage Stress-Response",
-      "proto.card4.desc": "Protocole basé sur la VFC pour un cortisol chroniquement élevé. 6 minutes. Pour les intervenants d'urgence, athlètes, travailleurs postés.",
-      "proto.card5.title": "Induction Flow-State",
-      "proto.card5.desc": "3 séquences d'induction différenciées : créative / analytique / athlétique. 5–8 minutes investies, 90 minutes d'état cible stable.",
-      "proto.card5.lock": "→ T4 2026",
-      "proto.card6.title": "Custom Script Builder + Community",
-      "proto.card6.desc": "Un script d'hypnose personnel selon tes objectifs. Appels communautaires mensuels. Archive Q&A. Discord FFM-777.",
-      "proto.card6.lock": "→ Dès l'activation VIP",
-      "obj.kicker": "Objections fréquentes",
-      "obj.title": "<em>Ça sonne ésotérique ?</em> Pas du tout.",
-      "obj.card1.q": "« Ça sonne ésotérique. »",
-      "obj.card1.a": "Du pur conditionnement, aucune croyance requise. Pavlov, 1897 : un stimulus fixe, une réponse apprise. La chaussette n'est que le stimulus.",
-      "obj.card2.q": "« Trop simple. »",
-      "obj.card2.a": "Pavlov n'avait besoin que d'une cloche. Le principe est simple. La conséquence, non : un reset automatique, à tout moment, sans effort de volonté.",
-      "obj.card3.q": "« Est-ce que ça marche vraiment ? »",
-      "obj.card3.a": "Le premier test prend 90 secondes. Plus tu mesures régulièrement le temps d'endormissement et la VFC pendant trois semaines, plus il est clair si ça fonctionne pour toi.",
-      "obj.card4.q": "« Je n'ai pas le temps pour des protocoles. »",
-      "obj.card4.a": "Plus le protocole est court, plus il est facile de s'y tenir : 90 secondes en phase d'application. La phase de mise en place prend 5 minutes par jour pendant 21 jours. Ensuite : automatique.",
-      "footer.home": "Accueil",
-      "footer.impressum": "Mentions légales",
-      "footer.datenschutz": "Confidentialité",
-      "footer.copy": "© 2026 mindful7777 · André Schwarz · Francfort · WHY NOT? BE THE CHANGE. · Tous les contenus sont destinés à la détente. Ne remplacent pas un avis médical.",
-      "member.logout": "🔒 Déconnexion",
-      "member.hero.title": "Bon retour.<br/><em>Ton stack t'attend.</em>",
-      "member.hero.sub": "Voici tous tes protocoles. Commence par 7777-1 si tu es nouveau — tout le reste s'appuie dessus.",
-      "member.stats.protocols": "Protocoles en ligne",
-      "member.stats.daysNum": "21 jours",
-      "member.stats.days": "Conditionnement de base",
-      "member.stats.monthlyNum": "Mensuel",
-      "member.stats.monthly": "Nouveaux protocoles",
-      "member.proto.kicker": "Tes protocoles",
-      "member.card1.desc": "Le protocole de base. Plan de conditionnement sur 30 jours. Commence ici — tout le reste s'appuie dessus.",
-      "member.card1.item1": "Plan de conditionnement 30 jours (PDF)",
-      "member.card1.item2": "Audio d'induction 10 min (MP3)",
-      "member.card1.item3": "Modèle de suivi VFC",
-      "member.card1.item4": "Séquence d'installation de l'ancre",
-      "member.card1.action": "Téléchargement bientôt disponible",
-      "member.card2.badge": "⚙ En production",
-      "member.card2.desc": "3 minutes avant ton bloc de deep-work. Activation gamma, ancrage de l'attention. Arrive ce mois-ci.",
-      "member.card2.item1": "Protocole de reset pré-travail",
-      "member.card2.item2": "Protocole d'ancre deep-focus",
-      "member.card2.item3": "3 × audio avec overlay gamma",
-      "member.card2.action": "→ M'avertir",
-      "member.card3.desc": "S'endormir en moins de 10 minutes — de façon reproductible. Induction thêta, ancre de sommeil conditionnée.",
-      "member.card3.item1": "Protocole Sleep-Anchor",
-      "member.card3.item2": "Audio de sommeil avec thêta 6Hz",
-      "member.card4.desc": "Basé sur la VFC. 6 minutes. Pour les intervenants d'urgence, athlètes et toute personne avec un cortisol structurellement élevé.",
-      "member.card4.item1": "Protocole Stress-Response",
-      "member.card4.item2": "Audio reset VFC",
-      "member.card5.desc": "3 inductions : créative / analytique / athlétique. 5–8 min. Puis 90 min d'état cible stable.",
-      "member.card5.item1": "3 × protocole Flow (variantes)",
-      "member.card5.item2": "3 × induction audio",
-      "member.card6.badge": "Dès l'activation VIP",
-      "member.card6.title": "Custom Builder + Communauté",
-      "member.card6.desc": "Un script personnel. Live Q&A mensuels. Discord FFM-777. Rythme de contenu hebdomadaire.",
-      "member.card6.item1": "Invitation Discord FFM-777",
-      "member.card6.item1status": "Lien par e-mail",
-      "member.card6.item2": "Live Q&A mensuel",
-      "member.card6.item2status": "Dates à venir",
-      "member.card6.item3": "Custom Script Builder",
-      "member.card6.action": "→ Demander le lien Discord",
-      "member.notifyMe": "→ M'avertir",
-      "member.status.ready": "Prêt",
-      "member.status.soon": "Bientôt",
-      "wheel.label": "Réservé aux membres VIP",
-      "wheel.title": "🎁 Ta roue VIP t'attend",
-      "wheel.cta": "Tourner maintenant →",
-      "upsell.label": "Niveau suivant",
-      "upsell.title": "Session 1:1 personnalisée — script personnel sur demande",
-      "upsell.cta": "Demander un rendez-vous →",
-      "internal.link": "Interne : pourquoi nos textes ne donnent jamais d'ordres →",
-    },
-    es: {
-      "nav.home": "← Inicio",
-      "hero.title": "7 protocolos.<br/>1 sistema.<br/><em>Cero tonterías.</em>",
-      "hero.ctaRequest": "✉ Solicitar",
-      "hero.sub": "Construyamos la relajación como entrenamiento: basado en ciencia, nervio vago, condicionamiento pavloviano, Beta→Theta. Todo lo que necesitas para entrenar tu sistema nervioso de forma sistemática — medible, reproducible, on demand.",
-      "hero.quizLink": "¿No estás seguro/a de qué te conviene? → Cuestionario detallado",
-      "proto.kicker": "Lo que obtienes",
-      "proto.title": "El sistema<br/><em>Protocol completo.</em>",
-      "proto.sub": "Cada protocolo es un sistema de entrenamiento independiente — construido sobre los anteriores, apilable, con base científica.",
-      "proto.card1.desc": "El protocolo base. Plan de condicionamiento de 30 días. El condicionamiento pavloviano se encuentra con el nervio vago. Reset neuronal de 90 segundos — on demand.",
-      "proto.card1.lock": "→ Disponible al instante tras iniciar sesión",
-      "proto.card2.desc": "3 minutos antes de tu bloque de deep-work. Activación gamma, anclaje de la atención, preparación de la memoria de trabajo. Para un flow-state reproducible.",
-      "proto.card2.lock": "→ Llega este mes",
-      "proto.card3.title": "Sleep-Anchor Protocol",
-      "proto.card3.desc": "Dormirte en menos de 10 minutos — de forma reproducible. Respiración 4-7-8 + secuencia PMR modificada + ancla de sueño condicionada.",
-      "proto.card4.title": "Calibración Stress-Response",
-      "proto.card4.desc": "Protocolo basado en la VFC para un cortisol crónicamente elevado. 6 minutos. Para personal de emergencias, atletas, trabajadores por turnos.",
-      "proto.card5.title": "Inducción Flow-State",
-      "proto.card5.desc": "3 secuencias de inducción diferenciadas: creativa / analítica / atlética. 5–8 minutos de inversión, 90 minutos de estado objetivo estable.",
-      "proto.card5.lock": "→ T4 2026",
-      "proto.card6.title": "Custom Script Builder + Community",
-      "proto.card6.desc": "Un guion de hipnosis personal según tus objetivos. Llamadas mensuales de la comunidad. Archivo de Q&A. Discord FFM-777.",
-      "proto.card6.lock": "→ En cuanto el VIP esté activo",
-      "obj.kicker": "Objeciones frecuentes",
-      "obj.title": "<em>¿Suena esotérico?</em> No lo es.",
-      "obj.card1.q": "«Suena esotérico.»",
-      "obj.card1.a": "Puro condicionamiento, sin necesidad de creer. Pavlov, 1897: un estímulo fijo, una respuesta aprendida. El calcetín es solo el estímulo.",
-      "obj.card2.q": "«Demasiado simple.»",
-      "obj.card2.a": "Pavlov solo necesitaba una campana. El principio es simple. La consecuencia, no: un reset automático, en cualquier momento, sin fuerza de voluntad.",
-      "obj.card3.q": "«¿Esto realmente funciona?»",
-      "obj.card3.a": "La primera prueba lleva 90 segundos. Cuanto más constante midas el tiempo para dormirte y la VFC durante tres semanas, más claro verás si funciona para ti.",
-      "obj.card4.q": "«No tengo tiempo para protocolos.»",
-      "obj.card4.a": "Cuanto más corto es el protocolo, más fácil es mantenerlo: 90 segundos en fase de aplicación. La fase de instalación toma 5 minutos al día durante 21 días. Después: automático.",
-      "footer.home": "Inicio",
-      "footer.impressum": "Aviso legal",
-      "footer.datenschutz": "Privacidad",
-      "footer.copy": "© 2026 mindful7777 · André Schwarz · Fráncfort · WHY NOT? BE THE CHANGE. · Todo el contenido es para relajación. No sustituye el consejo médico.",
-      "member.logout": "🔒 Cerrar sesión",
-      "member.hero.title": "Bienvenido de nuevo.<br/><em>Tu stack te espera.</em>",
-      "member.hero.sub": "Aquí están todos tus protocolos. Empieza con 7777-1 si eres nuevo — todo lo demás se basa en él.",
-      "member.stats.protocols": "Protocolos activos",
-      "member.stats.daysNum": "21 días",
-      "member.stats.days": "Condicionamiento base",
-      "member.stats.monthlyNum": "Mensual",
-      "member.stats.monthly": "Nuevos protocolos",
-      "member.proto.kicker": "Tus protocolos",
-      "member.card1.desc": "El protocolo base. Plan de condicionamiento de 30 días. Empieza aquí — todo lo demás se basa en esto.",
-      "member.card1.item1": "Plan de condicionamiento de 30 días (PDF)",
-      "member.card1.item2": "Audio de inducción de 10 min (MP3)",
-      "member.card1.item3": "Plantilla de seguimiento VFC",
-      "member.card1.item4": "Secuencia de instalación del ancla",
-      "member.card1.action": "Descarga disponible en breve",
-      "member.card2.badge": "⚙ En producción",
-      "member.card2.desc": "3 minutos antes de tu bloque de deep-work. Activación gamma, anclaje de la atención. Llega este mes.",
-      "member.card2.item1": "Protocolo de reset previo al trabajo",
-      "member.card2.item2": "Protocolo de ancla deep-focus",
-      "member.card2.item3": "3 × audio con overlay gamma",
-      "member.card2.action": "→ Avisarme",
-      "member.card3.desc": "Dormirte en menos de 10 minutos — de forma reproducible. Inducción theta, ancla de sueño condicionada.",
-      "member.card3.item1": "Protocolo Sleep-Anchor",
-      "member.card3.item2": "Audio de sueño con theta 6Hz",
-      "member.card4.desc": "Basado en la VFC. 6 minutos. Para personal de emergencias, atletas y cualquiera con cortisol estructuralmente elevado.",
-      "member.card4.item1": "Protocolo Stress-Response",
-      "member.card4.item2": "Audio reset VFC",
-      "member.card5.desc": "3 inducciones: creativa / analítica / atlética. 5–8 min. Luego 90 min de estado objetivo estable.",
-      "member.card5.item1": "3 × protocolo Flow (variantes)",
-      "member.card5.item2": "3 × inducción de audio",
-      "member.card6.badge": "En cuanto el VIP esté activo",
-      "member.card6.title": "Custom Builder + Comunidad",
-      "member.card6.desc": "Un guion personal. Q&A en vivo mensuales. Discord FFM-777. Ritmo de contenido semanal.",
-      "member.card6.item1": "Invitación a Discord FFM-777",
-      "member.card6.item1status": "Enlace por correo",
-      "member.card6.item2": "Q&A en vivo mensual",
-      "member.card6.item2status": "Fechas por confirmar",
-      "member.card6.item3": "Custom Script Builder",
-      "member.card6.action": "→ Solicitar enlace de Discord",
-      "member.notifyMe": "→ Avisarme",
-      "member.status.ready": "Listo",
-      "member.status.soon": "Pronto",
-      "wheel.label": "Solo para miembros VIP",
-      "wheel.title": "🎁 Tu ruleta VIP te espera",
-      "wheel.cta": "Girar ahora →",
-      "upsell.label": "Siguiente nivel",
-      "upsell.title": "Sesión 1:1 personalizada — guion personal a petición",
-      "upsell.cta": "Solicitar cita →",
-      "internal.link": "Interno: por qué nuestros textos nunca dan órdenes →",
-    }
-  };
-
-  function setLang(lang){
-    const dict = I18N[lang] || I18N.de;
-    document.querySelectorAll("[data-i18n]").forEach(function(el){
-      const key = el.getAttribute("data-i18n");
-      if (dict[key] !== undefined) el.innerHTML = dict[key];
-    });
-    document.querySelectorAll(".lang-btn[data-lang]").forEach(function(b){
-      b.classList.toggle("active", b.dataset.lang === lang);
-    });
-    document.documentElement.setAttribute("lang", lang);
-    localStorage.setItem(LANG_KEY, lang);
-  }
-
-  const urlLang = new URLSearchParams(location.search).get("lang");
-  const initialLang = (urlLang && I18N[urlLang]) ? urlLang : (localStorage.getItem(LANG_KEY) || "de");
-  setLang(initialLang);
+const i18n={en:{
+  "meta.title":"VIP area for readers · mindful7777",
+  "meta.desc":"Free for readers of the book: tools, templates and new protocols from the mindful7777 stack. Access with a password you receive by email.",
+  "nav.book":"Book",
+  "hero.badge":"Reader bonus · free",
+  "hero.h":"The VIP area for readers.",
+  "hero.sub":"The book explains the system. The VIP area is where you put it to work: tools, templates and new protocols from the mindful7777 stack – measurable, reproducible, on demand.",
+  "hero.cta":"Request access","hero.login":"Have a password? Log in →",
+  "how.h":'<span class="n">01</span>How to get in',
+  "how.s1":"Enter your email address below.","how.s2":"Click the link in the confirmation email.",
+  "how.s3":'<a href="vip/">Log in</a> with the password from your welcome email.',
+  "how.note":"You will find the link to this page in the book. If the password changes, you will get the new one by email.",
+  "now.h":'<span class="n">02</span>What is inside',
+  "now.1.k":"Tool","now.1.h":"Breath timer","now.1.p":"The pacer for the Sock-Anchor pairing phase: a fixed rhythm, the same every time.",
+  "now.2.k":"Guide","now.2.h":"The 7-protocol stack","now.2.p":"How the protocols build on each other – from the first anchor to a reset on demand.",
+  "now.3.h":"Sock-Anchor to read along","now.3.p":"Induction script, calibration and weekly plan to work through.",
+  "now.4.h":"VIP wheel","now.4.p":"Spin once a day – prompts and small extras for members.",
+  "now.5.k":"Audio · in production","now.5.h":"Guided Sock-Anchor session","now.5.p":"The audio session (DE/EN) is being produced. Members get an email as soon as it is online.",
+  "stack.h":'<span class="n">03</span>The stack keeps growing',
+  "stack.p":"Each protocol is a training of its own, built on the previous one and stackable. New protocols land in the VIP area – at no extra cost for readers.",
+  "st.live":"Live","st.prod":"In progress","st.plan":"Planned",
+  "p1.p":"The base protocol: 30-day conditioning plan, Pavlov meets the vagus nerve, 90-second reset on demand. Breath timer and eBook are online, the audio follows.",
+  "p2.p":"3 minutes before your deep-work block: attention anchoring and a fixed start routine for reproducible focus.",
+  "p3.h":"Sleep-Anchor Protocol","p3.p":"Goal: fall asleep faster, with 4-7-8 breathing, a modified PMR sequence and a conditioned sleep anchor.",
+  "p4.h":"Stress-response calibration","p4.p":"HRV-based 6-minute protocol for people under constant high load – first responders, athletes, shift workers.",
+  "p5.h":"Flow-state induction","p5.p":"Three induction sequences – creative, analytical, athletic – for a stable working state.",
+  "p6.h":"Script Builder + community","p6.p":"Personal scripts built around your goals, a Q&amp;A archive and exchange in the FFM-777 Discord.",
+  "obj.h":'<span class="n">04</span><em>Sounds esoteric?</em> It isn’t.',
+  "o1.q":"“Sounds esoteric.”","o1.a":"Pure conditioning, no belief required. Pavlov, 1897: a fixed stimulus, a learned response. The sock is just the stimulus.",
+  "o2.q":"“Too simple.”","o2.a":"Pavlov only needed a bell. The principle is simple, the consequence isn’t: a reset you can call up any time.",
+  "o3.q":"“Does it actually work?”","o3.a":"The first test takes 90 seconds. Track sleep onset and HRV over three weeks – then you see whether it works for you.",
+  "o4.q":"“No time for protocols.”","o4.a":"90 seconds when applying it. Building it takes 5 minutes a day over 21 days.",
+  "acc.eyebrow":"Free for readers","acc.h":"Request access",
+  "acc.p":"Enter your email address. After confirming, you automatically get your welcome email with the VIP password.",
+  "form.label":"Your email address","form.submit":"Request access",
+  "form.consent":'I want to receive the VIP access details and occasional news about the book by email. Unsubscribe any time via the link in every email. Details in the <a href="datenschutz-en.html#kit">privacy policy</a>.',
+  "acc.login":'Already have your password? <a href="vip/">Go to login →</a>',
+  "acc.book":'No book yet? <a href="buch.html">More about the book →</a> · Prefer 1:1? <a href="fernsitzungen.html">Request a session →</a>',
+  "f.home":"Home","f.imp":"Legal notice","f.ds":"Privacy",
+  "f.copy":"© 2026 mindful7777 · Frankfurt · WHY NOT? BE THE CHANGE. · All content is for relaxation. Not a substitute for medical advice."
+}};
+const B=window.MINDFUL_BUCH||{};
+if(B.kitFormId&&/^\d+$/.test(B.kitFormId))document.getElementById('signup').action='https://app.kit.com/forms/'+B.kitFormId+'/subscriptions';
+const nodes=document.querySelectorAll('[data-i18n]');const defaults={};
+nodes.forEach(n=>defaults[n.dataset.i18n]=n.tagName==='META'?n.content:n.innerHTML);
+function setLang(lang){
+  lang=lang==='en'?'en':'de';const d=i18n[lang]||{};
+  nodes.forEach(n=>{const k=n.dataset.i18n,v=d[k]??defaults[k];if(n.tagName==='META')n.content=v;else if(n.tagName==='TITLE')n.textContent=v;else n.innerHTML=v;});
+  document.documentElement.lang=lang;
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));
+  document.getElementById('imp').href=lang==='en'?'impressum-en.html':'impressum.html';
+  document.getElementById('ds').href=lang==='en'?'datenschutz-en.html':'datenschutz.html';
+  try{localStorage.setItem('m7_lang',lang);}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+let start='de';
+try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de';}catch(e){}
+setLang(start);
 </script>
-
-<style>#wm-spiral{position:fixed;right:14px;bottom:14px;width:54px;height:54px;z-index:5;opacity:.38;pointer-events:none}#wm-spiral svg{width:100%;height:100%;display:block}@media print{#wm-spiral{display:none}}</style>
-<div id="wm-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
 </body>
 </html>
