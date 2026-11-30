@@ -110,6 +110,17 @@
   @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
   .reveal{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}
   .reveal.visible{opacity:1;transform:none}
+  .join-btns{max-width:100%}
+  .join-btns a{width:280px;max-width:100%;text-align:center}
+  .join-form{max-width:480px;margin:0 auto;text-align:left}
+  .join-row{display:flex}
+  .join-input{flex:1 1 auto;min-width:0;background:var(--glass);border:1px solid var(--glass-border);border-right:none;color:var(--white);padding:16px 20px;font-family:'Space Mono',monospace;font-size:.85rem;outline:none}
+  .join-input:focus{border-color:var(--orange)}
+  .join-row .btn-primary{clip-path:none;flex:none}
+  .join-consent{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-family:'Space Mono',monospace;font-size:.68rem;line-height:1.6;color:rgba(240,240,236,.55)}
+  .join-consent input{flex:none;margin-top:3px;accent-color:var(--orange)}
+  .join-consent a{color:var(--orange);text-decoration:underline}
+  @media(max-width:480px){.join-row{flex-direction:column}.join-input{border-right:1px solid var(--glass-border);border-bottom:none}.proto-table th{padding:12px 6px;letter-spacing:.06em}.proto-table td{padding:14px 6px;font-size:.82rem;hyphens:auto;overflow-wrap:anywhere}}
   @media(max-width:768px){nav{padding:16px 20px}nav ul{display:none}.anchor-grid,.phase-strip{grid-template-columns:1fr}.phase-block.beta{border-right:none;border-bottom:1px solid var(--glass-border)}.phase-block.theta{border-left:none;border-top:1px solid var(--glass-border)}section{padding:60px 20px}footer{flex-direction:column;text-align:center}.lang-switch{right:20px;top:70px}.join-actions{flex-direction:column;align-items:center}}
 </style>
 </head>
@@ -229,14 +240,17 @@
         <span class="qr-label" style="color:rgba(126,232,250,.3);">intelligentresponder-max.github.io</span>
       </div>
       <div class="join-btns">
-        <a href="vip.html?lang=en" class="btn-primary" style="width:280px;text-align:center;">VIP BONUS FOR READERS</a>
-        <a href="https://wa.me/4916346922255" class="btn-ghost" target="_blank" rel="noopener" style="width:280px;text-align:center;border-color:rgba(126,232,250,.3);color:var(--ice);">📅 BOOK AN INDIVIDUAL SESSION</a>
+        <a href="vip.html?lang=en" class="btn-primary">VIP BONUS FOR READERS</a>
+        <a href="https://wa.me/4916346922255" class="btn-ghost" target="_blank" rel="noopener" style="border-color:rgba(126,232,250,.3);color:var(--ice);">📅 BOOK AN INDIVIDUAL SESSION</a>
 </div>
     </div>
-    <div style="display:flex;max-width:480px;margin:0 auto">
-      <input style="flex:1;background:var(--glass);border:1px solid var(--glass-border);border-right:none;color:var(--white);padding:16px 20px;font-family:'Space Mono',monospace;font-size:.85rem;outline:none" type="email" placeholder="Your email address">
-      <button class="btn-primary" style="clip-path:none;">Activate</button>
-    </div>
+    <form class="join-form" id="signup" method="post" action="https://app.kit.com/forms/9493952/subscriptions">
+      <div class="join-row">
+        <input class="join-input" type="email" name="email_address" required autocomplete="email" placeholder="Your email address" aria-label="Email address for the reader bonus">
+        <button class="btn-primary" type="submit">Activate</button>
+      </div>
+      <label class="join-consent"><input type="checkbox" required> <span>I want to receive the VIP access details and occasional news about the book by email. Unsubscribe any time via the link in every email. Details in the <a href="datenschutz-en.html#kit">privacy policy</a>.</span></label>
+    </form>
   </div>
 
   <!-- FOOTER -->
@@ -245,8 +259,8 @@
     <ul class="footer-links">
       <li><a href="blog/">Blog</a></li>
       <li><a href="ares-transformation.html">DE</a></li>
-      <li><a href="impressum.html">Imprint</a></li>
-      <li><a href="datenschutz.html">Privacy</a></li>
+      <li><a href="impressum-en.html">Imprint</a></li>
+      <li><a href="datenschutz-en.html">Privacy</a></li>
     </ul>
     <p class="footer-copy">© 2026 Ares Transformation · mindful7777</p>
   </footer>
@@ -255,6 +269,11 @@
 <script>
   const obs=new IntersectionObserver((e)=>{e.forEach((en,idx)=>{if(en.isIntersecting)setTimeout(()=>en.target.classList.add('visible'),idx*80)});},{threshold:0.1});
   document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+<script src="assets/buch-config.js"></script>
+<script>
+  (function(){var B=window.MINDFUL_BUCH||{};if(B.kitFormId&&/^\d+$/.test(B.kitFormId))document.getElementById('signup').action='https://app.kit.com/forms/'+B.kitFormId+'/subscriptions';})();
+</script>
 <style>#wm-spiral{position:fixed;right:14px;bottom:14px;width:54px;height:54px;z-index:5;opacity:.38;pointer-events:none}#wm-spiral svg{width:100%;height:100%;display:block}@media print{#wm-spiral{display:none}}</style>
 <div id="wm-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
 </body>
