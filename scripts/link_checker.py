@@ -102,6 +102,9 @@ def get_all_files():
         if ".git" not in f.parts
         and "node_modules" not in f.parts
         and "output" not in f.parts
+        # archiv/ = eingefrorene Altstaende, verweisen auf geloeschte Seiten
+        # (z. B. pages/) und werden von keiner aktiven Seite verlinkt
+        and f.relative_to(REPO_ROOT).parts[0] != "archiv"
         and f.name not in IGNORE_FILES
     ]
 
@@ -109,14 +112,21 @@ def extract_links(content, file_path):
     """Extrahiert alle href, src, action Attribute aus HTML/CSS/JS."""
     links = []
     patterns = [
-        r'href=["\']([^"\']+)["\']',
-        r'src=["\']([^"\']+)["\']',
-        r'action=["\']([^"\']+)["\']',
-        r'url\(["\']?([^"\')\s]+)["\']?\)',   # CSS url()
-        r'import\s+["\']([^"\']+)["\']',       # JS import
+        (r'href=["\']([^"\']+)["\']', re.IGNORECASE),
+        (r'src=["\']([^"\']+)["\']', re.IGNORECASE),
+        (r'action=["\']([^"\']+)["\']', re.IGNORECASE),
+        # CSS url(): nur kleingeschrieben und nicht Teil eines Bezeichners,
+        # sonst trifft es JS wie new URL(location.href) / createObjectURL(blob)
+        (r'(?<![\w.$])url\(["\']?([^"\')\s]+)["\']?\)', 0),
+        (r'import\s+["\']([^"\']+)["\']', 0),     # JS import
     ]
-    for pat in patterns:
-        for m in re.finditer(pat, content, re.IGNORECASE):
+    for pat, flags in patterns:
+        for m in re.finditer(pat, content, flags):
+            # In JS zusammengesetzte Strings ('result-' + type + '.html')
+            # sind keine statischen Pfade
+            if content[m.end():m.end() + 3].lstrip().startswith("+") or \
+               content[max(0, m.start(1) - 4):m.start(1) - 1].rstrip().endswith("+"):
+                continue
             links.append(m.group(1).strip())
     return links
 
