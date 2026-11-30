@@ -100,8 +100,6 @@
   .qr-wrap{display:flex;flex-direction:column;align-items:center;gap:12px}
   .qr-img{width:180px;height:180px;display:block;border:1px solid var(--glass-border);padding:8px;background:rgba(255,255,255,.03)}
   .qr-label{font-family:'Space Mono',monospace;font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,240,236,.25)}
-  .join-form{display:flex;max-width:480px;margin:0 auto 0}
-  .join-input{flex:1;background:var(--glass);border:1px solid var(--glass-border);border-right:none;color:var(--white);padding:16px 20px;font-family:'Space Mono',monospace;font-size:.85rem;outline:none}
   footer{border-top:1px solid var(--glass-border);padding:40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
   .footer-logo{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:.15em}
   .footer-logo span{color:var(--orange)}
@@ -112,6 +110,17 @@
   @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
   .reveal{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}
   .reveal.visible{opacity:1;transform:none}
+  .join-btns{max-width:100%}
+  .join-btns a{width:280px;max-width:100%;text-align:center}
+  .join-form{max-width:480px;margin:0 auto;text-align:left}
+  .join-row{display:flex}
+  .join-input{flex:1 1 auto;min-width:0;background:var(--glass);border:1px solid var(--glass-border);border-right:none;color:var(--white);padding:16px 20px;font-family:'Space Mono',monospace;font-size:.85rem;outline:none}
+  .join-input:focus{border-color:var(--orange)}
+  .join-row .btn-primary{clip-path:none;flex:none}
+  .join-consent{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-family:'Space Mono',monospace;font-size:.68rem;line-height:1.6;color:rgba(240,240,236,.55)}
+  .join-consent input{flex:none;margin-top:3px;accent-color:var(--orange)}
+  .join-consent a{color:var(--orange);text-decoration:underline}
+  @media(max-width:480px){.join-row{flex-direction:column}.join-input{border-right:1px solid var(--glass-border);border-bottom:none}.proto-table th{padding:12px 6px;letter-spacing:.06em}.proto-table td{padding:14px 6px;font-size:.82rem;hyphens:auto;overflow-wrap:anywhere}}
   @media(max-width:768px){nav{padding:16px 20px}nav ul{display:none}.anchor-grid,.phase-strip{grid-template-columns:1fr}.phase-block.beta{border-right:none;border-bottom:1px solid var(--glass-border)}.phase-block.theta{border-left:none;border-top:1px solid var(--glass-border)}section{padding:60px 20px}footer{flex-direction:column;text-align:center}.lang-switch{right:20px;top:70px}.join-actions{flex-direction:column;align-items:center}}
 </style>
 </head>
@@ -201,30 +210,31 @@
       <!-- Buttons -->
       <div class="join-btns">
         <!-- VIP-ANFRAGE -->
-        <a href="vip.html" class="btn-primary" style="width:280px;text-align:center;">
+        <a href="vip.html" class="btn-primary">
           VIP-BONUS FÜR LESER
         </a>
         <!-- AUDIO -->
         <a href="mailto:mindful7777@gmail.com?subject=Anfrage%20Audio-Sessions&amp;body=Hallo%2C%20bitte%20schickt%20mir%20die%20Audio-Sessions%20per%20E-Mail."
-           class="btn-ghost"
-           style="width:280px;text-align:center;">
+           class="btn-ghost">
           🎧 AUDIO-SESSIONS
         </a>
         <!-- BOOK SESSION -->
         <a href="https://wa.me/4916346922255"
            class="btn-ghost" target="_blank" rel="noopener"
-           style="width:280px;text-align:center;border-color:rgba(126,232,250,.3);color:var(--ice);">
+           style="border-color:rgba(126,232,250,.3);color:var(--ice);">
           📅 EINZELSITZUNG BUCHEN
         </a>
 </div>
 
     </div>
 
-    <!-- Email form -->
-    <div class="join-form">
-      <input class="join-input" type="email" placeholder="Deine E-Mail Adresse">
-      <button class="btn-primary" style="clip-path:none;">Aktivieren</button>
-    </div>
+    <form class="join-form" id="signup" method="post" action="https://app.kit.com/forms/9493952/subscriptions">
+      <div class="join-row">
+        <input class="join-input" type="email" name="email_address" required autocomplete="email" placeholder="Deine E-Mail-Adresse" aria-label="E-Mail-Adresse für den Leser-Bonus">
+        <button class="btn-primary" type="submit">Aktivieren</button>
+      </div>
+      <label class="join-consent"><input type="checkbox" required> <span>Ich möchte die Zugangsdaten zum VIP-Bereich und gelegentliche Neuigkeiten zum Buch per E-Mail erhalten. Abmeldung jederzeit über den Link in jeder Mail. Details in der <a href="datenschutz.html#kit">Datenschutzerklärung</a>.</span></label>
+    </form>
   </div>
 
   <footer>
@@ -242,6 +252,11 @@
 <script>
   const obs=new IntersectionObserver((e)=>{e.forEach((en,idx)=>{if(en.isIntersecting)setTimeout(()=>en.target.classList.add('visible'),idx*80)});},{threshold:0.1});
   document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+<script src="assets/buch-config.js"></script>
+<script>
+  (function(){var B=window.MINDFUL_BUCH||{};if(B.kitFormId&&/^\d+$/.test(B.kitFormId))document.getElementById('signup').action='https://app.kit.com/forms/'+B.kitFormId+'/subscriptions';})();
+</script>
 <style>#wm-spiral{position:fixed;right:14px;bottom:14px;width:54px;height:54px;z-index:5;opacity:.38;pointer-events:none}#wm-spiral svg{width:100%;height:100%;display:block}@media print{#wm-spiral{display:none}}</style>
 <div id="wm-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
 </body>
