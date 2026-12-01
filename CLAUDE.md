@@ -47,33 +47,45 @@ Sprach-Switcher: assets/lang.js (DE/EN auf allen Seiten)
 | Plattform | URL | Zweck |
 |-----------|-----|-------|
 | GitHub Pages | intelligentresponder-max.github.io/mindful7777 | Hosting |
-| Ko-fi | (entfernt 17.11.2026) | Alle Ko-fi-Links aus dem Repo entfernt; Zahlweg/Download-Auslieferung neu festlegen |
+| Amazon (KDP) | Buch-Links in assets/buch-config.js | Verkauf des Buchs – einziger Kaufweg |
+| Kit | Formular-ID in assets/buch-config.js | Leser-Bonus: Double-Opt-in → Mail mit VIP-Passwort |
 | Throne | throne.com/mindful7777 | Wishlist / Support |
 | Discord | FFM-777 Server | Community |
 
-Gumroad (mindful777.gumroad.com) ist abgeloest — alle Kauf-/Support-Links im
-Repo zeigen jetzt auf Ko-fi. Ausnahme: `intern/links_0.html` und
-`intern/links_2.html` verlinken bewusst noch auf das Gumroad-Verkaeufer-
-Dashboard fuer Andres eigene Verwaltung/Historie, nicht fuer Kunden.
+Gumroad und Ko-fi sind abgelöst und werden nicht mehr verlinkt (Ko-fi entfernt
+17.11.2026). Ausnahme: `intern/links_0.html` und `intern/links_2.html` verlinken
+bewusst noch auf das Gumroad-Verkäufer-Dashboard für Andrés eigene
+Verwaltung/Historie, nicht für Kunden. Keine Preise und keine Zahlungslinks auf
+den Seiten (Entscheidung 17.11.2026).
 
-### Buch (Amazon) + VIP für Leser — Stand 30.11.2026
+### Buch (Amazon) + VIP für Leser — Stand 01.12.2026
 - Rolle der Website: Infoseite zum Buch (Amazon), Blog, VIP-Bereich für Leser
 - buch.html: Buchseite, Amazon-Button + Kit-Anmeldung (Leser-Bonus)
-- assets/buch-config.js: EINZIGE Stelle für Titel, Amazon-Links (noch leer), Kit-Formular-ID
+- assets/buch-config.js: EINZIGE Stelle für Titel, Amazon-Links (noch leer), ISBN/ASIN,
+  Kapitel, echte Rezensionen, Autor-Bio, Kit-Formular-ID (leere Felder = Abschnitt unsichtbar)
+- VIP-Bereich ist KOSTENLOS für Leser (keine Mitgliedschaft, kein Preis)
 - vip/index.html: Passwortabfrage; Inhalt nur verschlüsselt in vip/inhalt.enc.json
 - Pflege/Passwortwechsel: node scripts/vip-tresor.mjs (Anleitung docs/kit-vip-einrichtung.md)
 - vip/_quelle/ = Klartext, gitignored — Passwort NIE ins Repo (Repo ist öffentlich)
 - Passwort-Mail verschickt Kit automatisch nach Double-Opt-in
 
-### Aktive Produkt-Links
-- VIP Membership (77,77 €/Mo): vip.html (Ko-fi-Links entfernt 17.11.2026, Zahlweg offen)
-- Lead Magnet, Sock-Anchor Bundle, sonstige Downloads: Buttons zeigen intern auf lead-magnet.html bzw. vip.html (Platzhalter, Auslieferung offen)
-  (frueher einzelne Gumroad-Produktseiten /l/ucaan, /l/csaf777, /l/kxhkot —
-  falls es dafuer eigene Ko-fi-Produktseiten gibt, hier eintragen)
-- eBook HTML: /sock-anchor-ebook.html (self-hosted)
+### Buch-CTA-System (seit 01.12.2026)
+- Ziel der Website: Buchverkäufe auf Amazon. Jede öffentliche Seite ist höchstens
+  1 Klick vom Buch entfernt (Footer-Link überall, Nav auf den wichtigsten Seiten).
+- assets/buch-cta.js (nach buch-config.js einbinden):
+  - Blogartikel: Buch-Box am Ende + Zwischenzeile nach dem ersten Drittel,
+    Nutzen-Satz je Artikel (Liste NUTZEN im Skript); Blog 10/11 ruhige Variante
+  - data-box="off": nur Launch-Schalter (index.html, onboarding/, vip/index.html)
+  - data-variante="leseprobe": Hinweis oben + „Weiter im Buch“ (eBook, Lead Magnet)
+  - Links mit data-buch-cta springen am Erscheinungstag automatisch auf Amazon
+- LAUNCH-SCHALTER: Am Erscheinungstag NUR assets/buch-config.js ändern
+  (amazonDe, amazonCom, asin, isbn). Alles andere schaltet automatisch um.
+- Leseproben: sock-anchor-ebook.html, lead-magnet.html (self-hosted)
+- Verboten ohne Freigabe: erfundene Rezensionen/Testimonials/Verkaufszahlen,
+  „Bestseller“, Preise oder Zahlungslinks, Secrets im Repo, Löschen (→ archiv/)
 
 ### Plattform-Regeln
-- Ko-fi wird nicht mehr verlinkt (Stand 17.11.2026); neue Links nur nach Entscheidung des Zahlwegs (Throne o. ä.)
+- Gumroad/Ko-fi werden nicht mehr verlinkt; der einzige Kaufweg ist das Buch auf Amazon
 - Throne für Wishlist-Items und Community-Support
 - Alle Download-Produkte: ZIP mit PDF + MP3 + README.txt
 
@@ -108,7 +120,7 @@ mindful7777/
 ├── index.html                       ← Haupt-Landing Page
 ├── sock-anchor-protocol.html        ← Teaser + Blur-Gate
 ├── sock-anchor-ebook.html           ← Interaktives eBook
-├── hypnosis-gumroad-page-live.html  ← Gumroad Landing
+├── buch.html / vip.html             ← Buchseite + VIP-Bereich für Leser
 ├── upsell.html / lead-magnet.html / teaser-sock-anker.html
 │
 ├── .github/workflows/               ← GitHub Actions (CNAME deploy)
@@ -209,6 +221,7 @@ if (!sessionStorage.getItem('vip-access')) {
 ## Wichtige Einzeldateien
 
 - knowledge/verbotene_phrasen.md → VOR jedem Content-Output lesen
+- assets/buch-config.js → Launch-Schalter (Amazon-Links), einzige Pflegestelle fürs Buch
 - assets/style.css → VOR Stil-Änderungen lesen
 - assets/lang.js → in alle neuen Seiten einbinden
 - sessions/leo7.html → PRIVAT, niemals verlinken
