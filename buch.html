@@ -72,8 +72,8 @@
     <a href="vip.html">VIP</a>
   </nav>
   <div class="lang" role="group" aria-label="Sprache / Language">
-    <button data-lang="de" aria-pressed="true">DE</button>
-    <button data-lang="en" aria-pressed="false">EN</button>
+    <button aria-label="Deutsch" lang="de" data-lang="de" aria-pressed="true">DE</button>
+    <button aria-label="English" lang="en" data-lang="en" aria-pressed="false">EN</button>
   </div>
 </div>
 
@@ -170,18 +170,20 @@ nodes.forEach(n=>defaults[n.dataset.i18n]=n.tagName==='META'?n.content:n.innerHT
 function applyBook(lang){
   if(B.titel){['book-title','cover-title'].forEach(id=>document.getElementById(id).textContent=B.titel);}
   if(B.untertitel)document.getElementById('book-sub').textContent=B.untertitel[lang]||B.untertitel.de;
-  const url=lang==='en'?(B.amazonCom||B.amazonDe):(B.amazonDe||B.amazonCom);
+  const url=(lang==='de'?B.amazonDe:lang==='fr'?B.amazonFr:B.amazonCom)||B.amazonDe||B.amazonCom||B.amazonFr;
+  const AMZ={de:['Bei Amazon ansehen','Jetzt auf Amazon erhältlich'],en:['View on Amazon','Available on Amazon'],fr:['Voir sur Amazon','Disponible sur Amazon']}[lang]||['View on Amazon','Available on Amazon'];
   const btn=document.getElementById('amazon-btn'),st=document.getElementById('status');
   if(url){
     btn.href=url;btn.target='_blank';btn.rel='noopener';
-    btn.textContent=lang==='en'?'View on Amazon':'Bei Amazon ansehen';
-    st.textContent=lang==='en'?'Available on Amazon':'Jetzt auf Amazon erhältlich';
+    btn.textContent=AMZ[0];
+    st.textContent=AMZ[1];
   }
   if(B.kitFormId&&/^\d+$/.test(B.kitFormId))document.getElementById('signup').action='https://app.kit.com/forms/'+B.kitFormId+'/subscriptions';
-  document.getElementById('imp').href=lang==='en'?'impressum-en.html':'impressum.html';
-  document.getElementById('ds').href=lang==='en'?'datenschutz-en.html':'datenschutz.html';
+  document.getElementById('imp').href=lang==='de'?'impressum.html':'impressum-en.html';
+  document.getElementById('ds').href=lang==='de'?'datenschutz.html':'datenschutz-en.html';
 }
 function setLang(lang){
+  if(lang!=='de'&&!i18n[lang])lang='de';
   const d=i18n[lang]||{};
   nodes.forEach(n=>{const k=n.dataset.i18n,v=d[k]??defaults[k];if(n.tagName==='META')n.content=v;else if(n.tagName==='TITLE')n.textContent=v;else n.innerHTML=v;});
   document.documentElement.lang=lang;
@@ -192,7 +194,7 @@ function setLang(lang){
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 let start='de';
 try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de';}catch(e){}
-setLang(start==='en'?'en':'de');
+setLang(start);
 </script>
 </body>
 </html>

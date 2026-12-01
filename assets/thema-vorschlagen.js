@@ -43,6 +43,20 @@
       opened: 'Your email app should open now. If not: “Copy text” and send it to ' + EMPFAENGER + '.',
       copied: 'Copied. Please send it to ' + EMPFAENGER + '.',
       to: 'To', subject: 'Topic suggestion', lThema: 'Topic', lEmail: 'Email', lAlter: 'Age', lSeite: 'Read on'
+    },
+    fr: {
+      kicker: 'Ta contribution', h: 'Proposer un sujet',
+      p: 'Quelle question le prochain article doit-il traiter ? Envoie-nous ton sujet – les meilleures propositions arrivent sur le blog.',
+      thema: 'Ton sujet', themaPh: 'p. ex. Comment recalibrer mon ancre après une pause ?',
+      email: 'Adresse e-mail', emailPh: 'nom@exemple.fr',
+      alter: 'Âge', alterPh: 'p. ex. 34',
+      consent: 'J’accepte que ma proposition, mon adresse e-mail et mon âge soient envoyés par e-mail à mindful7777 afin de recevoir une réponse. Détails dans la <a data-ds="1">politique de confidentialité</a>.',
+      hint: 'Merci de ne pas indiquer de données de santé ni de crises personnelles – des services d’écoute existent pour cela.',
+      send: 'Envoyer la proposition', copy: 'Copier le texte',
+      tooYoung: 'Les propositions de sujets sont possibles à partir de ' + MINDESTALTER + ' ans. Merci de ton intérêt !',
+      opened: 'Ton application e-mail devrait s’ouvrir. Sinon : « Copier le texte » et l’envoyer à ' + EMPFAENGER + '.',
+      copied: 'Copié. Merci de l’envoyer à ' + EMPFAENGER + '.',
+      to: 'À', subject: 'Proposition de sujet', lThema: 'Sujet', lEmail: 'E-mail', lAlter: 'Âge', lSeite: 'Lu sur'
     }
   };
 
@@ -51,8 +65,9 @@
   var root = me ? me.src.replace(/assets\/thema-vorschlagen\.js.*$/, '') : '';
 
   function lang() {
+    // Jede Sprache mit eigenem Wörterbuch in T wird genutzt, sonst Deutsch.
     var l = (document.documentElement.getAttribute('lang') || 'de').slice(0, 2).toLowerCase();
-    return l === 'en' ? 'en' : 'de';
+    return T[l] ? l : 'de';
   }
 
   var CSS = '' +
@@ -112,7 +127,7 @@
 
     function label() {
       var t = T[lang()];
-      var ds = root + (lang() === 'en' ? 'datenschutz-en.html' : 'datenschutz.html');
+      var ds = root + (lang() === 'de' ? 'datenschutz.html' : 'datenschutz-en.html'); // FR: bis eine FR-Fassung existiert, EN
       wrap.querySelectorAll('[data-k]').forEach(function (el) {
         var v = t[el.getAttribute('data-k')];
         if (el.getAttribute('data-html')) el.innerHTML = v; else el.textContent = v;

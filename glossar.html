@@ -69,8 +69,8 @@
 <header class="bar">
   <div class="brand">mindful<b>7777</b></div>
   <div class="lang">
-    <button data-lang="de" aria-pressed="true">DE</button>
-    <button data-lang="en" aria-pressed="false">EN</button>
+    <button aria-label="Deutsch" lang="de" data-lang="de" aria-pressed="true">DE</button>
+    <button aria-label="English" lang="en" data-lang="en" aria-pressed="false">EN</button>
   </div>
 </header>
 
@@ -84,7 +84,7 @@
 
   <div class="tools">
     <input id="q" class="search" type="search" autocomplete="off"
-           data-i18n-ph="search" placeholder="Begriff suchen …" aria-controls="list">
+           data-i18n-ph="search" placeholder="Begriff suchen …" aria-label="Begriff suchen" aria-controls="list">
     <div class="count" id="count" aria-live="polite"></div>
   </div>
 
@@ -375,6 +375,7 @@ function setLang(lang){
   phNodes.forEach(n=>{
     const k=n.getAttribute('data-i18n-ph');
     n.placeholder=dict?(dict[k]??defaults[k]):defaults[k];
+    n.setAttribute('aria-label',n.placeholder.replace(/\s*…\s*$/,''));
   });
   document.documentElement.lang=lang;
   document.querySelectorAll('.lang button').forEach(b=>

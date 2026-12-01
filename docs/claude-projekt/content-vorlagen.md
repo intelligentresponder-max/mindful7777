@@ -83,5 +83,5 @@ Kurz-Disclaimer aus disclaimer.md (Abschnitt 2)
 | Themenvorschläge der Leser | kommen per Mail an mindful7777@gmail.com |
 | Bilder | `assets/images/`, Stock mit Nachweis in `assets/images/stock/CREDITS.md` |
 
-Hinweis: `docs/content-workflow.md` ist veraltet (verweist auf `pages/library.html`
-und Gumroad, beides gibt es nicht mehr).
+Ausführlicher Ablauf inkl. SEO-Pflichtfeldern: `docs/content-workflow.md`.
+Sprachen und dritte Sprache (FR): `docs/mehrsprachigkeit.md`.

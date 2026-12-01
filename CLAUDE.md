@@ -40,7 +40,8 @@ Sonderregeln:
 ```
 
 Globales CSS: assets/style.css
-Sprach-Switcher: assets/lang.js (DE/EN auf allen Seiten)
+Sprachen: DE/EN auf allen Seiten, FR in Vorbereitung — Regeln: docs/mehrsprachigkeit.md
+(assets/lang.js nicht für neue Seiten: kollidiert mit .lang in style.css)
 
 ## Plattformen & Payment-Links
 
@@ -205,6 +206,7 @@ if (!sessionStorage.getItem('vip-access')) {
 
 - knowledge/verbotene_phrasen.md → VOR jedem Content-Output lesen
 - assets/style.css → VOR Stil-Änderungen lesen
-- assets/lang.js → in alle neuen Seiten einbinden
+- docs/mehrsprachigkeit.md → Sprachumschaltung, hreflang, Screenreader (neue Seiten)
+- docs/content-workflow.md → Ablauf + SEO-Pflichtfelder für neue Inhalte
 - sessions/leo7.html → PRIVAT, niemals verlinken
 - intern/auth.js → Login-Logik, nicht ändern ohne Test

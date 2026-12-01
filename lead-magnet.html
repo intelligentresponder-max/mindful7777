@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Sock-Anchor Protocol · mindful7777</title>
+<title>Sock-Anchor Starter: 90-Sekunden-Reset | mindful7777</title>
 <link rel="canonical" href="https://intelligentresponder-max.github.io/mindful7777/lead-magnet.html">
 <meta name="description" content="90 Sekunden. Wissenschaftlich fundiert. Sofort anwendbar. Der Sock-Anchor — dein Einstieg in funktionale Entspannung."/>
 <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
@@ -250,7 +250,7 @@ body.en [data-lang="en"]{display:block}
 </style>
 <link rel="stylesheet" href="https://intelligentresponder-max.github.io/mindful7777/assets/style.css">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Sock-Anchor Protocol · mindful7777">
+<meta property="og:title" content="Sock-Anchor Starter: 90-Sekunden-Reset | mindful7777">
 <meta property="og:image" content="https://intelligentresponder-max.github.io/mindful7777/assets/images/og-sock-anchor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -272,8 +272,8 @@ body.en [data-lang="en"]{display:block}
   </div>
   <div style="display:flex;align-items:center;gap:12px">
     <div class="nav-lang">
-      <button class="lang-btn active" data-target="de" onclick="setLang('de')">DE</button>
-      <button class="lang-btn" data-target="en" onclick="setLang('en')">EN</button>
+      <button aria-label="Deutsch" lang="de" class="lang-btn active" data-target="de" onclick="setLang('de')">DE</button>
+      <button aria-label="English" lang="en" class="lang-btn" data-target="en" onclick="setLang('en')">EN</button>
     </div>
   </div>
 </nav>
@@ -572,7 +572,8 @@ body.en [data-lang="en"]{display:block}
 // Lang
 function setLang(lang){
   document.body.classList.toggle('en', lang==='en');
-  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active',b.dataset.target===lang));
+  document.querySelectorAll('.lang-btn').forEach(b=>{b.classList.toggle('active',b.dataset.target===lang);b.setAttribute('aria-pressed',b.dataset.target===lang?'true':'false');});
+  document.documentElement.lang=lang;
 }
 
 // Scroll fade-in

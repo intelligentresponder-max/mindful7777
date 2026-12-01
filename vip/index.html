@@ -52,8 +52,8 @@ a.vip-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:
     <a href="../vip.html" aria-current="page">VIP</a>
   </nav>
   <div class="lang" role="group" aria-label="Sprache / Language">
-    <button data-lang="de" aria-pressed="true">DE</button>
-    <button data-lang="en" aria-pressed="false">EN</button>
+    <button aria-label="Deutsch" lang="de" data-lang="de" aria-pressed="true">DE</button>
+    <button aria-label="English" lang="en" data-lang="en" aria-pressed="false">EN</button>
   </div>
 </div>
 
@@ -104,12 +104,12 @@ function showLang(){
   document.querySelectorAll('#vip-inhalt [data-lang]').forEach(el=>el.hidden=el.dataset.lang!==lang);
 }
 function setLang(l){
-  lang=l==='en'?'en':'de';const d=i18n[lang]||{};
+  lang=(l==='de'||i18n[l])?l:'de';const d=i18n[lang]||{};
   nodes.forEach(n=>{const k=n.dataset.i18n,v=d[k]??defaults[k];if(n.tagName==='TITLE')n.textContent=v;else n.innerHTML=v;});
   document.documentElement.lang=lang;
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));
-  document.getElementById('imp').href=lang==='en'?'../impressum-en.html':'../impressum.html';
-  document.getElementById('ds').href=lang==='en'?'../datenschutz-en.html':'../datenschutz.html';
+  document.getElementById('imp').href=lang==='de'?'../impressum.html':'../impressum-en.html';
+  document.getElementById('ds').href=lang==='de'?'../datenschutz.html':'../datenschutz-en.html';
   showLang();
   try{localStorage.setItem('m7_lang',lang);}catch(e){}
 }

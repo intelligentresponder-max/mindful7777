@@ -1,3 +1,9 @@
+# HINWEIS (2026-12-01): Solange die Seite unter intelligentresponder-max.github.io/mindful7777/
+# liegt, lesen Suchmaschinen diese Datei NICHT (robots.txt gilt nur im Domain-Stamm).
+# Wirksam ist dann nur <meta name="robots" content="noindex"> in den Seiten selbst –
+# das ist für archiv/, h/, tools/hypnose-display/ und favicon-generator.html gesetzt.
+# Mit eigener Domain (z. B. mindful7777.de) greifen die Regeln unten wie geschrieben.
+
 # robots.txt für mindful7777
 # Zugriffskontrolle für Suchmaschinen-Crawler
 
