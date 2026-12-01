@@ -24,7 +24,7 @@ _Arbeitsstand 01.12.2026 · freigegeben: Gliederung (12 Kapitel), Untertitel, Ei
 | **IV Anwenden** | 11 | Rahmen vor Technik: Pre-Talk, Set-Up, Induktion | Checkliste neben Laptop |
 | | 12 | Im Sport, im Alltag, fürs Leben | Startblock · Fensterbank im Abendlicht |
 
-**Anhang:** 21-Tage-Plan · HRV-Tabelle · Glossar (`docs/buch/glossar-anhang.md`, 78 Begriffe) · Quellen · Disclaimer · QR-Code zum Leser-Bonus (`buch.html#bonus`)
+**Anhang:** 21-Tage-Plan · HRV-Tabelle · Glossar (`docs/buch/glossar-anhang.md`, 78 Begriffe) · Quellen · Disclaimer · QR-Code zum Leser-Bonus (`docs/buch/qr-code.md`, Kurzlink `/bonus/`)
 
 Jedes Kapitel endet mit **Protokoll-Box** (was du heute tust) und **Messpunkt** (was du misst).
 Kapitel 1–3 = „Blick ins Buch“ bei Amazon (~10 %): kurz, stark, Mini-Übung am Ende von Kapitel 3.
