@@ -95,6 +95,7 @@
 </header>
 
 <main class="container">
+  <!-- Bild-Slot buch-mockup: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="buch-mockup" data-slot="buch-mockup-0" data-format="16:9" data-alt-de="Das Buch auf dem Schreibtisch neben weißen Socken und einem Smartphone mit HRV-Kurve" data-alt-en="The book on a desk next to white socks and a smartphone showing an HRV curve" hidden style="display:none"></figure>
   <h2 data-i18n="about.h"><span class="n">01</span>Worum es geht</h2>
   <p data-i18n="about.p">Entspannung muss kein Zufall sein. Das Buch zeigt, wie du mit klassischer Konditionierung einen festen Anker aufbaust, ihn über Atmung und Vagus-Nerv mit einem ruhigen Zustand koppelst und diesen Reset später on demand abrufst – Schritt für Schritt, mit Protokollen statt Glaubenssätzen.</p>
 
@@ -104,6 +105,7 @@
     <div class="point"><span class="k">BETA → ALPHA → THETA</span><h3 data-i18n="p3.h">Der Stack</h3><p data-i18n="p3.p">Wie die sieben Protokolle aufeinander aufbauen: vom ersten Reset bis zur Kalibrierung im Alltag.</p></div>
   </div>
 
+  <!-- Bild-Slot buch-website: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="buch-website" data-slot="buch-website-0" data-format="16:9" data-alt-de="Buch und Smartphone, verbunden durch eine goldene Linie und einen QR-Code" data-alt-en="Book and smartphone connected by a gold line and a QR code" hidden style="display:none"></figure>
   <h2 data-i18n="site.h"><span class="n">02</span>Buch und Website gehören zusammen</h2>
   <p data-i18n="site.p">Das Buch ist der rote Faden. Auf dieser Website findest du die Vertiefung: den <a href="00-blog-index.html">Blog</a> mit Hintergründen zu jedem Begriff und – für Leser – den VIP-Bereich mit Werkzeugen, Vorlagen und neuen Protokollen.</p>
 </main>
@@ -194,5 +196,6 @@ let start='de';
 try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de';}catch(e){}
 setLang(start==='en'?'en':'de');
 </script>
+<script src="assets/bild-slots.js" defer></script>
 </body>
 </html>

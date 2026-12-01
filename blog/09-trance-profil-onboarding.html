@@ -190,11 +190,13 @@ p .term:hover{color:var(--accent);border-bottom-style:solid}
 
 <main>
   <p class="lead" data-i18n="b.lead">Der zweite Satz wiegt schwerer als der erste. „Was soll nicht so bleiben" beschreibt die Ausgangslage — die kennst du schon. „Woran merkst du zuerst, dass sich etwas verändert hat" beschreibt das erste Zeichen. Genau dieser Satz wird später zum <span class="term" title="Der Ausgangswert vor dem Training. Ohne Baseline lässt sich später nicht sagen, ob sich etwas verändert hat.">Maßstab</span> — nicht das große Ziel, sondern das kleine, überprüfbare Signal davor.</p>
+  <!-- Bild-Slot blog09-profil: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="blog09-profil" data-slot="blog09-profil-0" data-format="16:9" data-alt-de="Tablet mit einem kurzen Fragebogen auf einem ruhigen Schreibtisch" data-alt-en="Tablet showing a short questionnaire on a calm desk" hidden style="display:none"></figure>
 
   <h2 data-i18n="b.h2a"><span class="n">01</span>Der wichtigere der zwei Sätze</h2>
   <p data-i18n="b.p1">Die meisten Menschen können mühelos beschreiben, was sie loswerden wollen. Deutlich seltener können sie sagen, woran sie die Veränderung zuerst bemerken werden. Genau diese Lücke schließt der Fragebogen: Er verlangt eine konkrete Szene statt eines Adjektivs — nicht „entspannter sein", sondern zum Beispiel „ich lege das Handy weg und merke, dass ich müde bin, statt es zu beschließen".</p>
   <p data-i18n="b.p2">Dieser Satz ist danach kein Vorsatz mehr, sondern eine Prüfgröße. Die Session arbeitet auf ihn hin, und du merkst früher als gedacht, ob sie greift.</p>
 
+  <!-- Bild-Slot blog09-sinne: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="blog09-sinne" data-slot="blog09-sinne-0" data-format="16:9" data-alt-de="Drei Symbole für die Sinneskanäle: Sehen, Hören, Fühlen" data-alt-en="Three icons for the sensory channels: seeing, hearing, feeling" hidden style="display:none"></figure>
   <h2 data-i18n="b.h2b"><span class="n">02</span>Warum der Sinneskanal die Session formt</h2>
   <p data-i18n="b.p3">Eine der zehn Fragen ist bewusst unscheinbar: Stell dir einen Moment vor — was ist zuerst da, ein Bild, ein Klang, ein Körpergefühl oder ein Gedanke? Die Antwort zeigt dein bevorzugtes <span class="term" title="Der Kanal, in dem jemand bevorzugt denkt. Erkennbar an der Wortwahl: sehen, klingen, sich anfühlen.">Repräsentationssystem</span> — einen der vier Kanäle aus dem <span class="term" title="Kürzel für die fünf Wahrnehmungskanäle: visuell, auditiv, kinästhetisch, olfaktorisch, gustatorisch. Gute Skripte bedienen mehrere davon.">VAKOG</span>-Modell.</p>
   <div class="kanaele">
@@ -329,5 +331,6 @@ document.querySelectorAll('.lang button').forEach(function(b){
 </script>
 <style>#wm-spiral{position:fixed;right:14px;bottom:14px;width:54px;height:54px;z-index:5;opacity:.38;pointer-events:none}#wm-spiral svg{width:100%;height:100%;display:block}@media print{#wm-spiral{display:none}}</style>
 <div id="wm-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
+<script src="../assets/bild-slots.js" defer></script>
 </body>
 </html>

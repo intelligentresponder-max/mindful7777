@@ -216,6 +216,7 @@ p .term:hover{color:var(--accent);border-bottom-style:solid}
 
 <main>
   <p class="lead" data-i18n="b.lead">Dein Gehirn arbeitet nie still. Es sendet ständig elektrische Rhythmen – <span class="term" title="Messbare elektrische Rhythmen der Hirnaktivität, eingeteilt nach Geschwindigkeit (Hertz).">Gehirnwellen</span> –, und ihre Geschwindigkeit verrät, in welchem Zustand du gerade bist.</p>
+  <!-- Bild-Slot blog01-wellen: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="blog01-wellen" data-slot="blog01-wellen-0" data-format="16:9" data-alt-de="Eine Linie geht von schnellen, zackigen Beta-Wellen in langsame, ruhige Theta-Wellen über" data-alt-en="A line shifting from fast, jagged beta waves into slow, calm theta waves" hidden style="display:none"></figure>
 
   <h2 data-i18n="b.h2a"><span class="n">01</span>Was Theta-Wellen sind</h2>
   <p data-i18n="b.p1">Im Wachzustand dominieren <span class="term" title="Schnelle Gehirnwellen (13–30 Hz). Aktiv bei Konzentration, Stress und Alarmbereitschaft.">Beta-Wellen</span>: schnell, wach, leistungsbereit – aber auch der Takt von Grübeln und Anspannung. <span class="term" title="Langsame Gehirnwellen (4–8 Hz). Verbunden mit tiefer Entspannung, Tagträumen und dem Übergang zum Schlaf.">Theta-Wellen</span> liegen deutlich tiefer. Sie tauchen in der Dämmerzone zwischen Wachsein und Schlaf auf, in tiefer Meditation und in den Momenten, in denen Ideen scheinbar aus dem Nichts kommen.</p>
@@ -245,6 +246,7 @@ p .term:hover{color:var(--accent);border-bottom-style:solid}
   <p data-i18n="b.p2">Wer den ganzen Tag in Beta läuft, hält das Nervensystem im <span class="term" title="Teil des vegetativen Nervensystems. Aktiviert Kampf-oder-Flucht-Reaktionen.">Sympathikus</span> – im Kampf-oder-Flucht-Modus. Der Gegenspieler, der <span class="term" title="Der „Ruhe-und-Verdauungs“-Teil des Nervensystems. Senkt Puls und fördert Erholung.">Parasympathikus</span>, kommt dann kaum zum Zug. Ein bewusster Wechsel Richtung Theta gibt dem Körper das Signal: Du darfst jetzt herunterfahren.</p>
   <p data-i18n="b.p3">Eine zentrale Rolle spielt der <span class="term" title="Längster Hirnnerv. Steuert Entspannung und kann über langsames Ausatmen aktiviert werden.">Vagusnerv</span>. Wird er aktiviert – etwa durch betont langes Ausatmen –, sinkt der Puls, und das Stresshormon <span class="term" title="Stresshormon. Steigt bei Belastung, sinkt in Entspannungsphasen.">Cortisol</span> bekommt die Chance, wieder zu fallen.</p>
 
+  <!-- Bild-Slot blog01-praxis: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="blog01-praxis" data-slot="blog01-praxis-0" data-format="4:3" data-alt-de="Person liegt abends mit geschlossenen Augen auf dem Sofa, weiße Socken, Smartwatch am Handgelenk" data-alt-en="Person lying on a sofa in the evening, eyes closed, white socks, smartwatch on the wrist" hidden style="display:none"></figure>
   <h2 data-i18n="b.h2c"><span class="n">03</span>Wie du Theta bewusst auslöst</h2>
   <p data-i18n="b.p4">Du brauchst dafür keine App und keine 20-Tage-Challenge. Zwei Hebel reichen, um den Übergang einzuleiten: eine verlängerte Ausatmung (etwa <span class="term" title="Atemtechnik: 4 Sekunden ein, 6 Sekunden aus. Verlängertes Ausatmen aktiviert den Vagusnerv.">4-6-Atmung</span>) und ein wiederholtes, immer gleiches Signal, das dein Gehirn mit Entspannung verknüpft – das Prinzip der <span class="term" title="Lernen durch Kopplung: Ein neutraler Reiz wird mit einer Reaktion verknüpft, bis er sie allein auslöst (Pawlow).">klassischen Konditionierung</span>.</p>
   <p data-i18n="b.p5">Genau auf diesem zweiten Hebel baut das Sock-Anchor-Protokoll auf: ein körperliches Signal, langsam und bewusst ausgeführt, das nach einigen Tagen Training den Theta-Zustand fast von selbst abruft.</p>
@@ -408,5 +410,6 @@ document.querySelectorAll('.lang button').forEach(function(b){
 </script>
 <style>#wm-spiral{position:fixed;right:14px;bottom:14px;width:54px;height:54px;z-index:5;opacity:.38;pointer-events:none}#wm-spiral svg{width:100%;height:100%;display:block}@media print{#wm-spiral{display:none}}</style>
 <div id="wm-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
+<script src="../assets/bild-slots.js" defer></script>
 </body>
 </html>
