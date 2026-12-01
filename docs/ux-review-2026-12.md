@@ -17,8 +17,7 @@ Ergebnis danach: alle 88 Seiten bei 390 px ohne seitlichen Überlauf, keine JS-F
 
 Sortiert nach Wirkung.
 
-1. **„432 Hz“ widerspricht dem Markenversprechen „messbar, science-based“.**
-   `ares-transformation(-en).html` (Tabelle „Theta (432 Hz)“, Ticker „432 HZ RESET“) und `blog/index.html` („4–8 Hz · 432 Hz Reset“). Theta liegt bei 4–8 Hz; 432 Hz ist ein Esoterik-Topos und für die Zielgruppe (Biohacker, High-Performer) ein Glaubwürdigkeitskiller. Vorschlag: „Theta (4–8 Hz)“ bzw. Ticker „THETA RESET“.
+1. ~~**„432 Hz“ widerspricht dem Markenversprechen.**~~ **Erledigt (01.12.2026):** auf `ares-transformation(-en).html` und `blog/index.html` durch „4–8 Hz“ ersetzt (Theta-Band).
 2. **Markenregeln liegen nicht im Repo.** `knowledge/verbotene_phrasen.md` und `knowledge/markenrichtlinie.md` sind leere Dateien, obwohl `CLAUDE.md` sie als Pflichtlektüre nennt. Damit kann niemand (Mensch oder Agent) gegen die vollständige Liste prüfen. Inhalt nachtragen.
 3. **Funnel-Seiten ohne Meta-Description** (Google zeigt dann zufällige Textschnipsel): `funnel/quiz.html`, `apply.html`, `onboarding.html`, `private*.html`, `result-*.html`, `model-form(-en).html`, `vip/index.html`. Je ein Satz mit Nutzen + Keyword reicht.
 4. **Zu kleine Tap-Ziele (< 24 px hoch)** – v. a. Sprachumschalter und Footer-Links: `fernsitzungen.html` (11), `index.html` (9), `blog/fernsitzungen.html` (7), `funnel/blog(-en).html`, `onboarding-fragebogen.html`, `verkaufsgespraech-als-copy.html` (je 6). Empfehlung: min. 44 × 44 px Klickfläche (Padding, nicht Schriftgröße).
