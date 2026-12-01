@@ -88,8 +88,8 @@
     <a href="vip.html" aria-current="page">VIP</a>
   </nav>
   <div class="lang" role="group" aria-label="Sprache / Language">
-    <button data-lang="de" aria-pressed="true">DE</button>
-    <button data-lang="en" aria-pressed="false">EN</button>
+    <button aria-label="Deutsch" lang="de" data-lang="de" aria-pressed="true">DE</button>
+    <button aria-label="English" lang="en" data-lang="en" aria-pressed="false">EN</button>
   </div>
 </div>
 
@@ -156,6 +156,7 @@
       </div>
       <label class="consent"><input type="checkbox" required> <span data-i18n="form.consent">Ich möchte die Zugangsdaten zum VIP-Bereich und gelegentliche Neuigkeiten zum Buch per E-Mail erhalten. Abmeldung jederzeit über den Link in jeder Mail. Details in der <a href="datenschutz.html#kit">Datenschutzerklärung</a>.</span></label>
     </form>
+    <p class="login-line" id="tg-line" hidden><a id="tg-a" href="#" rel="noopener" data-i18n="tg">Auch auf Telegram: Menü mit allen Links →</a></p>
     <p class="login-line" data-i18n="acc.login">Du hast dein Passwort schon? <a href="vip/">Zum Login →</a></p>
     <p class="login-line" data-i18n="acc.book">Noch kein Buch? <a href="buch.html">Mehr zum Buch →</a> · Lieber persönlich? <a href="fernsitzungen.html">Einzelsitzung anfragen →</a></p>
   </div>
@@ -171,6 +172,7 @@
 <script src="assets/buch-config.js"></script>
 <script>
 const i18n={en:{
+  "tg":"Also on Telegram: menu with all links →",
   "meta.title":"VIP area for readers · mindful7777",
   "meta.desc":"Free for readers of the book: tools, templates and new protocols from the mindful7777 stack. Access with a password you receive by email.",
   "nav.book":"Book",
@@ -216,18 +218,20 @@ if(B.kitFormId&&/^\d+$/.test(B.kitFormId))document.getElementById('signup').acti
 const nodes=document.querySelectorAll('[data-i18n]');const defaults={};
 nodes.forEach(n=>defaults[n.dataset.i18n]=n.tagName==='META'?n.content:n.innerHTML);
 function setLang(lang){
-  lang=lang==='en'?'en':'de';const d=i18n[lang]||{};
+  if(lang!=='de'&&!i18n[lang])lang='de';const d=i18n[lang]||{};
   nodes.forEach(n=>{const k=n.dataset.i18n,v=d[k]??defaults[k];if(n.tagName==='META')n.content=v;else if(n.tagName==='TITLE')n.textContent=v;else n.innerHTML=v;});
   document.documentElement.lang=lang;
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));
-  document.getElementById('imp').href=lang==='en'?'impressum-en.html':'impressum.html';
-  document.getElementById('ds').href=lang==='en'?'datenschutz-en.html':'datenschutz.html';
+  document.getElementById('imp').href=lang==='de'?'impressum.html':'impressum-en.html';
+  document.getElementById('ds').href=lang==='de'?'datenschutz.html':'datenschutz-en.html';
   try{localStorage.setItem('m7_lang',lang);}catch(e){}
 }
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 let start='de';
 try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de';}catch(e){}
 setLang(start);
+(function(){var u=(window.MINDFUL_BUCH||{}).telegramBot;var el=document.getElementById('tg-line');
+if(u&&/^[A-Za-z0-9_]{5,32}$/.test(u)&&el){document.getElementById('tg-a').href='https://t.me/'+u+'?start=web';el.hidden=false;}})();
 </script>
 <script src="assets/bild-slots.js" defer></script>
 </body>

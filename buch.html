@@ -97,8 +97,8 @@
     <a href="vip.html">VIP</a>
   </nav>
   <div class="lang" role="group" aria-label="Sprache / Language">
-    <button data-lang="de" aria-pressed="true">DE</button>
-    <button data-lang="en" aria-pressed="false">EN</button>
+    <button aria-label="Deutsch" lang="de" data-lang="de" aria-pressed="true">DE</button>
+    <button aria-label="English" lang="en" data-lang="en" aria-pressed="false">EN</button>
   </div>
 </div>
 
@@ -181,6 +181,7 @@
       <label class="consent"><input type="checkbox" required> <span data-i18n="form.consent">Ich möchte die Zugangsdaten zum VIP-Bereich und gelegentliche Neuigkeiten zum Buch per E-Mail erhalten. Abmeldung jederzeit über den Link in jeder Mail. Details in der <a href="datenschutz.html#kit">Datenschutzerklärung</a>.</span></label>
     </form>
 
+    <p class="have-pw" id="tg-line" hidden><a id="tg-a" href="#" rel="noopener" data-i18n="tg">Auch auf Telegram: Menü mit allen Links →</a></p>
     <p class="have-pw" data-i18n="bonus.have">Du hast dein Passwort schon? <a href="vip/">Zum VIP-Bereich →</a></p>
   </div>
 </section>
@@ -200,6 +201,7 @@
 <script src="assets/buch-config.js"></script>
 <script>
 const i18n={en:{
+  "tg":"Also on Telegram: menu with all links →",
   "meta.title":"The book · mindful7777",
   "meta.desc":"The mindful7777 book: anchors, breathing and the vagus nerve as a reproducible protocol. With a free VIP area for readers.",
   "nav.book":"Book",
@@ -237,15 +239,16 @@ nodes.forEach(n=>defaults[n.dataset.i18n]=n.tagName==='META'?n.content:n.innerHT
 function applyBook(lang){
   if(B.titel){['book-title','cover-title'].forEach(id=>document.getElementById(id).textContent=B.titel);}
   if(B.untertitel)document.getElementById('book-sub').textContent=B.untertitel[lang]||B.untertitel.de;
-  const url=lang==='en'?(B.amazonCom||B.amazonDe):(B.amazonDe||B.amazonCom);
+  const url=(lang==='de'?B.amazonDe:lang==='fr'?B.amazonFr:lang==='ru'?(B.amazonRu||B.amazonCom):B.amazonCom)||B.amazonDe||B.amazonCom||B.amazonFr;
+  const AMZ={de:['Bei Amazon ansehen','Jetzt auf Amazon erhältlich'],en:['View on Amazon','Available on Amazon'],fr:['Voir sur Amazon','Disponible sur Amazon'],ru:['Открыть на Amazon','Уже на Amazon']}[lang]||['View on Amazon','Available on Amazon'];
   const btn=document.getElementById('amazon-btn'),st=document.getElementById('status');
   const bb=document.getElementById('buy-btn');
   if(B.titel)document.getElementById('buy-title').textContent=B.titel;
   if(url){
     btn.href=url;btn.target='_blank';btn.rel='noopener';
-    btn.textContent=lang==='en'?'View on Amazon':'Bei Amazon ansehen';
-    st.textContent=lang==='en'?'Available on Amazon':'Jetzt auf Amazon erhältlich';
-    bb.href=url;bb.target='_blank';bb.rel='noopener';bb.textContent=lang==='en'?'Amazon':'Bei Amazon';
+    btn.textContent=AMZ[0];
+    st.textContent=AMZ[1];
+    bb.href=url;bb.target='_blank';bb.rel='noopener';bb.textContent=lang==='de'?'Bei Amazon':'Amazon';
   }
   const pick=x=>typeof x==='string'?x:(x&&(x[lang]||x.de))||'';
   const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -272,10 +275,11 @@ function applyBook(lang){
     ldEl.textContent=JSON.stringify(ld);
   }catch(e){}
   if(B.kitFormId&&/^\d+$/.test(B.kitFormId))document.getElementById('signup').action='https://app.kit.com/forms/'+B.kitFormId+'/subscriptions';
-  document.getElementById('imp').href=lang==='en'?'impressum-en.html':'impressum.html';
-  document.getElementById('ds').href=lang==='en'?'datenschutz-en.html':'datenschutz.html';
+  document.getElementById('imp').href=lang==='de'?'impressum.html':'impressum-en.html';
+  document.getElementById('ds').href=lang==='de'?'datenschutz.html':'datenschutz-en.html';
 }
 function setLang(lang){
+  if(lang!=='de'&&!i18n[lang])lang='de';
   const d=i18n[lang]||{};
   nodes.forEach(n=>{const k=n.dataset.i18n,v=d[k]??defaults[k];if(n.tagName==='META')n.content=v;else if(n.tagName==='TITLE')n.textContent=v;else n.innerHTML=v;});
   document.documentElement.lang=lang;
@@ -286,7 +290,9 @@ function setLang(lang){
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 let start='de';
 try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de';}catch(e){}
-setLang(start==='en'?'en':'de');
+setLang(start);
+(function(){var u=(window.MINDFUL_BUCH||{}).telegramBot;var el=document.getElementById('tg-line');
+if(u&&/^[A-Za-z0-9_]{5,32}$/.test(u)&&el){document.getElementById('tg-a').href='https://t.me/'+u+'?start=web';el.hidden=false;}})();
 // Klebender Kauf-Button (Handy): sichtbar, sobald der Hero aus dem Bild ist, aber nicht über dem Anmeldeformular
 (function(){
   const bar=document.getElementById('buyBar'),hero=document.querySelector('.book-hero'),bonus=document.getElementById('bonus');

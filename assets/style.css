@@ -8,7 +8,7 @@
    (relativer Pfad je nach Ordnertiefe anpassen: ../assets/…)
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
 /* ---------- Design Tokens ---------- */
 :root{
@@ -29,10 +29,11 @@
   --beta:      #C75D52;
   --theta:     #3FB6A8;
 
-  /* Fonts */
+  /* Fonts – DM Sans/DM Mono haben kein Kyrillisch: Manrope/JetBrains Mono springen
+     nur für fehlende Zeichen ein (Russisch), DE/EN laden sie nicht. */
   --serif: "Playfair Display", Georgia, serif;
-  --sans:  "DM Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-  --mono:  "DM Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --sans:  "DM Sans", "Manrope", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --mono:  "DM Mono", "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 
   /* Glow / Schatten */
   --glow-gold: 0 0 0 1px rgba(212,165,116,.35), 0 8px 30px -12px rgba(212,165,116,.5);

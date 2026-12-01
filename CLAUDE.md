@@ -40,7 +40,9 @@ Sonderregeln:
 ```
 
 Globales CSS: assets/style.css
-Sprach-Switcher: assets/lang.js (DE/EN auf allen Seiten)
+Sprachen: DE/EN auf allen Seiten, FR + RU in Vorbereitung (RU prüft ein Muttersprachler:
+docs/uebersetzung-pruefliste.md) — Regeln: docs/mehrsprachigkeit.md
+(assets/lang.js nicht für neue Seiten: kollidiert mit .lang in style.css)
 
 ## Plattformen & Payment-Links
 
@@ -51,6 +53,7 @@ Sprach-Switcher: assets/lang.js (DE/EN auf allen Seiten)
 | Kit | Formular-ID in assets/buch-config.js | Leser-Bonus: Double-Opt-in → Mail mit VIP-Passwort |
 | Throne | throne.com/mindful7777 | Wishlist / Support |
 | Discord | FFM-777 Server | Community |
+| Telegram | Bot (Cloudflare Worker), Code: tools/telegram-bot/ | /start-Menü mit Links, DE/EN/FR/RU, speichert nichts |
 
 Gumroad und Ko-fi sind abgelöst und werden nicht mehr verlinkt (Ko-fi entfernt
 17.11.2026). Ausnahme: `intern/links_0.html` und `intern/links_2.html` verlinken
@@ -223,6 +226,7 @@ if (!sessionStorage.getItem('vip-access')) {
 - knowledge/verbotene_phrasen.md → VOR jedem Content-Output lesen
 - assets/buch-config.js → Launch-Schalter (Amazon-Links), einzige Pflegestelle fürs Buch
 - assets/style.css → VOR Stil-Änderungen lesen
-- assets/lang.js → in alle neuen Seiten einbinden
+- docs/mehrsprachigkeit.md → Sprachumschaltung, hreflang, Screenreader (neue Seiten)
+- docs/content-workflow.md → Ablauf + SEO-Pflichtfelder für neue Inhalte
 - sessions/leo7.html → PRIVAT, niemals verlinken
 - intern/auth.js → Login-Logik, nicht ändern ohne Test

@@ -25,13 +25,12 @@ Dateiname = Unsplash-Foto-ID. Motiv und Urheber bei Gelegenheit ergänzen (unspl
 | photo-1455156218388-5e61b526818b.jpg | — | photo-1455156218388-5e61b526818b | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: funnel/onboarding.html, funnel/quiz.html |
 | photo-1455390582262-044cdead277a.jpg | — | photo-1455390582262-044cdead277a | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: funnel/onboarding.html |
 | photo-1464822759023-fed622ff2c3b.jpg | — | photo-1464822759023-fed622ff2c3b | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: afterwork-en.html, afterwork.html, funnel/onboarding.html, funnel/quiz.html |
-| photo-1467043237213-65f2da53396f.jpg | — | photo-1467043237213-65f2da53396f | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
+| photo-1467043237213-65f2da53396f.jpg | Flatlay T-Shirt/Jeans/Stiefeletten – **retuschiert:** Marken-Etikett im Shirt entfernt (2026-12-01) | photo-1467043237213-65f2da53396f | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
 | photo-1470252649378-9c29740c9fa8.jpg | — | photo-1470252649378-9c29740c9fa8 | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: afterwork-en.html, afterwork.html, funnel/onboarding.html, funnel/quiz.html |
 | photo-1475274047050-1d0c0975c63e.jpg | — | photo-1475274047050-1d0c0975c63e | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: afterwork-en.html, afterwork.html |
 | photo-1477959858617-67f85cf4f1df.jpg | — | photo-1477959858617-67f85cf4f1df | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: funnel/onboarding.html, funnel/quiz.html |
 | photo-1478760329108-5c3ed9d495a0.jpg | — | photo-1478760329108-5c3ed9d495a0 | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: funnel/onboarding.html, funnel/quiz.html |
 | photo-1490818387583-1baba5e638af.jpg | — | photo-1490818387583-1baba5e638af | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: afterwork-en.html, afterwork.html |
-| photo-1491553895911-0055eca6402d.jpg | — | photo-1491553895911-0055eca6402d | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
 | photo-1496181133206-80ce9b88a853.jpg | — | photo-1496181133206-80ce9b88a853 | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: funnel/onboarding.html, funnel/quiz.html |
 | photo-1500534314209-a25ddb2bd429.jpg | — | photo-1500534314209-a25ddb2bd429 | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: afterwork-en.html, afterwork.html, funnel/onboarding.html, funnel/quiz.html |
 | photo-1501854140801-50d01698950b.jpg | — | photo-1501854140801-50d01698950b | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: afterwork-en.html, afterwork.html, funnel/onboarding.html, funnel/quiz.html |
@@ -48,12 +47,20 @@ Dateiname = Unsplash-Foto-ID. Motiv und Urheber bei Gelegenheit ergänzen (unspl
 | photo-1519681393784-d120267933ba.jpg | — | photo-1519681393784-d120267933ba | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: funnel/onboarding.html, funnel/quiz.html |
 | photo-1526045612212-70caf35c14df.jpg | — | photo-1526045612212-70caf35c14df | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: funnel/onboarding.html, funnel/quiz.html |
 | photo-1542060748-10c28b62716f.jpg | — | photo-1542060748-10c28b62716f | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
-| photo-1542291026-7eec264c27ff.jpg | — | photo-1542291026-7eec264c27ff | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
-| photo-1548036328-c9fa89d128fa.jpg | — | photo-1548036328-c9fa89d128fa | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
 | photo-1552374196-c4e7ffc6e126.jpg | — | photo-1552374196-c4e7ffc6e126 | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
-| photo-1556905055-8f358a7a47b2.jpg | — | photo-1556905055-8f358a7a47b2 | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
+| photo-1556905055-8f358a7a47b2.jpg | Flatlay Jeans/Pullover/Tulpen – **retuschiert:** Markenschrift auf dem Lederpatch entfernt (2026-12-01) | photo-1556905055-8f358a7a47b2 | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
 | photo-1558618666-fcd25c85cd64.jpg | — | photo-1558618666-fcd25c85cd64 | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: funnel/onboarding.html, funnel/quiz.html, mindful7777_lookbook.html |
-| photo-1571945153237-4929e783af4a.jpg | — | photo-1571945153237-4929e783af4a | Unsplash-Autor (Name noch nicht erfasst) — genutzt in: mindful7777_lookbook.html |
+
+### Lookbook ohne Fremdmarken (2026-12-01)
+Entfernt, weil Logos/Marken Dritter das Motiv waren: Nike-Sneaker (photo-1542291026, photo-1491553895911),
+Gucci-Tasche (photo-1548036328), Shirt der Marke „Fucking Awesome“ (photo-1571945153237).
+Ersetzt durch: `white-socks-detail.jpg` und `white-socks-signatur.jpg` (Ausschnitte aus dem eigenen Bild
+`assets/images/white-socks.jpg`), `photo-1496181133206-80ce9b88a853.jpg` (Laptop-Schreibtisch), `stretching.jpg`.
+
+| Datei | Motiv | Quelle | Urheber |
+|-------|-------|--------|---------|
+| white-socks-detail.jpg | Weiße Socke im schwarzen Schnürschuh (enger Ausschnitt) | assets/images/white-socks.jpg | wie Originalbild (Herkunft bitte ergänzen) |
+| white-socks-signatur.jpg | Weiße Socken zu schwarzen Schnürschuhen | assets/images/white-socks.jpg | wie Originalbild (Herkunft bitte ergänzen) |
 
 Neue Bilder: Foto-ID und Urheber hier eintragen, auf max. 1400 px Breite komprimieren,
 Alt-Text und Bildunterschrift sachlich halten (keine Heilversprechen), Rahmen 1 px #D4A574.

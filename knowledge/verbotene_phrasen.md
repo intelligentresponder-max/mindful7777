@@ -9,6 +9,8 @@ quellen: CLAUDE.md (Brand-Regeln), knowledge/discord-onboarding-ffm777.md (Anti-
 # mindful7777 — Verbotene Phrasen
 
 Vor jedem Output prüfen. Gilt für DE und EN (englische Entsprechungen in Klammern).
+Französisch und Russisch: eigene Listen in `docs/mehrsprachigkeit.md` (Abschnitte „Markenregeln auf …“);
+der Telegram-Bot-Test prüft die Liste in allen vier Sprachen.
 
 ## 1. Esoterik-Begriffe (niemals)
 

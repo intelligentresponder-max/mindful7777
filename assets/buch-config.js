@@ -12,11 +12,16 @@ window.MINDFUL_BUCH = {
   // Arbeitstitel – durch den endgültigen Titel ersetzen
   titel:      'Das mindful7777-Protokoll',
   untertitel: { de: 'Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv',
-                en: 'Make yourself comfortable – calm in 90 seconds with breathing, an anchor and the vagus nerve' },
+                en: 'Make yourself comfortable – calm in 90 seconds with breathing, an anchor and the vagus nerve',
+                fr: 'Installe-toi confortablement – le calme en 90 secondes grâce à la respiration, une ancre et le nerf vague',
+                ru: 'Устройся поудобнее — спокойствие за 90 секунд с помощью дыхания, якоря и блуждающего нерва' },
 
   // Amazon-Produktlinks (z. B. https://www.amazon.de/dp/XXXXXXXXXX) – noch leer
   amazonDe:  '',
   amazonCom: '',
+  amazonFr:  '',   // für die französische Fassung der Website (siehe docs/mehrsprachigkeit.md)
+  // Russisch: Amazon hat keinen russischen Shop – RU-Fassung nutzt amazonCom (oder hier einen anderen Shop eintragen)
+  amazonRu:  '',
 
   // Kennungen für Suchmaschinen (JSON-LD auf buch.html) – leer lassen, bis bekannt
   isbn: '',
@@ -35,5 +40,9 @@ window.MINDFUL_BUCH = {
 
   // Kit-Formular für den Leser-Bonus (Anmeldung → Double-Opt-in → Mail mit VIP-Passwort).
   // 9493952 = bestehendes Kit-Formular „Get my free book now“. Anleitung: docs/kit-vip-einrichtung.md
-  kitFormId: '9493952'
+  kitFormId: '9493952',
+
+  // Telegram-Bot: Benutzername ohne @ (z. B. 'mindful7777_bot'). Leer = Link auf der Website ausgeblendet.
+  // Einrichtung: tools/telegram-bot/README.md
+  telegramBot: ''
 };

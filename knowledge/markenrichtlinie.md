@@ -31,7 +31,9 @@ Verbotsliste: `knowledge/verbotene_phrasen.md` (vor jedem Output prüfen).
 
 ## 3. Sprachen
 
-- Website: DE und EN als Zwillingsseiten mit hreflang, Umschalter über `assets/lang.js`.
+- Website: DE und EN, FR und RU in Vorbereitung (RU prüft ein Muttersprachler).
+- Regeln für Umschalter, hreflang und Screenreader: `docs/mehrsprachigkeit.md`
+  (`assets/lang.js` nicht für neue Seiten – kollidiert mit `.lang` in `assets/style.css`).
 - Neue Inhalte zuerst DE, dann EN.
 
 ## 4. Design (ACCIO v1)
@@ -45,9 +47,12 @@ Verbotsliste: `knowledge/verbotene_phrasen.md` (vor jedem Output prüfen).
 | `--muted` | `rgba(247,244,238,0.55)` | Nebentext |
 
 - Schriften: Playfair Display (H1/H2), DM Sans (Text, Buttons), DM Mono (Code, Skripte).
+  DM Sans/DM Mono haben kein Kyrillisch: Manrope/JetBrains Mono springen nur dafür ein (`assets/style.css`).
 - Gold-Spirale-Wasserzeichen: 38 % Deckkraft, fixed unten rechts, auf allen öffentlichen Seiten.
 - VIP-Dokumente: Wasserzeichen „VERTRAULICH“ diagonal, 20 % Grau.
 - Bildrahmen: 1px solid `#D4A574` oder auf Beige-Hintergrund.
+- Bilder nur lokal gehostet (`assets/images/stock/`, Nachweis in `CREDITS.md`), keine Logos/Marken Dritter;
+  Alt-Text beschreibt, was zu sehen ist.
 - Klickflächen mindestens 44 × 44 px (Padding, nicht Schriftgröße).
 
 ## 5. Sub-Brand Ares Transformation
