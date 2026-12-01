@@ -40,8 +40,8 @@
   /* ---------- Werkzeug-Oberfläche ---------- */
   .shell{max-width:1180px;margin:0 auto;padding:22px 16px 80px}
   header.top{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-  .mark{font-family:var(--display);font-size:30px;letter-spacing:.16em;color:var(--gold);font-weight:500}
-  .top p{margin:0;font-size:13px;color:#9aa0b8;letter-spacing:.02em}
+  .mark{font-family:var(--display);font-size:30px;letter-spacing:.16em;color:#b08a35;font-weight:500}
+  .top p{margin:0;font-size:13px;color:#6a7396;letter-spacing:.02em}
 
   .grid{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
   @media(min-width:960px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
@@ -51,7 +51,7 @@
     border:1px solid rgba(201,162,74,.18);
     border-radius:2px;padding:18px;
   }
-  label{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin:14px 0 6px}
+  label{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8a6e27;margin:14px 0 6px}
   label:first-of-type{margin-top:0}
   input[type=text],textarea,select{
     width:100%;background:rgba(7,10,23,.6);color:#f2f0ea;
@@ -63,11 +63,11 @@
   .row{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
   .row>div{flex:1 1 150px}
   .checks{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:13px;color:#c8cbdb}
-  .checks label{display:flex;align-items:center;gap:7px;margin:0;text-transform:none;letter-spacing:0;font-size:13px;color:#c8cbdb}
+  .checks label{display:flex;align-items:center;gap:7px;margin:0;text-transform:none;letter-spacing:0;font-size:13px;color:#68719c}
   input[type=checkbox]{accent-color:var(--gold);width:16px;height:16px}
 
-  .hint{font-size:12px;line-height:1.6;color:#8d93ab;margin-top:14px;border-top:1px solid rgba(255,255,255,.08);padding-top:12px}
-  .hint code{background:rgba(201,162,74,.14);color:var(--gold-soft);padding:1px 5px;border-radius:2px;font-size:11.5px}
+  .hint{font-size:12px;line-height:1.6;color:#6a7290;margin-top:14px;border-top:1px solid rgba(255,255,255,.08);padding-top:12px}
+  .hint code{background:rgba(201,162,74,.14);color:#826825;padding:1px 5px;border-radius:2px;font-size:11.5px}
 
   .actions{position:sticky;bottom:0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;
     background:linear-gradient(to top,rgba(7,10,23,.96),rgba(7,10,23,0));padding:16px 0 4px;margin-top:18px}
@@ -113,7 +113,7 @@
   .cover .sigil{width:88mm;height:88mm;margin-bottom:14mm}
   .cover h1{font-size:34pt;font-weight:300;letter-spacing:.02em;margin:0}
   .cover .sub{font-family:var(--display);font-size:15pt;font-style:italic;color:var(--ink-soft);margin-top:6pt}
-  .cover .brand{margin-top:16mm;font-size:9pt;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+  .cover .brand{margin-top:16mm;font-size:9pt;letter-spacing:.42em;text-transform:uppercase;color:#896c29}
 
   .toc{margin:0 0 14pt}
   .toc h2{border:0;margin-top:0}
@@ -121,7 +121,7 @@
   .toc li{counter-increment:t;border-bottom:1px dotted rgba(0,0,0,.18);padding:5pt 0;font-size:10.5pt}
   .toc li::before{content:counter(t,decimal-leading-zero);color:var(--gold);margin-right:10pt;font-size:9pt}
 
-  .foot{margin-top:18pt;padding-top:8pt;border-top:1px solid var(--line);font-size:8.5pt;letter-spacing:.2em;text-transform:uppercase;color:#8a8f9e;text-align:center}
+  .foot{margin-top:18pt;padding-top:8pt;border-top:1px solid var(--line);font-size:8.5pt;letter-spacing:.2em;text-transform:uppercase;color:#6a7080;text-align:center}
 
   /* ---------- Druck ---------- */
   @page{size:A4;margin:0}
@@ -313,7 +313,7 @@ $('print').addEventListener('click', () => window.print());
 $('clear').addEventListener('click', () => { $('src').value = ''; build(); $('src').focus(); });
 build();
 </script>
-<footer style="opacity:.6;text-align:center;font-size:12px;line-height:1.8;margin:48px auto 24px;padding:0 20px;max-width:680px">
+<footer style="opacity:.95;text-align:center;font-size:12px;line-height:1.8;margin:48px auto 24px;padding:0 20px;max-width:680px">
   <a href="buch.html">Das Buch</a> · <a href="https://intelligentresponder-max.github.io/mindful7777/index.html">Startseite</a> &middot;
   <a href="https://intelligentresponder-max.github.io/mindful7777/00-blog-index.html">Blog</a> &middot;
   <a href="https://intelligentresponder-max.github.io/mindful7777/impressum.html">Impressum</a> &middot;

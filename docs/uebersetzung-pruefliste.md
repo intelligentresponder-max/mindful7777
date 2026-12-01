@@ -54,8 +54,8 @@ Datei: `assets/thema-vorschlagen.js → T.ru`
 | `lAlter` | Alter | Возраст | |
 | `lSeite` | Gelesen auf | Прочитано на | |
 
-**Buch-Untertitel** (`assets/buch-config.js` → untertitel.ru): Reset по запросу: якоря, дыхание и блуждающий нерв — измеримо и воспроизводимо.  
-Deutsch: Reset on demand: Anker, Atmung und Vagus-Nerv – messbar und reproduzierbar.  
+**Buch-Untertitel** (`assets/buch-config.js` → untertitel.ru): Устройся поудобнее — спокойствие за 90 секунд с помощью дыхания, якоря и блуждающего нерва  
+Deutsch: Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv  
 Korrektur: 
 
 ## Telegram-Bot – FR
@@ -101,8 +101,8 @@ Datei: `assets/thema-vorschlagen.js → T.fr`
 | `lAlter` | Alter | Âge | |
 | `lSeite` | Gelesen auf | Lu sur | |
 
-**Buch-Untertitel** (`assets/buch-config.js` → untertitel.fr): Reset à la demande : ancres, respiration et nerf vague – mesurable et reproductible.  
-Deutsch: Reset on demand: Anker, Atmung und Vagus-Nerv – messbar und reproduzierbar.  
+**Buch-Untertitel** (`assets/buch-config.js` → untertitel.fr): Installe-toi confortablement – le calme en 90 secondes grâce à la respiration, une ancre et le nerf vague  
+Deutsch: Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv  
 Korrektur: 
 
 **Amazon-Knopf** (`buch.html`, Objekt `AMZ`): RU „Открыть на Amazon“ / „Уже на Amazon“, FR „Voir sur Amazon“ / „Disponible sur Amazon“  

@@ -18,7 +18,7 @@ html{scroll-behavior:smooth}
   --bg:#1B2845;--bg2:#162038;--bg3:#0f1828;
   --gold:#D4A574;--gold2:#E8C49A;--gold3:#F5EDD8;
   --beige:#F7F4EE;--white:#FFFFFF;
-  --text:rgba(247,244,238,.82);--text2:rgba(247,244,238,.5);
+  --text:rgba(247,244,238,.82);--text2:rgba(247,244,238,.72);
   --border:rgba(212,165,116,.2);
 }
 body{font-family:'DM Sans',sans-serif;background:var(--bg3);color:var(--text);overflow-x:hidden}
@@ -45,7 +45,7 @@ nav{
 }
 .nav-cta:hover{background:var(--gold2);transform:translateY(-1px)}
 .nav-lang{display:flex;gap:6px}
-.lang-btn{background:none;border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.4);
+.lang-btn{background:none;border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,0.5);
   padding:5px 10px;border-radius:2px;font-size:11px;letter-spacing:.1em;cursor:pointer;
   transition:all .2s;font-family:'DM Sans',sans-serif}
 .lang-btn.active,.lang-btn:hover{border-color:var(--gold);color:var(--gold)}
@@ -213,7 +213,7 @@ h1 em{color:var(--gold);font-style:italic;display:block}
 /* ── DISCLAIMER ── */
 .disclaimer{
   padding:32px 5%;text-align:center;
-  font-size:11px;color:rgba(247,244,238,.25);line-height:1.8;
+  font-size:11px;color:rgba(247,244,238,0.5);line-height:1.8;
   border-top:1px solid rgba(212,165,116,.08);max-width:800px;margin:0 auto;
 }
 
