@@ -6,6 +6,11 @@
    Drittel. Liest window.MINDFUL_BUCH aus assets/buch-config.js:
      amazonDe/amazonCom leer  → „Erscheint bald – vormerken + VIP-Bonus“ → buch.html#bonus
      amazonDe/amazonCom gefüllt → „Bei Amazon ansehen“ + Zweitlink VIP-Bonus
+   Optionen am <script>-Tag:
+     data-box="off"          keine Box/Zwischenzeile (nur Launch-Schalter, z. B. Startseite)
+     data-variante="leseprobe" Hinweis „Leseprobe“ oben + Box „Weiter im Buch“ am Ende
+   Launch-Schalter: Jeder Link mit data-buch-cta zeigt auf buch.html, solange kein
+   Amazon-Link gesetzt ist, und danach direkt auf Amazon („Bei Amazon ansehen“).
    Einbinden (Reihenfolge wichtig):
      <script src="../assets/buch-config.js" defer></script>
      <script src="../assets/buch-cta.js" defer></script>
@@ -13,6 +18,7 @@
 (function () {
   var me = document.currentScript || document.querySelector('script[src*="buch-cta.js"]');
   var base = me ? me.src.replace(/assets\/buch-cta\.js.*$/, '') : '';
+  var opt = { box: !(me && me.getAttribute('data-box') === 'off'), variante: (me && me.getAttribute('data-variante')) || '' };
   var file = (location.pathname.split('/').pop() || 'index.html').replace(/\?.*$/, '');
 
   // Ein Satz Nutzen je Artikel (DE/EN). Fehlt der Eintrag, gilt DEFAULT.
@@ -57,11 +63,15 @@
     de: { kicker: 'Das Buch', soon: 'Erscheint bald – vormerken + VIP-Bonus', amazon: 'Bei Amazon ansehen', bonus: 'VIP-Bonus für Leser',
           inline: 'Das komplette Protokoll steht im Buch', inlineLink: 'Zum Buch',
           leise: 'Wenn du später in Ruhe weiterlesen möchtest: Im Buch geht es um Werkzeuge zur Selbstregulation – Atmung, Anker, Vagus-Nerv. Es ersetzt keine Therapie.',
-          leiseLink: 'Mehr zum Buch' },
+          leiseLink: 'Mehr zum Buch',
+          probeTop: 'Leseprobe aus dem Buch', probeTopLink: 'Zum Buch', probeKicker: 'Weiter im Buch',
+          probeText: 'Das war die Leseprobe. Das komplette Protokoll – mit Konditionierungsplan für die ersten 21 Tage und dem 7-Protokolle-Stack – steht im Buch.' },
     en: { kicker: 'The book', soon: 'Coming soon – pre-register + VIP bonus', amazon: 'View on Amazon', bonus: 'VIP bonus for readers',
           inline: 'The complete protocol is in the book', inlineLink: 'See the book',
           leise: 'If you want to read on later, at your own pace: the book covers tools for self-regulation – breathing, anchors, the vagus nerve. It does not replace therapy.',
-          leiseLink: 'More about the book' }
+          leiseLink: 'More about the book',
+          probeTop: 'Sample from the book', probeTopLink: 'See the book', probeKicker: 'Continue in the book',
+          probeText: 'That was the sample. The complete protocol – with a conditioning plan for the first 21 days and the 7-protocol stack – is in the book.' }
   };
 
   var CSS = '' +
@@ -81,9 +91,12 @@
     '.m7-buch--ares .m7-buch-k,.m7-buch--ares .m7-buch-2{color:#FF4D00}' +
     '.m7-buch--ares .m7-buch-btn{background:#FF4D00;color:#000;border-radius:0}' +
     '.m7-buch-inline{margin:1.5rem 0;padding:10px 14px;border-left:3px solid #D4A574;font-size:16px}' +
+    '.m7-buch-probe{margin:0 auto 1.5rem;max-width:760px;padding:10px 16px;border:1px solid #D4A574;border-radius:999px;font-size:15px;text-align:center;background:rgba(212,165,116,.12)}' +
+    '.m7-buch-probe a{color:inherit;font-weight:700;text-decoration:underline}' +
     '.m7-buch-inline a{color:inherit;font-weight:700;text-decoration:underline}';
 
   function lang() {
+    if (document.body && document.body.classList.contains('en')) return 'en';
     var l = (document.documentElement.lang || 'de').toLowerCase();
     return l.indexOf('en') === 0 ? 'en' : 'de';
   }
@@ -106,10 +119,21 @@
     var L = lang(), t = T[L], buch = base + 'buch.html', bonus = buch + '#bonus';
     var amazon = L === 'en' ? (B.amazonCom || B.amazonDe) : (B.amazonDe || B.amazonCom);
     var titel = B.titel || 'Das mindful7777-Protokoll';
-    var leise = !!LEISE[file];
+    var leise = !!LEISE[file], probe = opt.variante === 'leseprobe';
     var ares = !!getComputedStyle(document.documentElement).getPropertyValue('--orange').trim();
 
-    var old = document.querySelectorAll('.m7-buch,.m7-buch-inline');
+    // Launch-Schalter für markierte Buttons
+    var sw = document.querySelectorAll('[data-buch-cta]');
+    for (var k = 0; k < sw.length; k++) {
+      var a0 = sw[k];
+      if (!a0.hasAttribute('data-buch-href')) { a0.setAttribute('data-buch-href', a0.getAttribute('href')); a0.setAttribute('data-buch-text', a0.textContent); }
+      if (amazon) {
+        a0.href = amazon; a0.target = '_blank'; a0.rel = 'noopener'; a0.textContent = t.amazon; a0.removeAttribute('data-i18n');
+      }
+    }
+    if (!opt.box) return;
+
+    var old = document.querySelectorAll('.m7-buch,.m7-buch-inline,.m7-buch-probe');
     for (var i = 0; i < old.length; i++) old[i].parentNode.removeChild(old[i]);
 
     var box = el('aside', 'm7-buch' + (leise ? ' m7-buch--leise' : '') + (ares && !leise ? ' m7-buch--ares' : ''));
@@ -119,9 +143,9 @@
       p0.appendChild(link('', t.leiseLink, buch));
       box.appendChild(p0);
     } else {
-      box.appendChild(el('p', 'm7-buch-k', t.kicker));
+      box.appendChild(el('p', 'm7-buch-k', probe ? t.probeKicker : t.kicker));
       box.appendChild(el('p', 'm7-buch-t', titel));
-      box.appendChild(el('p', 'm7-buch-p', (NUTZEN[file] || DEFAULT)[L === 'en' ? 1 : 0]));
+      box.appendChild(el('p', 'm7-buch-p', probe ? t.probeText : (NUTZEN[file] || DEFAULT)[L === 'en' ? 1 : 0]));
       var row = el('div', 'm7-buch-row');
       if (amazon) {
         row.appendChild(link('m7-buch-btn', t.amazon, amazon, true));
@@ -135,6 +159,18 @@
     var c = container();
     if (c.mode === 'before') c.node.parentNode.insertBefore(box, c.node);
     else c.node.appendChild(box);
+
+    // Leseprobe: Hinweis direkt unter der ersten sichtbaren H1
+    if (probe) {
+      var hs = document.querySelectorAll('h1'), h = null;
+      for (var q = 0; q < hs.length; q++) if (hs[q].offsetParent !== null) { h = hs[q]; break; }
+      if (h) {
+        var top = el('p', 'm7-buch-probe', t.probeTop + ' „' + titel + '“ · ');
+        top.appendChild(link('', t.probeTopLink, buch));
+        h.parentNode.insertBefore(top, h.nextSibling);
+      }
+      return;
+    }
 
     // Zwischenzeile nach dem ersten Drittel (nur in echten Artikeln, nicht bei Krisenthemen)
     if (c.article && !leise) {
@@ -164,6 +200,8 @@
       var last = lang();
       new MutationObserver(function () { if (lang() !== last) { last = lang(); render(); } })
         .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+      new MutationObserver(function () { if (lang() !== last) { last = lang(); render(); } })
+        .observe(document.body, { attributes: true, attributeFilter: ['class'] });
     }
   }
 

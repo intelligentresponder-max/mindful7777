@@ -271,6 +271,7 @@ body.en [data-lang="en"]{display:block}
     <span class="nav-logo-name">mindful7777</span>
   </div>
   <div style="display:flex;align-items:center;gap:12px">
+      <a href="buch.html" style="color:#D4A574;font-size:13px;letter-spacing:.06em;text-decoration:none"><span data-lang="de">Das Buch</span><span data-lang="en">The book</span></a>
     <div class="nav-lang">
       <button class="lang-btn active" data-target="de" onclick="setLang('de')">DE</button>
       <button class="lang-btn" data-target="en" onclick="setLang('en')">EN</button>
@@ -563,7 +564,7 @@ body.en [data-lang="en"]{display:block}
 <footer>
   <div class="footer-logo">mindful7777</div>
   <div class="footer-links">
-    <a href="impressum.html" data-lang="de">Impressum</a>
+    <a href="buch.html" data-lang="de">Das Buch</a> <a href="buch.html" data-lang="en">The book</a> <a href="impressum.html" data-lang="de">Impressum</a>
     <a href="impressum.html" data-lang="en">Imprint</a>
     <a href="datenschutz.html" data-lang="de">Datenschutz</a>
     <a href="datenschutz.html" data-lang="en">Privacy</a>
@@ -588,5 +589,7 @@ document.querySelectorAll('.fade').forEach(el=>obs.observe(el));
 <style>#wm-spiral{position:fixed;right:14px;bottom:14px;width:54px;height:54px;z-index:5;opacity:.38;pointer-events:none}#wm-spiral svg{width:100%;height:100%;display:block}@media print{#wm-spiral{display:none}}</style>
 <div id="wm-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
 <script src="assets/bild-slots.js" defer></script>
+<script src="assets/buch-config.js" defer></script>
+<script src="assets/buch-cta.js" data-variante="leseprobe" defer></script>
 </body>
 </html>
