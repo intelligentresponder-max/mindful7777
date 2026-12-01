@@ -128,7 +128,15 @@
       var a0 = sw[k];
       if (!a0.hasAttribute('data-buch-href')) { a0.setAttribute('data-buch-href', a0.getAttribute('href')); a0.setAttribute('data-buch-text', a0.textContent); }
       if (amazon) {
-        a0.href = amazon; a0.target = '_blank'; a0.rel = 'noopener'; a0.textContent = t.amazon; a0.removeAttribute('data-i18n');
+        a0.href = amazon; a0.target = '_blank'; a0.rel = 'noopener';
+        if (a0.textContent !== t.amazon) a0.textContent = t.amazon;
+        // Seiten-Übersetzungen schreiben den Text bei jedem Sprachwechsel neu → Amazon-Text wiederherstellen
+        if (!a0._m7obs && window.MutationObserver) {
+          a0._m7obs = new MutationObserver((function (a) { return function () {
+            var want = T[lang()].amazon; if (a.textContent !== want) a.textContent = want;
+          }; })(a0));
+          a0._m7obs.observe(a0, { childList: true, characterData: true, subtree: true });
+        }
       }
     }
     if (!opt.box) return;
