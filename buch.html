@@ -9,7 +9,11 @@
 <meta property="og:type" content="book">
 <meta property="og:title" content="Das Buch · mindful7777">
 <meta property="og:description" content="Anker, Atmung und Vagus-Nerv als reproduzierbares Protokoll – mit VIP-Bereich für Leser.">
-<meta property="og:image" content="https://intelligentresponder-max.github.io/mindful7777/assets/images/og-sock-anchor.jpg">
+<meta property="og:image" content="https://intelligentresponder-max.github.io/mindful7777/assets/images/og-buch.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" id="book-ld">{"@context":"https://schema.org","@type":"Book","name":"Das mindful7777-Protokoll","author":{"@type":"Person","name":"André Schwarz"},"inLanguage":"de","description":"Reset on demand: Anker, Atmung und Vagus-Nerv – messbar und reproduzierbar. Mit kostenlosem VIP-Bereich für Leser.","image":"https://intelligentresponder-max.github.io/mindful7777/assets/images/og-buch.jpg","url":"https://intelligentresponder-max.github.io/mindful7777/buch.html","publisher":{"@type":"Organization","name":"mindful7777"}}</script>
 <meta property="og:site_name" content="mindful7777">
 <meta property="og:url" content="https://intelligentresponder-max.github.io/mindful7777/buch.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -59,6 +63,27 @@
 .consent a,.bonus a{color:var(--gold)}
 .have-pw{margin-top:18px;font-size:.9rem}
 .site-footer a{color:inherit;margin:0 8px}
+
+.outcomes{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}
+.outcomes li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.outcomes li::before{content:"✓";display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:700}
+.outcomes b{display:block;margin-bottom:2px}
+.outcomes span{color:var(--ink-soft);font-size:.95rem}
+.fine{font-size:.85rem;color:var(--ink-soft);border-left:2px solid var(--gold);padding-left:12px;margin-top:8px}
+.toc{counter-reset:k;list-style:none;padding:0;margin:18px 0;columns:2 260px;column-gap:28px}
+.toc li{counter-increment:k;break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.toc li::before{content:counter(k,decimal-leading-zero);font-family:var(--mono);color:var(--gold-deep);font-size:.85rem;padding-top:2px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.review{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.review p{margin:0 0 10px;font-style:italic}
+.review footer{font-size:.85rem;color:var(--ink-soft)}
+.author{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:start;margin-top:18px}
+.author .mono{width:72px;height:72px;border-radius:50%;background:var(--ink);color:var(--gold);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.6rem}
+.buy-bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;gap:10px;align-items:center;justify-content:space-between;
+  background:var(--ink);color:var(--bg);padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 30px -12px rgba(0,0,0,.4)}
+.buy-bar .t{font-family:var(--serif);font-size:.95rem;line-height:1.2;min-width:0}
+.buy-bar .cta-btn{background:var(--gold);color:var(--ink);white-space:nowrap;padding:12px 18px;flex:none}
+@media(max-width:720px){.buy-bar.show{display:flex}body.has-buybar{padding-bottom:76px}}
 </style>
 </head>
 <body>
@@ -105,8 +130,34 @@
     <div class="point"><span class="k">BETA → ALPHA → THETA</span><h3 data-i18n="p3.h">Der Stack</h3><p data-i18n="p3.p">Wie die sieben Protokolle aufeinander aufbauen: vom ersten Reset bis zur Kalibrierung im Alltag.</p></div>
   </div>
 
+  <h2 data-i18n="out.h"><span class="n">02</span>Was du nach dem Lesen kannst</h2>
+  <ul class="outcomes">
+    <li><div><b data-i18n="out.1h">Deinen eigenen Anker aufbauen</b><span data-i18n="out.1p">Einen festen Reiz in 14–21 Tagen mit einem ruhigen Zustand koppeln – mit Tagesplan zum Abhaken.</span></div></li>
+    <li><div><b data-i18n="out.2h">Den 90-Sekunden-Reset abrufen</b><span data-i18n="out.2p">Den Sock-Anchor-Ablauf ohne Anleitung durchführen, wann immer du ihn brauchst.</span></div></li>
+    <li><div><b data-i18n="out.3h">Fortschritt messen</b><span data-i18n="out.3p">Ruhepuls und HRV vor und nach einem Reset erfassen und deinen Verlauf über Wochen vergleichen.</span></div></li>
+    <li><div><b data-i18n="out.4h">Die 4-6-Atmung gezielt einsetzen</b><span data-i18n="out.4p">Wissen, wann und wie lange du atmest, um den Parasympathikus anzusprechen.</span></div></li>
+    <li><div><b data-i18n="out.5h">Deinen Stack zusammenstellen</b><span data-i18n="out.5p">Aus sieben Protokollen die auswählen, die zu deinem Tag passen – von Fokus bis Schlaf.</span></div></li>
+  </ul>
+  <p class="fine" data-i18n="out.fine">Hinweis: Die Inhalte dienen der Information und Entspannung. Sie ersetzen keine medizinische oder psychotherapeutische Beratung, Diagnose oder Behandlung. Wie stark sich Puls und HRV verändern, ist individuell verschieden. Bei gesundheitlichen Beschwerden wende dich bitte an eine Ärztin, einen Arzt oder eine Psychotherapeutin.</p>
+
+  <section id="toc-sec" hidden>
+    <h2 data-i18n="toc.h">Blick ins Buch</h2>
+    <ol class="toc" id="toc"></ol>
+  </section>
+
+  <section id="rev-sec" hidden>
+    <h2 data-i18n="rev.h">Was Leser auf Amazon sagen</h2>
+    <div class="reviews" id="reviews"></div>
+  </section>
+
+  <!-- TODO André: Bio in assets/buch-config.js (autor.bio.de / autor.bio.en) eintragen – nur bestätigte Fakten. Solange leer, bleibt der Abschnitt unsichtbar. -->
+  <section id="author-sec" hidden>
+    <h2 data-i18n="aut.h">Über den Autor</h2>
+    <div class="author"><div class="mono" aria-hidden="true">A</div><div><h3 id="author-name" style="margin:0 0 6px">André Schwarz</h3><p id="author-bio"></p></div></div>
+  </section>
+
   <!-- Bild-Slot buch-website: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="buch-website" data-slot="buch-website-0" data-format="16:9" data-alt-de="Buch und Smartphone, verbunden durch eine goldene Linie und einen QR-Code" data-alt-en="Book and smartphone connected by a gold line and a QR code" hidden style="display:none"></figure>
-  <h2 data-i18n="site.h"><span class="n">02</span>Buch und Website gehören zusammen</h2>
+  <h2 data-i18n="site.h"><span class="n">03</span>Buch und Website gehören zusammen</h2>
   <p data-i18n="site.p">Das Buch ist der rote Faden. Auf dieser Website findest du die Vertiefung: den <a href="00-blog-index.html">Blog</a> mit Hintergründen zu jedem Begriff und – für Leser – den VIP-Bereich mit Werkzeugen, Vorlagen und neuen Protokollen.</p>
 </main>
 
@@ -134,6 +185,11 @@
   </div>
 </section>
 
+<div class="buy-bar" id="buyBar" aria-hidden="true">
+  <span class="t"><span data-i18n="buy.t">Das Buch</span>: <span id="buy-title">Das mindful7777-Protokoll</span></span>
+  <a class="cta-btn" id="buy-btn" href="#bonus" data-i18n="buy.soon">Vormerken</a>
+</div>
+
 <footer class="site-footer">
   <a href="index.html" data-i18n="f.home">Startseite</a> ·
   <a href="impressum.html" id="imp" data-i18n="f.imp">Impressum</a> ·
@@ -155,7 +211,16 @@ const i18n={en:{
   "p1.h":"The anchor","p1.p":"A fixed stimulus, paired with a fixed routine – until your nervous system responds to it.",
   "p2.h":"Breathing","p2.p":"Breathing protocols that engage the parasympathetic system – and metrics like HRV to read your progress.",
   "p3.h":"The stack","p3.p":"How the seven protocols build on each other: from the first reset to calibration in everyday life.",
-  "site.h":'<span class="n">02</span>Book and website belong together',
+  "site.h":'<span class="n">03</span>Book and website belong together',
+  "out.h":'<span class="n">02</span>What you can do after reading',
+  "out.1h":"Build your own anchor","out.1p":"Pair a fixed stimulus with a calm state in 14–21 days – with a daily plan to tick off.",
+  "out.2h":"Call up the 90-second reset","out.2p":"Run the Sock-Anchor routine without instructions whenever you need it.",
+  "out.3h":"Measure your progress","out.3p":"Record resting heart rate and HRV before and after a reset and compare your trend over weeks.",
+  "out.4h":"Use 4-6 breathing on purpose","out.4p":"Know when and for how long to breathe to engage the parasympathetic system.",
+  "out.5h":"Put together your stack","out.5p":"Pick the protocols out of seven that fit your day – from focus to sleep.",
+  "out.fine":"Note: the content is for information and relaxation. It does not replace medical or psychotherapeutic advice, diagnosis or treatment. How much heart rate and HRV change varies from person to person. If you have health concerns, please see a doctor or psychotherapist.",
+  "toc.h":"A look inside","rev.h":"What readers say on Amazon","aut.h":"About the author",
+  "buy.t":"The book","buy.soon":"Pre-register","buy.amazon":"Amazon",
   "site.p":'The book is the common thread. This website goes deeper: the <a href="00-blog-index.html">blog</a> explains every term, and readers get the VIP area with tools, templates and new protocols.',
   "bonus.eyebrow":"Free for readers",
   "bonus.h":"Your access to the VIP area",
@@ -174,11 +239,38 @@ function applyBook(lang){
   if(B.untertitel)document.getElementById('book-sub').textContent=B.untertitel[lang]||B.untertitel.de;
   const url=lang==='en'?(B.amazonCom||B.amazonDe):(B.amazonDe||B.amazonCom);
   const btn=document.getElementById('amazon-btn'),st=document.getElementById('status');
+  const bb=document.getElementById('buy-btn');
+  if(B.titel)document.getElementById('buy-title').textContent=B.titel;
   if(url){
     btn.href=url;btn.target='_blank';btn.rel='noopener';
     btn.textContent=lang==='en'?'View on Amazon':'Bei Amazon ansehen';
     st.textContent=lang==='en'?'Available on Amazon':'Jetzt auf Amazon erhältlich';
+    bb.href=url;bb.target='_blank';bb.rel='noopener';bb.textContent=lang==='en'?'Amazon':'Bei Amazon';
   }
+  const pick=x=>typeof x==='string'?x:(x&&(x[lang]||x.de))||'';
+  const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const kap=(B.kapitel||[]).map(pick).filter(Boolean);
+  document.getElementById('toc').innerHTML=kap.map(k=>'<li><span>'+esc(k)+'</span></li>').join('');
+  document.getElementById('toc-sec').hidden=!kap.length;
+  const rev=(B.rezensionen||[]).filter(r=>r&&r.text&&r.quelle);
+  document.getElementById('reviews').innerHTML=rev.map(r=>'<blockquote class="review"><p>„'+esc(r.text)+'“</p><footer>'+esc(r.name||'')+(r.name?' · ':'')+(r.url&&/^https:\/\//.test(r.url)?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.quelle)+'</a>':esc(r.quelle))+'</footer></blockquote>').join('');
+  document.getElementById('rev-sec').hidden=!rev.length;
+  const A=B.autor||{},bio=pick(A.bio);
+  if(A.name)document.getElementById('author-name').textContent=A.name;
+  document.getElementById('author-bio').textContent=bio;
+  document.getElementById('author-sec').hidden=!bio;
+  // JSON-LD: Titel, Sprache, ISBN und Angebot nur, wenn in buch-config.js gesetzt
+  try{
+    const ldEl=document.getElementById('book-ld'),ld=JSON.parse(ldEl.textContent);
+    if(B.titel)ld.name=B.titel;
+    if(B.untertitel&&B.untertitel.de)ld.description=B.untertitel.de;
+    if(A.name)ld.author.name=A.name;
+    if(B.isbn)ld.isbn=B.isbn;else delete ld.isbn;
+    const az=B.amazonDe||B.amazonCom;
+    if(B.asin&&az){ld.offers={"@type":"Offer","url":az,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"Amazon"}};ld.identifier={"@type":"PropertyValue","propertyID":"ASIN","value":B.asin};}
+    else{delete ld.offers;delete ld.identifier;}
+    ldEl.textContent=JSON.stringify(ld);
+  }catch(e){}
   if(B.kitFormId&&/^\d+$/.test(B.kitFormId))document.getElementById('signup').action='https://app.kit.com/forms/'+B.kitFormId+'/subscriptions';
   document.getElementById('imp').href=lang==='en'?'impressum-en.html':'impressum.html';
   document.getElementById('ds').href=lang==='en'?'datenschutz-en.html':'datenschutz.html';
@@ -195,6 +287,15 @@ document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',
 let start='de';
 try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de';}catch(e){}
 setLang(start==='en'?'en':'de');
+// Klebender Kauf-Button (Handy): sichtbar, sobald der Hero aus dem Bild ist, aber nicht über dem Anmeldeformular
+(function(){
+  const bar=document.getElementById('buyBar'),hero=document.querySelector('.book-hero'),bonus=document.getElementById('bonus');
+  if(!('IntersectionObserver' in window)||!bar||!hero)return;
+  let heroVis=true,bonusVis=false;
+  const upd=()=>{const on=!heroVis&&!bonusVis;bar.classList.toggle('show',on);bar.setAttribute('aria-hidden',on?'false':'true');document.body.classList.toggle('has-buybar',on);};
+  new IntersectionObserver(e=>{heroVis=e[0].isIntersecting;upd();}).observe(hero);
+  if(bonus)new IntersectionObserver(e=>{bonusVis=e[0].isIntersecting;upd();}).observe(bonus);
+})();
 </script>
 <script src="assets/bild-slots.js" defer></script>
 </body>
