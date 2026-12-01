@@ -1,0 +1,63 @@
+---
+zweck: Markenrichtlinie mindful7777 — Ton, Sprache, Design, Pflichtbestandteile
+agenten: content, visual, coaching
+stand: 01.12.2026
+verantwortlich: André
+quellen: CLAUDE.md, knowledge/disclaimer.md, knowledge/discord-onboarding-ffm777.md
+---
+
+# mindful7777 — Markenrichtlinie
+
+**Tagline:** WHY NOT? BE THE CHANGE.
+**Zielgruppe:** High-Performer, Biohacker, Selbstoptimierer.
+**Rolle der Website (seit 30.11.2026):** Infoseite zum Buch (Amazon), Blog, VIP-Bereich für Leser.
+
+## 1. Ton
+
+- Wissenschaftlich, transparent, funktional. Keine Manipulation.
+- Regeln und Strukturen immer über Nutzen und gemeinsames Ziel rahmen, nie als starre Vorgabe fordern.
+  - Nicht: „Du musst jeden Abend üben.“
+  - Sondern: „Wer abends 7 Minuten übt, verankert den Reset schneller.“
+- Zustimmung und Ausstieg sind in jeder Übung ausdrücklich möglich.
+- Zahlen nur mit Quelle oder klar als Beispiel/Schätzung gekennzeichnet.
+
+## 2. Wortschatz
+
+Immer bevorzugen: Vagus-Nerv, Klassische Konditionierung (Pavlov), Brainwave-Transition,
+Beta / Alpha / Theta, messbar, reproduzierbar, on demand, Protokoll, Reset, Anker,
+Kalibrierung, Stack, HRV.
+
+Verbotsliste: `knowledge/verbotene_phrasen.md` (vor jedem Output prüfen).
+
+## 3. Sprachen
+
+- Website: DE und EN als Zwillingsseiten mit hreflang, Umschalter über `assets/lang.js`.
+- Neue Inhalte zuerst DE, dann EN.
+
+## 4. Design (ACCIO v1)
+
+| Token | Wert | Einsatz |
+|---|---|---|
+| `--bg` | `#1B2845` | Haupthintergrund (Mitternachtsblau) |
+| `--surface` | `#243358` | Karten, Flächen |
+| `--gold` | `#D4A574` | Akzent, CTAs |
+| `--beige` | `#F7F4EE` | Fließtext, helle Flächen |
+| `--muted` | `rgba(247,244,238,0.55)` | Nebentext |
+
+- Schriften: Playfair Display (H1/H2), DM Sans (Text, Buttons), DM Mono (Code, Skripte).
+- Gold-Spirale-Wasserzeichen: 38 % Deckkraft, fixed unten rechts, auf allen öffentlichen Seiten.
+- VIP-Dokumente: Wasserzeichen „VERTRAULICH“ diagonal, 20 % Grau.
+- Bildrahmen: 1px solid `#D4A574` oder auf Beige-Hintergrund.
+- Klickflächen mindestens 44 × 44 px (Padding, nicht Schriftgröße).
+
+## 5. Sub-Brand Ares Transformation
+
+Ares Transformation ist die Sport-Linie von mindful7777 mit eigenem Design (Schwarz/Orange).
+Ares-Seiten tragen sichtbar den Hinweis „Eine Linie von mindful7777“ und verlinken zurück auf die Startseite.
+
+## 6. Pflichtbestandteile
+
+- Disclaimer aus `knowledge/disclaimer.md` auf jedem Audio, PDF und jeder Landingpage.
+- Footer mit Impressum und Datenschutz auf jeder öffentlichen Seite.
+- Keine Preise und keine Zahlungslinks auf den Seiten (Stand 17.11.2026): Bestellung per E-Mail.
+- Absolute URLs immer mit `https://intelligentresponder-max.github.io/mindful7777/`.
