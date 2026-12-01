@@ -11,8 +11,8 @@
 window.MINDFUL_BUCH = {
   // Arbeitstitel – durch den endgültigen Titel ersetzen
   titel:      'Das mindful7777-Protokoll',
-  untertitel: { de: 'Reset on demand: Anker, Atmung und Vagus-Nerv – messbar und reproduzierbar.',
-                en: 'Reset on demand: anchors, breathing and the vagus nerve – measurable and reproducible.' },
+  untertitel: { de: 'Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv',
+                en: 'Make yourself comfortable – calm in 90 seconds with breathing, an anchor and the vagus nerve' },
 
   // Amazon-Produktlinks (z. B. https://www.amazon.de/dp/XXXXXXXXXX) – noch leer
   amazonDe:  '',

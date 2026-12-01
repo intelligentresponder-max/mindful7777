@@ -8,12 +8,12 @@
 <link rel="canonical" href="https://intelligentresponder-max.github.io/mindful7777/buch.html">
 <meta property="og:type" content="book">
 <meta property="og:title" content="Das Buch · mindful7777">
-<meta property="og:description" content="Anker, Atmung und Vagus-Nerv als reproduzierbares Protokoll – mit VIP-Bereich für Leser.">
+<meta property="og:description" content="Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv. Mit VIP-Bereich für Leserinnen und Leser.">
 <meta property="og:image" content="https://intelligentresponder-max.github.io/mindful7777/assets/images/og-buch.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json" id="book-ld">{"@context":"https://schema.org","@type":"Book","name":"Das mindful7777-Protokoll","author":{"@type":"Person","name":"André Schwarz"},"inLanguage":"de","description":"Reset on demand: Anker, Atmung und Vagus-Nerv – messbar und reproduzierbar. Mit kostenlosem VIP-Bereich für Leser.","image":"https://intelligentresponder-max.github.io/mindful7777/assets/images/og-buch.jpg","url":"https://intelligentresponder-max.github.io/mindful7777/buch.html","publisher":{"@type":"Organization","name":"mindful7777"}}</script>
+<script type="application/ld+json" id="book-ld">{"@context":"https://schema.org","@type":"Book","name":"Das mindful7777-Protokoll","author":{"@type":"Person","name":"André Schwarz"},"inLanguage":"de","alternativeHeadline":"Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv","description":"Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv. Mit kostenlosem VIP-Bereich für Leserinnen und Leser.","image":"https://intelligentresponder-max.github.io/mindful7777/assets/images/og-buch.jpg","url":"https://intelligentresponder-max.github.io/mindful7777/buch.html","publisher":{"@type":"Organization","name":"mindful7777"}}</script>
 <meta property="og:site_name" content="mindful7777">
 <meta property="og:url" content="https://intelligentresponder-max.github.io/mindful7777/buch.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -106,7 +106,7 @@
   <div>
     <span class="status" id="status" data-i18n="hero.status">Erscheint demnächst auf Amazon</span>
     <h1 class="serif" id="book-title">Das mindful7777-Protokoll</h1>
-    <p class="sub" id="book-sub">Reset on demand: Anker, Atmung und Vagus-Nerv – messbar und reproduzierbar.</p>
+    <p class="sub" id="book-sub">Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv</p>
     <div class="btn-row">
       <a class="cta-btn btn-magic" id="amazon-btn" href="#bonus" data-i18n="hero.soon">Erscheint bald – vormerken</a>
       <a class="cta-btn ghost" href="#bonus" data-i18n="hero.bonus">Leser-Bonus: VIP-Bereich</a>
@@ -263,7 +263,7 @@ function applyBook(lang){
   try{
     const ldEl=document.getElementById('book-ld'),ld=JSON.parse(ldEl.textContent);
     if(B.titel)ld.name=B.titel;
-    if(B.untertitel&&B.untertitel.de)ld.description=B.untertitel.de;
+    if(B.untertitel&&B.untertitel.de){ld.alternativeHeadline=B.untertitel.de;ld.description=B.untertitel.de+". Mit kostenlosem VIP-Bereich für Leserinnen und Leser.";}
     if(A.name)ld.author.name=A.name;
     if(B.isbn)ld.isbn=B.isbn;else delete ld.isbn;
     const az=B.amazonDe||B.amazonCom;
