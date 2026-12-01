@@ -298,7 +298,9 @@
       <p data-i18n="res.sub" style="color:rgba(247,244,238,.85)">Basierend auf deinen Antworten empfehlen wir:</p>
       <div class="session" id="resSession">—</div>
       <ul class="followups" id="resFollowups"></ul>
-      <a class="cta-btn" id="resCta" href="#" style="margin-top:22px" data-i18n="res.cta">Los geht's</a>
+      <p style="margin:22px 0 6px;color:rgba(247,244,238,.85)" data-i18n="res.book.p">Nächster Schritt: Das komplette Protokoll steht im Buch.</p>
+      <a class="cta-btn btn-magic" id="resBuch" href="../buch.html" data-buch-cta data-i18n="res.book">Zum Buch + VIP-Bonus</a>
+      <a class="cta-btn" id="resCta" href="#" style="margin-top:12px" data-i18n="res.cta">Los geht's</a>
     </div>
   </div>
 
@@ -556,7 +558,7 @@ const i18n={de:null,en:{
   "p12.h":"<span class=\"mono\" style=\"color:var(--gold)\">12</span> How would you like to start?","p12.hint":"You can switch anytime.",
   "p12.free.t":"Start free","p12.free.d":"Sock-Anchor basics","p12.vip.t":"VIP stack","p12.vip.d":"All 7 protocols",
   "nav.back":"Back","nav.next":"Next",
-  "res.h":"Your path is set","res.sub":"Based on your answers we recommend:","res.cta":"Let's go",
+  "res.h":"Your path is set","res.sub":"Based on your answers we recommend:","res.cta":"Let's go","res.book.p":"Next step: the complete protocol is in the book.","res.book":"See the book + VIP bonus",
   "disc":"These resources are for relaxation and personal development only. They do not replace medical or therapeutic treatment."
 }};
 const nodes=document.querySelectorAll('[data-i18n]');
@@ -599,5 +601,7 @@ document.getElementById('ageNo').addEventListener('click',function(){
   document.getElementById('ageDeny').style.display='block';
 });
 </script>
+<script src="../assets/buch-config.js" defer></script>
+<script src="../assets/buch-cta.js" data-box="off" defer></script>
 </body>
 </html>

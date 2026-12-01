@@ -162,6 +162,7 @@
     <span class="inline-lang lang-active" data-l="de">← Zurück</span>
     <span class="inline-lang" data-l="en">← Back</span>
   </a>
+  <a href="buch.html" class="nav-back"><span class="inline-lang lang-active" data-l="de">Das Buch</span><span class="inline-lang" data-l="en">The book</span></a>
 </nav>
 
 <!-- HERO -->
@@ -206,14 +207,18 @@
     </div>
 
     <div data-lang="de" class="lang-active">
+      <!-- Bild-Slot sap-socke: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="sap-socke" data-slot="sap-socke-0" data-format="16:9" data-alt-de="Eine einzelne weiße Socke in der Hand, Nahaufnahme der Struktur" data-alt-en="A single white sock held in a hand, close-up of the texture" hidden style="display:none"></figure>
       <h3>Warum eine Socke?</h3>
       <p>Der Anker-Reiz muss zwei Kriterien erfüllen: <strong>spezifisch genug</strong>, um vom Gehirn als eindeutiger Trigger erkannt zu werden — und <strong>alltagstauglich</strong>, überall replizierbar, sozial unauffällig.</p>
+      <!-- Bild-Slot sap-physiologie: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="sap-physiologie" data-slot="sap-physiologie-0" data-format="16:9" data-alt-de="Vereinfachte Darstellung: Ausatmen aktiviert den Vagusnerv, der Puls sinkt" data-alt-en="Simplified view: exhaling activates the vagus nerve, the heart rate drops" hidden style="display:none"></figure>
       <h3>Die Physiologie</h3>
       <p>Der Vagus-Nerv ist der direkte Kommunikationskanal zwischen Gehirn und Körper — der einzige parasympathische Nerv, der sich durch <strong>willentliche Atemführung</strong> aktivieren lässt. Nach 21–30 Wiederholungen passiert die Aktivierung automatisch. Du ziehst die Socke an. Dein Körper startet die Sequenz, <em>ohne dass du es bewusst initiierst.</em></p>
     </div>
     <div data-lang="en">
+      <!-- Bild-Slot sap-socke: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="sap-socke" data-slot="sap-socke-1" data-format="16:9" data-alt-de="Eine einzelne weiße Socke in der Hand, Nahaufnahme der Struktur" data-alt-en="A single white sock held in a hand, close-up of the texture" hidden style="display:none"></figure>
       <h3>Why a sock?</h3>
       <p>The anchor stimulus must meet two criteria: <strong>specific enough</strong> for the brain to recognize as a clear trigger — and <strong>practical</strong>, replicable anywhere, socially invisible.</p>
+      <!-- Bild-Slot sap-physiologie: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="sap-physiologie" data-slot="sap-physiologie-1" data-format="16:9" data-alt-de="Vereinfachte Darstellung: Ausatmen aktiviert den Vagusnerv, der Puls sinkt" data-alt-en="Simplified view: exhaling activates the vagus nerve, the heart rate drops" hidden style="display:none"></figure>
       <h3>The physiology</h3>
       <p>The vagus nerve is the direct communication channel between brain and body — the only parasympathetic nerve that can be activated through <strong>intentional breathing</strong>. After 21–30 repetitions, activation happens automatically. You put on the sock. Your body initiates the sequence, <em>without conscious intent.</em></p>
     </div>
@@ -430,7 +435,7 @@
 <!-- FOOTER -->
 <footer>
   © 2026 mindful7777 · WHY NOT? BE THE CHANGE. ·
-  <a href="impressum.html">Impressum</a> ·
+  <a href="buch.html">Das Buch</a> · <a href="impressum.html">Impressum</a> ·
   <a href="datenschutz.html">Datenschutz</a>
 </footer>
 
@@ -470,5 +475,6 @@
 </script>
 <style>#wm-spiral{position:fixed;right:14px;bottom:14px;width:54px;height:54px;z-index:5;opacity:.38;pointer-events:none}#wm-spiral svg{width:100%;height:100%;display:block}@media print{#wm-spiral{display:none}}</style>
 <div id="wm-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
+<script src="assets/bild-slots.js" defer></script>
 </body>
 </html>

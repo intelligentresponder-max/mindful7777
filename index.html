@@ -95,6 +95,7 @@
 .ico svg{width:100%;height:100%;display:block}
 .pillar-card .ico{color:var(--gold);margin-right:0}
 </style>
+<style id="m7-tap">/* Klickflächen >=44px ohne Layoutverschiebung (UX-Review 12/2026) */nav a,footer a,.nav-links a,.footer-links a,.bar-nav a,.card-read,a.back{display:inline-block;padding-top:12px;padding-bottom:12px;margin-top:-12px;margin-bottom:-12px}</style>
 </head>
 <body>
 
@@ -126,8 +127,8 @@
   <p class="sub" data-i18n="hero.sub" style="margin-inline:auto">Lass uns Entspannung so aufbauen, dass sie messbar und wiederholbar ist: Pavlov-Konditionierung trifft Vagus-Nerv. Der Sock-Anchor ist das meistgenutzte Protokoll im mindful7777-System — reproduzierbar, on demand.</p>
   <div class="tagline" data-i18n="hero.tag">WHY NOT? BE THE CHANGE.</div>
   <div class="pill-row">
-    <a class="btn-magic cta-btn" href="https://intelligentresponder-max.github.io/mindful7777/onboarding/index.html" data-i18n="hero.cta3">Finde deinen Weg →</a>
-    <a class="cta-btn" href="buch.html" data-i18n="hero.cta2">Das Buch + VIP-Bonus</a>
+    <a class="btn-magic cta-btn" href="buch.html" data-buch-cta data-i18n="hero.cta2">Das Buch + VIP-Bonus</a>
+    <a class="cta-btn" href="https://intelligentresponder-max.github.io/mindful7777/onboarding/index.html" data-i18n="hero.cta3">Finde deinen Weg →</a>
   </div>
 </header>
 
@@ -140,6 +141,7 @@
 </section>
 
 <main class="container">
+  <!-- Bild-Slot index-protokolle: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="index-protokolle" data-slot="index-protokolle-0" data-format="16:9" data-alt-de="Sieben Protokolle als Raster aus sieben Symbolen" data-alt-en="Seven protocols as a grid of seven icons" hidden style="display:none"></figure>
   <h2 data-i18n="proto.h"><span class="n">02</span>7 Protokolle. Ein System.</h2>
   <p data-i18n="proto.p">Der Sock-Anchor ist das Einstiegsprotokoll des mindful7777-Systems. Nicht weil es das einfachste ist — sondern weil es die Grundlage für alles Weitere legt.</p>
   <div class="protocols">
@@ -358,8 +360,9 @@
   <p data-i18n="cta.p">Wenn dein Protokoll steht, bleibt nur eine Frage: Welcher Einstieg passt zu deinem Tag — der Sock-Anchor allein oder der komplette Stack? Je klarer du das vorher festlegst, desto reibungsloser läuft die Umsetzung.</p>
   <div class="price" data-i18n="cta.price">VIP-Bereich: kostenlos für Leser des Buchs</div>
   <div class="pill-row">
-    <a class="btn-magic cta-btn" href="https://intelligentresponder-max.github.io/mindful7777/vip.html" data-i18n="cta.btn2">VIP-Bonus für Leser</a>
-    <a class="btn-magic cta-btn" id="guide-link" href="stack-guide.html" data-i18n="cta.btn3">Gratis-Guide: 7-Protokolle-Stack</a>
+    <a class="btn-magic cta-btn" href="buch.html" data-buch-cta data-i18n="hero.cta2">Das Buch + VIP-Bonus</a>
+    <a class="cta-btn" href="https://intelligentresponder-max.github.io/mindful7777/vip.html" data-i18n="cta.btn2">VIP-Bonus für Leser</a>
+    <a class="cta-btn" id="guide-link" href="stack-guide.html" data-i18n="cta.btn3">Gratis-Guide: 7-Protokolle-Stack</a>
   </div>
 </section>
 
@@ -367,7 +370,7 @@
   <p data-i18n="disc">Hinweis: mindful7777 dient der Information und Entspannung und ersetzt keine medizinische oder therapeutische Behandlung.</p>
 </div>
 
-<footer class="site-footer">© 2026 mindful7777 · WHY NOT? BE THE CHANGE.<br><a href="#blog">Blog</a> · <a href="https://intelligentresponder-max.github.io/mindful7777/impressum.html">Impressum</a> · <a href="https://intelligentresponder-max.github.io/mindful7777/datenschutz.html">Datenschutz</a></footer>
+<footer class="site-footer">© 2026 mindful7777 · WHY NOT? BE THE CHANGE.<br><a href="buch.html">Das Buch</a> · <a href="#blog">Blog</a> · <a href="https://intelligentresponder-max.github.io/mindful7777/impressum.html">Impressum</a> · <a href="https://intelligentresponder-max.github.io/mindful7777/datenschutz.html">Datenschutz</a></footer>
 
 <script>
 const i18n = {
@@ -465,5 +468,8 @@ document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener
   document.querySelectorAll('main h2, main p, .phase, .proto, .cta-final').forEach(function(el){el.classList.add('reveal');io.observe(el);});
 })();
 </script>
+<script src="assets/bild-slots.js" defer></script>
+<script src="assets/buch-config.js" defer></script>
+<script src="assets/buch-cta.js" data-box="off" defer></script>
 </body>
 </html>

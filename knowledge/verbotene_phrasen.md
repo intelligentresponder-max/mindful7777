@@ -1,43 +1,55 @@
-# KNOWLEDGE: verbotene_phrasen.md
-Zuletzt aktualisiert: 2026-12-01 · Quelle: CLAUDE.md (Brand-Regeln) + knowledge/glossar.md
+---
+zweck: Vollständige Verbotsliste für alle mindful7777-Texte (Website, Blog, PDF, Audio-Skript, Social)
+agenten: content, visual, coaching
+stand: 01.12.2026
+verantwortlich: André
+quellen: CLAUDE.md (Brand-Regeln), knowledge/discord-onboarding-ffm777.md (Anti-Pattern), knowledge/disclaimer.md
+---
 
-Vor jedem Content-Output prüfen. Gilt für Website, Blog, Mails, Social, PDFs, Audio-Skripte – DE und EN.
+# mindful7777 — Verbotene Phrasen
 
-## ❌ Niemals verwenden (auch nicht in Varianten/Übersetzungen)
-| DE | EN |
+Vor jedem Output prüfen. Gilt für DE und EN (englische Entsprechungen in Klammern).
+Französisch und Russisch: eigene Listen in `docs/mehrsprachigkeit.md` (Abschnitte „Markenregeln auf …“);
+der Telegram-Bot-Test prüft die Liste in allen vier Sprachen.
+
+## 1. Esoterik-Begriffe (niemals)
+
+| Verboten | Stattdessen |
 |---|---|
-| Chakren / Chakra | chakras |
-| Energie, „fühle die Energie“ | energy, “feel the energy” |
-| Heilung, heilen | healing, heal |
-| Schwingung | vibration |
-| Frequenz (im esoterischen Sinn) | frequency (esoteric sense) |
-| Universum | universe |
-| Manifestation, manifestieren | manifestation, manifest |
-| Gesetz der Anziehung | law of attraction |
-| Seele | soul |
-| spirituell | spiritual |
-| göttlich | divine |
-| Licht und Liebe | love and light |
-| „öffne dein Herz“ | “open your heart” |
-| „lass los“ | “let go” |
+| Chakren (chakras) | Vagus-Nerv, Nervensystem |
+| Energie (energy) im spirituellen Sinn | Aktivierung, Erregungsniveau, HRV |
+| Heilung, heilen (healing) | Reset, Regulation, Erholung |
+| Schwingung (vibration) | Rhythmus, Brainwave-Transition |
+| Frequenz (frequency) als Wirkversprechen, z. B. „432 Hz“ | Beta / Alpha / Theta (Theta = 4–8 Hz) |
+| Universum (universe) | — streichen |
+| Manifestation, manifestieren | Ziel, Kalibrierung, Protokoll |
+| Gesetz der Anziehung (law of attraction) | Klassische Konditionierung (Pavlov) |
+| Seele (soul) | Unterbewusstsein, innerer Zustand |
+| spirituell (spiritual) | messbar, reproduzierbar |
+| göttlich (divine) | — streichen |
+| Licht und Liebe (love and light) | — streichen |
+| „öffne dein Herz“ (open your heart) | konkrete Anweisung zum Atem/Körper |
+| „lass los“ (let go) | „lass die Schultern sinken“, „atme langsam aus“ |
+| „fühle die Energie“ (feel the energy) | „spür, wie der Puls ruhiger wird“ |
 
-Französisch und Russisch: eigene Listen in `docs/mehrsprachigkeit.md` (Abschnitte „Markenregeln auf …“).
+## 2. Manipulations-Muster (niemals)
 
-Technische Angaben wie „200/206 Hz“ beim Binaural-Carrier sind erlaubt – nur keine
-esoterische „Frequenz“-Sprache.
+- „Kritischen Verstand umgehen“ (bypassing the critical mind) → transparent erklären, was passiert
+- „ohne nachzudenken“ (without thinking), „gehorsam“, „willenlos“ (obedient, mindless) → Zustimmung und Ausstieg jederzeit
+- In-Group/Out-Group-Druck („nur echte Mitglieder …“) → inklusiv formulieren
+- Künstliche Verknappung und Zeitdruck ohne realen Grund
+- Erfundene Testimonials oder Zahlen ohne Quelle
 
-## ❌ Keine Heils- oder Erfolgsversprechen
-- keine Diagnosen, keine Behandlung von Krankheiten oder klinischen Störungen
-- keine Garantien („funktioniert immer“, „garantiert“, „in 10 Minuten eingeschlafen“)
-- stattdessen Möglichkeiten beschreiben: „kann unterstützen“, „Ziel:“, „viele berichten“,
-  „miss selbst nach (HRV, Einschlafzeit)“ – Details: knowledge/glossar.md, knowledge/disclaimer.md
+## 3. Heils- und Wirkversprechen (niemals)
 
-## ✅ Stattdessen verwenden
-Vagus-Nerv · Klassische Konditionierung (Pavlov) · Brainwave-Transition ·
-Beta / Alpha / Theta · messbar · reproduzierbar · on demand · Protokoll · Reset ·
-Anker · Kalibrierung · Stack · HRV
+- „heilt Angst / Depression / Trauma“, „garantiert“, „100 %“, „sofort geheilt“
+- Jede Aussage, die Therapie, Medikamente oder ärztliche Behandlung ersetzt
+- Passender Disclaimer aus `knowledge/disclaimer.md` ist Pflicht für jedes Audio, PDF und jede Landingpage
 
-## Schnelltest (Shell)
+## 4. Schnellprüfung (Terminal)
+
 ```bash
-grep -n -iE "chakr|energie|heilung|heilen|schwingung|universum|manifest|anziehung|seele|spirituell|göttlich|licht und liebe|öffne dein herz|lass los" DATEI.html
+grep -rniE "chakra|heilung|schwingung|universum|manifest|anziehung|seele|spirituell|göttlich|432 ?hz|licht und liebe|lass los" --include=*.html . | grep -v archiv/
 ```
+
+Treffer einzeln prüfen: Fachbegriffe in neutralem Zusammenhang (z. B. „Energieverbrauch“ in einem Physiologie-Satz) sind erlaubt.

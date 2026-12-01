@@ -4,6 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="robots" content="noindex, follow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Hypnosis onboarding: answer a few questions and get your trance profile with the right first step for your goals.">
 <title>Onboarding · mindful7777</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
@@ -348,6 +349,7 @@ textarea{min-height:120px;line-height:1.6;}
       <div class="analysis-tease" id="a-tease"></div>
 
       <button class="btn-result" id="a-btn" onclick="goToResult()">Open your full reading &rarr;</button>
+      <a class="apply-link" href="../buch.html" data-buch-cta style="display:block;margin-bottom:10px">Next step: the book – the complete protocol &rarr;</a>
       <a class="apply-link" href="apply.html">Want deeper access? Apply for the private area &rarr;</a>
     </div>
 
@@ -505,7 +507,7 @@ const TYPES={
       ['Edge','Faster results, deeper trance'],['Path','Structured, step-by-step']
     ],
     tease:'Something in your answers suggests a <strong>specific pattern</strong> — one that tends to appear in people who change quickly and completely, rather than slowly and partially. Your full reading reveals what it is, and why that matters for the work ahead.',
-    page:'result-open.html'
+    page:'../buch.html'
   },
   skeptic:{
     badge:'Type · The Rational Mind',
@@ -516,7 +518,7 @@ const TYPES={
       ['Edge','Precision once convinced'],['Path','Education first, depth second']
     ],
     tease:'Your answers reveal a particular <strong>relationship with control</strong> — and with letting go of it. This is the most important thing to understand before working together. Your full reading goes into detail about what that means, and what it changes.',
-    page:'result-skeptic.html'
+    page:'../buch.html'
   },
   experienced:{
     badge:'Type · The Initiated',
@@ -527,7 +529,7 @@ const TYPES={
       ['Edge','Ready for advanced techniques'],['Path','Customised, no basics']
     ],
     tease:'Your profile indicates something rare: a person whose <strong>inner work has already begun</strong> — but who may be circling the same territory without breaking through. Your reading reveals exactly where the ceiling is, and what it would take to move past it.',
-    page:'result-experienced.html'
+    page:'../buch.html'
   },
   seeker:{
     badge:'Type · The Wanderer',
@@ -538,7 +540,7 @@ const TYPES={
       ['Edge','High readiness once grounded'],['Path','Stabilise first, then go deep']
     ],
     tease:'Your answers carry a signature that experienced practitioners recognise immediately — a particular combination of <strong>knowing exactly what you don\'t want</strong> and being genuinely unsure what you do. Your full reading explains what that means, and why it is actually the clearest starting point of all.',
-    page:'result-seeker.html'
+    page:'../buch.html'
   }
 };
 
@@ -600,5 +602,8 @@ setImages('intro');
 <script src="../assets/lang.js"></script>
 <style>#wm-spiral{position:fixed;right:14px;bottom:14px;width:54px;height:54px;z-index:5;opacity:.38;pointer-events:none}#wm-spiral svg{width:100%;height:100%;display:block}@media print{#wm-spiral{display:none}}</style>
 <div id="wm-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
+<script src="../assets/buch-config.js" defer></script>
+<script src="../assets/buch-cta.js" data-box="off" defer></script>
+<footer style="text-align:center;font:14px/1.6 system-ui,sans-serif;padding:24px 16px;opacity:.75"><a href="../buch.html" style="color:inherit">The book: Das mindful7777-Protokoll →</a></footer>
 </body>
 </html>

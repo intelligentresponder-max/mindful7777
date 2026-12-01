@@ -372,11 +372,12 @@
 
     @media (max-width: 600px) {
       nav { padding: 1rem 1.25rem; }
-      .nav-links { gap: 1rem; }
+      .nav-links { gap: .3rem 1rem; flex-wrap: wrap; justify-content: flex-end; }
       .article-wrap { padding: 1rem 1.1rem 3rem; }
       .cta-links { flex-direction: column; align-items: center; }
     }
   </style>
+<style id="m7-tap">/* Klickflächen >=44px ohne Layoutverschiebung (UX-Review 12/2026) */nav a,footer a,.nav-links a,.footer-links a,.bar-nav a,.card-read,a.back{display:inline-block;padding-top:12px;padding-bottom:12px;margin-top:-12px;margin-bottom:-12px}</style>
 </head>
 
 <body>
@@ -386,7 +387,8 @@
     <a class="nav-logo" href="https://intelligentresponder-max.github.io/mindful7777/index.html">mindful7777</a>
     <div class="nav-links">
       <a href="https://intelligentresponder-max.github.io/mindful7777/00-blog-index.html">Blog</a>
-      <a href="https://intelligentresponder-max.github.io/mindful7777/index.html#products">Resources</a>
+      <a href="https://intelligentresponder-max.github.io/mindful7777/buch.html">Book</a>
+    <a href="https://intelligentresponder-max.github.io/mindful7777/index.html#products">Resources</a>
       <a href="https://intelligentresponder-max.github.io/mindful7777/index.html#contact">Contact</a>
     </div>
   </nav>
@@ -459,6 +461,7 @@
         <p>Entspannung und Tiefenentspannung entstehen im Nervensystem — nicht im Raum. Solange Stimme, Rhythmus und Sicherheitsrahmen stimmen, reagiert das Gehirn auf das Signal, nicht auf den Ort.</p>
       </div>
 
+      <!-- Bild-Slot fern-plattform: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="fern-plattform" data-slot="fern-plattform-0" data-format="16:9" data-alt-de="Ruhiger Arbeitsplatz mit Laptop, auf dem ein Videocall-Fenster offen ist" data-alt-en="Quiet workspace with a laptop showing an open video call window" hidden style="display:none"></figure>
       <h2>Plattformen — <em>was funktioniert gut</em></h2>
       <p><strong>Zoom</strong> hat sich als bevorzugtes Tool etabliert: klares Bild, stabile Verbindung, kein zwingend notwendiges Headset auf Seite des Klienten. Daneben werden <strong>WhatsApp Video</strong> und <strong>FaceTime</strong> genutzt — beide gut für unkomplizierte Erstgespräche.</p>
       <p>Was wirklich zählt: eine stabile Verbindung, ein ruhiger Raum auf beiden Seiten — und die Bereitschaft, wirklich anzukommen.</p>
@@ -471,6 +474,7 @@
       <h3>Die Aufzeichnung als verlängerter Wert</h3>
       <p>Viele Klienten lassen ihre Sitzung aufzeichnen. So kannst du bestimmte Passagen — eine Suggestion, ein Bild, das sich gezeigt hat — später erneut hören. Das vertieft die Wirkung über die Sitzung hinaus. Mehrfaches Hören ist kein Zeichen, dass etwas nicht funktioniert hat. Es ist Teil der Methode.</p>
 
+      <!-- Bild-Slot fern-vorgespraech: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="fern-vorgespraech" data-slot="fern-vorgespraech-0" data-format="4:3" data-alt-de="Vorgespräch: ausgedruckte Checkliste und Stift neben dem Laptop" data-alt-en="Pre-talk: printed checklist and pen next to the laptop" hidden style="display:none"></figure>
       <h2>Sicherheit — <em>was vorab geklärt sein muss</em></h2>
       <p>Gute Praktiker besprechen vor der ersten Fernsitzung einige Punkte, die in einer Praxis automatisch gegeben sind:</p>
 
@@ -498,6 +502,7 @@
         </div>
       </div>
 
+      <!-- Bild-Slot fern-reichweite: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="fern-reichweite" data-slot="fern-reichweite-0" data-format="16:9" data-alt-de="Gepunktete Weltkarte mit feinen Verbindungslinien" data-alt-en="Dotted world map with fine connecting lines" hidden style="display:none"></figure>
       <h2>Globale Reichweite — <em>von der Einzelsitzung zum skalierbaren Angebot</em></h2>
       <p>Fernsitzungen öffnen eine Möglichkeit, die im reinen Praxismodell nicht existiert: Coaching-Beziehungen über große Distanzen aufrechtzuerhalten — stabil, langfristig, über Zeitzonen hinweg.</p>
       <p>Und wer den nächsten Schritt geht: Audios, die jederzeit und überall abrufbar sind, machen es möglich, Inhalte zu skalieren ohne Qualität zu opfern. Das ist kein Ersatz für persönliche Begleitung — es ist eine sinnvolle Ergänzung.</p>
@@ -533,7 +538,7 @@
 
       <!-- DISCLAIMER -->
       <div class="disclaimer">
-        ⚠️ Alle Inhalte auf mindful7777.de dienen ausschließlich der Entspannung und dem persönlichen Wohlbefinden. Sie ersetzen keine psychotherapeutische, psychologische oder medizinische Behandlung. Bei psychischen Beschwerden wende dich bitte an eine Fachperson. Telefonseelsorge: 0800 111 0 111 (kostenlos, 24/7). · <a href="https://intelligentresponder-max.github.io/mindful7777/index.html#disclaimer" style="color:inherit;">mindful7777.de/disclaimer</a>
+        ⚠️ Alle Inhalte auf mindful7777.de dienen ausschließlich der Entspannung und dem persönlichen Wohlbefinden. Sie ersetzen keine psychotherapeutische, psychologische oder medizinische Behandlung. Bei psychischen Beschwerden wende dich bitte an eine Fachperson. Telefonseelsorge: 0800 111 0 111 (kostenlos, 24/7). · <a href="https://intelligentresponder-max.github.io/mindful7777/index.html#disclaimer" style="color:inherit;">Disclaimer</a>
       </div>
 
     </div><!-- /article-wrap -->
@@ -593,6 +598,7 @@
         <p>Deep relaxation happens in the nervous system — not in the room. As long as voice, rhythm, and a clear safety frame are in place, the brain responds to the signal, not the location.</p>
       </div>
 
+      <!-- Bild-Slot fern-plattform: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="fern-plattform" data-slot="fern-plattform-1" data-format="16:9" data-alt-de="Ruhiger Arbeitsplatz mit Laptop, auf dem ein Videocall-Fenster offen ist" data-alt-en="Quiet workspace with a laptop showing an open video call window" hidden style="display:none"></figure>
       <h2>Platforms — <em>what works well</em></h2>
       <p><strong>Zoom</strong> has become the preferred tool for many practitioners: clear picture, stable connection, no headset required on the client side. <strong>WhatsApp Video</strong> and <strong>FaceTime</strong> are also widely used — both good for straightforward first conversations.</p>
       <p>What actually counts: a stable connection, a quiet space on both sides — and the willingness to truly arrive.</p>
@@ -605,6 +611,7 @@
       <h3>The recording as extended value</h3>
       <p>Many clients record their session. That way you can revisit specific passages — a suggestion, an image that emerged — later. Listening more than once is not a sign that something did not work. It is part of the method.</p>
 
+      <!-- Bild-Slot fern-vorgespraech: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="fern-vorgespraech" data-slot="fern-vorgespraech-1" data-format="4:3" data-alt-de="Vorgespräch: ausgedruckte Checkliste und Stift neben dem Laptop" data-alt-en="Pre-talk: printed checklist and pen next to the laptop" hidden style="display:none"></figure>
       <h2>Safety — <em>what needs to be agreed upfront</em></h2>
       <p>Good practitioners discuss a few points before the first remote session that, in a practice, the environment handles automatically:</p>
 
@@ -632,6 +639,7 @@
         </div>
       </div>
 
+      <!-- Bild-Slot fern-reichweite: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="fern-reichweite" data-slot="fern-reichweite-1" data-format="16:9" data-alt-de="Gepunktete Weltkarte mit feinen Verbindungslinien" data-alt-en="Dotted world map with fine connecting lines" hidden style="display:none"></figure>
       <h2>Global reach — <em>from individual sessions to scalable practice</em></h2>
       <p>Remote sessions open something that a purely in-person model cannot offer: coaching relationships sustained across large distances — stable, long-term, across time zones.</p>
       <p>And for those who take the next step: audios available anywhere, anytime, make it possible to scale content without sacrificing quality. This is not a replacement for personal guidance — it is a meaningful complement.</p>
@@ -667,7 +675,7 @@
 
       <!-- DISCLAIMER -->
       <div class="disclaimer">
-        ⚠️ All content on mindful7777 is for relaxation and personal wellbeing only. It does not replace psychotherapy, psychological counseling, or medical treatment. If you are in acute distress, please contact a qualified professional. Crisis line (DE): Telefonseelsorge 0800 111 0 111 (free, 24/7). · <a href="https://intelligentresponder-max.github.io/mindful7777/index.html#disclaimer" style="color:inherit;">mindful7777.de/disclaimer</a>
+        ⚠️ All content on mindful7777 is for relaxation and personal wellbeing only. It does not replace psychotherapy, psychological counseling, or medical treatment. If you are in acute distress, please contact a qualified professional. Crisis line (DE): Telefonseelsorge 0800 111 0 111 (free, 24/7). · <a href="https://intelligentresponder-max.github.io/mindful7777/index.html#disclaimer" style="color:inherit;">Disclaimer</a>
       </div>
 
     </div><!-- /article-wrap -->
@@ -677,7 +685,7 @@
   <!-- ── FOOTER ── -->
   <footer>
     <div class="footer-links">
-      <a href="https://intelligentresponder-max.github.io/mindful7777/index.html">mindful7777</a>
+      <a href="buch.html">Das Buch</a> · <a href="https://intelligentresponder-max.github.io/mindful7777/index.html">mindful7777</a>
       <a href="https://intelligentresponder-max.github.io/mindful7777/00-blog-index.html">Blog</a>
       <a href="mailto:mindful7777@gmail.com">mindful7777@gmail.com</a>
     </div>
@@ -702,5 +710,6 @@
 </footer>
 <style>#wm-spiral{position:fixed;right:14px;bottom:14px;width:54px;height:54px;z-index:5;opacity:.38;pointer-events:none}#wm-spiral svg{width:100%;height:100%;display:block}@media print{#wm-spiral{display:none}}</style>
 <div id="wm-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
+<script src="assets/bild-slots.js" defer></script>
 </body>
 </html>
