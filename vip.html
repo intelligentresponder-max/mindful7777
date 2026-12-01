@@ -154,6 +154,7 @@
       </div>
       <label class="consent"><input type="checkbox" required> <span data-i18n="form.consent">Ich möchte die Zugangsdaten zum VIP-Bereich und gelegentliche Neuigkeiten zum Buch per E-Mail erhalten. Abmeldung jederzeit über den Link in jeder Mail. Details in der <a href="datenschutz.html#kit">Datenschutzerklärung</a>.</span></label>
     </form>
+    <p class="login-line" id="tg-line" hidden><a id="tg-a" href="#" rel="noopener" data-i18n="tg">Auch auf Telegram: Menü mit allen Links →</a></p>
     <p class="login-line" data-i18n="acc.login">Du hast dein Passwort schon? <a href="vip/">Zum Login →</a></p>
     <p class="login-line" data-i18n="acc.book">Noch kein Buch? <a href="buch.html">Mehr zum Buch →</a> · Lieber persönlich? <a href="fernsitzungen.html">Einzelsitzung anfragen →</a></p>
   </div>
@@ -169,6 +170,7 @@
 <script src="assets/buch-config.js"></script>
 <script>
 const i18n={en:{
+  "tg":"Also on Telegram: menu with all links →",
   "meta.title":"VIP area for readers · mindful7777",
   "meta.desc":"Free for readers of the book: tools, templates and new protocols from the mindful7777 stack. Access with a password you receive by email.",
   "nav.book":"Book",
@@ -226,6 +228,8 @@ document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',
 let start='de';
 try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de';}catch(e){}
 setLang(start);
+(function(){var u=(window.MINDFUL_BUCH||{}).telegramBot;var el=document.getElementById('tg-line');
+if(u&&/^[A-Za-z0-9_]{5,32}$/.test(u)&&el){document.getElementById('tg-a').href='https://t.me/'+u+'?start=web';el.hidden=false;}})();
 </script>
 </body>
 </html>

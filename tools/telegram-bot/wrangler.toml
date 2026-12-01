@@ -1,0 +1,9 @@
+name = "mindful7777-telegram-bot"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# Keine Speicher-Bindings (KV/D1): der Bot speichert bewusst nichts.
+
+# Secrets werden NICHT hier eingetragen:
+#   wrangler secret put TG_BOT_TOKEN
+#   wrangler secret put TG_WEBHOOK_SECRET

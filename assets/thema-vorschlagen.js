@@ -57,6 +57,20 @@
       opened: 'Ton application e-mail devrait s’ouvrir. Sinon : « Copier le texte » et l’envoyer à ' + EMPFAENGER + '.',
       copied: 'Copié. Merci de l’envoyer à ' + EMPFAENGER + '.',
       to: 'À', subject: 'Proposition de sujet', lThema: 'Sujet', lEmail: 'E-mail', lAlter: 'Âge', lSeite: 'Lu sur'
+    },
+    ru: {
+      kicker: 'Твой вклад', h: 'Предложить тему',
+      p: 'На какой вопрос должна ответить следующая статья? Пришли нам свою тему — лучшие предложения появятся в блоге.',
+      thema: 'Твоя тема', themaPh: 'например: Как заново откалибровать якорь после перерыва?',
+      email: 'Адрес эл. почты', emailPh: 'name@example.com',
+      alter: 'Возраст', alterPh: '34',
+      consent: 'Я согласен(на), что моё предложение, адрес эл. почты и возраст будут отправлены mindful7777 по эл. почте, чтобы я мог(ла) получить ответ. Подробнее — в <a data-ds="1">политике конфиденциальности</a>.',
+      hint: 'Пожалуйста, не указывай данные о здоровье или личные кризисы — для этого есть службы помощи.',
+      send: 'Отправить предложение', copy: 'Скопировать текст',
+      tooYoung: 'Предлагать темы можно с ' + MINDESTALTER + ' лет. Спасибо за интерес!',
+      opened: 'Сейчас должна открыться почтовая программа. Если нет: «Скопировать текст» и отправить на ' + EMPFAENGER + '.',
+      copied: 'Скопировано. Пожалуйста, отправь на ' + EMPFAENGER + '.',
+      to: 'Кому', subject: 'Предложение темы', lThema: 'Тема', lEmail: 'Эл. почта', lAlter: 'Возраст', lSeite: 'Прочитано на'
     }
   };
 
@@ -72,10 +86,10 @@
 
   var CSS = '' +
     '.m7tv{box-sizing:border-box;max-width:760px;margin:48px auto;padding:28px clamp(18px,5vw,32px);background:#1B2845;color:#F7F4EE;' +
-    'border:1px solid #D4A574;border-radius:16px;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;text-align:left}' +
+    'border:1px solid #D4A574;border-radius:16px;font-family:"DM Sans","Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;text-align:left}' +
     '.m7tv *{box-sizing:border-box}' +
     '.m7tv-wrap{padding:0 16px}' +
-    '.m7tv-k{font-family:"DM Mono",ui-monospace,Menlo,monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#D4A574;margin:0 0 6px}' +
+    '.m7tv-k{font-family:"DM Mono","JetBrains Mono",ui-monospace,Menlo,monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#D4A574;margin:0 0 6px}' +
     '.m7tv h2{font-family:"Playfair Display",Georgia,serif;font-size:1.6rem;line-height:1.2;margin:0 0 8px;color:#F7F4EE;font-weight:700;letter-spacing:0;text-transform:none}' +
     '.m7tv p{margin:0 0 16px;color:rgba(247,244,238,.8);font-size:.95rem}' +
     '.m7tv label{display:block;font-size:.82rem;margin:0 0 5px;color:#F7F4EE}' +
@@ -127,7 +141,7 @@
 
     function label() {
       var t = T[lang()];
-      var ds = root + (lang() === 'de' ? 'datenschutz.html' : 'datenschutz-en.html'); // FR: bis eine FR-Fassung existiert, EN
+      var ds = root + (lang() === 'de' ? 'datenschutz.html' : 'datenschutz-en.html'); // FR/RU: bis eigene Fassungen existieren, EN
       wrap.querySelectorAll('[data-k]').forEach(function (el) {
         var v = t[el.getAttribute('data-k')];
         if (el.getAttribute('data-html')) el.innerHTML = v; else el.textContent = v;

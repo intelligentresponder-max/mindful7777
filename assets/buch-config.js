@@ -10,14 +10,21 @@ window.MINDFUL_BUCH = {
   titel:      'Das mindful7777-Protokoll',
   untertitel: { de: 'Reset on demand: Anker, Atmung und Vagus-Nerv – messbar und reproduzierbar.',
                 en: 'Reset on demand: anchors, breathing and the vagus nerve – measurable and reproducible.',
-                fr: 'Reset à la demande : ancres, respiration et nerf vague – mesurable et reproductible.' },
+                fr: 'Reset à la demande : ancres, respiration et nerf vague – mesurable et reproductible.',
+                ru: 'Reset по запросу: якоря, дыхание и блуждающий нерв — измеримо и воспроизводимо.' },
 
   // Amazon-Produktlinks (z. B. https://www.amazon.de/dp/XXXXXXXXXX) – noch leer
   amazonDe:  '',
   amazonCom: '',
   amazonFr:  '',   // für die französische Fassung der Website (siehe docs/mehrsprachigkeit.md)
+  // Russisch: Amazon hat keinen russischen Shop – RU-Fassung nutzt amazonCom (oder hier einen anderen Shop eintragen)
+  amazonRu:  '',
 
   // Kit-Formular für den Leser-Bonus (Anmeldung → Double-Opt-in → Mail mit VIP-Passwort).
   // 9493952 = bestehendes Kit-Formular „Get my free book now“. Anleitung: docs/kit-vip-einrichtung.md
-  kitFormId: '9493952'
+  kitFormId: '9493952',
+
+  // Telegram-Bot: Benutzername ohne @ (z. B. 'mindful7777_bot'). Leer = Link auf der Website ausgeblendet.
+  // Einrichtung: tools/telegram-bot/README.md
+  telegramBot: ''
 };

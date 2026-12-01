@@ -21,6 +21,8 @@ Vor jedem Content-Output prüfen. Gilt für Website, Blog, Mails, Social, PDFs, 
 | „öffne dein Herz“ | “open your heart” |
 | „lass los“ | “let go” |
 
+Französisch und Russisch: eigene Listen in `docs/mehrsprachigkeit.md` (Abschnitte „Markenregeln auf …“).
+
 Technische Angaben wie „200/206 Hz“ beim Binaural-Carrier sind erlaubt – nur keine
 esoterische „Frequenz“-Sprache.
 

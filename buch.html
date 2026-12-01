@@ -128,6 +128,7 @@
       <label class="consent"><input type="checkbox" required> <span data-i18n="form.consent">Ich möchte die Zugangsdaten zum VIP-Bereich und gelegentliche Neuigkeiten zum Buch per E-Mail erhalten. Abmeldung jederzeit über den Link in jeder Mail. Details in der <a href="datenschutz.html#kit">Datenschutzerklärung</a>.</span></label>
     </form>
 
+    <p class="have-pw" id="tg-line" hidden><a id="tg-a" href="#" rel="noopener" data-i18n="tg">Auch auf Telegram: Menü mit allen Links →</a></p>
     <p class="have-pw" data-i18n="bonus.have">Du hast dein Passwort schon? <a href="vip/">Zum VIP-Bereich →</a></p>
   </div>
 </section>
@@ -142,6 +143,7 @@
 <script src="assets/buch-config.js"></script>
 <script>
 const i18n={en:{
+  "tg":"Also on Telegram: menu with all links →",
   "meta.title":"The book · mindful7777",
   "meta.desc":"The mindful7777 book: anchors, breathing and the vagus nerve as a reproducible protocol. With a free VIP area for readers.",
   "nav.book":"Book",
@@ -170,8 +172,8 @@ nodes.forEach(n=>defaults[n.dataset.i18n]=n.tagName==='META'?n.content:n.innerHT
 function applyBook(lang){
   if(B.titel){['book-title','cover-title'].forEach(id=>document.getElementById(id).textContent=B.titel);}
   if(B.untertitel)document.getElementById('book-sub').textContent=B.untertitel[lang]||B.untertitel.de;
-  const url=(lang==='de'?B.amazonDe:lang==='fr'?B.amazonFr:B.amazonCom)||B.amazonDe||B.amazonCom||B.amazonFr;
-  const AMZ={de:['Bei Amazon ansehen','Jetzt auf Amazon erhältlich'],en:['View on Amazon','Available on Amazon'],fr:['Voir sur Amazon','Disponible sur Amazon']}[lang]||['View on Amazon','Available on Amazon'];
+  const url=(lang==='de'?B.amazonDe:lang==='fr'?B.amazonFr:lang==='ru'?(B.amazonRu||B.amazonCom):B.amazonCom)||B.amazonDe||B.amazonCom||B.amazonFr;
+  const AMZ={de:['Bei Amazon ansehen','Jetzt auf Amazon erhältlich'],en:['View on Amazon','Available on Amazon'],fr:['Voir sur Amazon','Disponible sur Amazon'],ru:['Открыть на Amazon','Уже на Amazon']}[lang]||['View on Amazon','Available on Amazon'];
   const btn=document.getElementById('amazon-btn'),st=document.getElementById('status');
   if(url){
     btn.href=url;btn.target='_blank';btn.rel='noopener';
@@ -195,6 +197,8 @@ document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',
 let start='de';
 try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de';}catch(e){}
 setLang(start);
+(function(){var u=(window.MINDFUL_BUCH||{}).telegramBot;var el=document.getElementById('tg-line');
+if(u&&/^[A-Za-z0-9_]{5,32}$/.test(u)&&el){document.getElementById('tg-a').href='https://t.me/'+u+'?start=web';el.hidden=false;}})();
 </script>
 </body>
 </html>

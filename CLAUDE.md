@@ -40,7 +40,8 @@ Sonderregeln:
 ```
 
 Globales CSS: assets/style.css
-Sprachen: DE/EN auf allen Seiten, FR in Vorbereitung — Regeln: docs/mehrsprachigkeit.md
+Sprachen: DE/EN auf allen Seiten, FR + RU in Vorbereitung (RU prüft ein Muttersprachler:
+docs/uebersetzung-pruefliste.md) — Regeln: docs/mehrsprachigkeit.md
 (assets/lang.js nicht für neue Seiten: kollidiert mit .lang in style.css)
 
 ## Plattformen & Payment-Links
@@ -51,6 +52,7 @@ Sprachen: DE/EN auf allen Seiten, FR in Vorbereitung — Regeln: docs/mehrsprach
 | Ko-fi | (entfernt 17.11.2026) | Alle Ko-fi-Links aus dem Repo entfernt; Zahlweg/Download-Auslieferung neu festlegen |
 | Throne | throne.com/mindful7777 | Wishlist / Support |
 | Discord | FFM-777 Server | Community |
+| Telegram | Bot (Cloudflare Worker), Code: tools/telegram-bot/ | /start-Menü mit Links, DE/EN/FR/RU, speichert nichts |
 
 Gumroad (mindful777.gumroad.com) ist abgeloest — alle Kauf-/Support-Links im
 Repo zeigen jetzt auf Ko-fi. Ausnahme: `intern/links_0.html` und
