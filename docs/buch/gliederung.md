@@ -5,7 +5,7 @@ _Arbeitsstand 01.12.2026 · freigegeben: Gliederung (12 Kapitel), Untertitel, Ei
 **Titel:** Das mindful7777-Protokoll
 **Untertitel DE:** Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv
 **Untertitel EN:** Make yourself comfortable – calm in 90 seconds with breathing, an anchor and the vagus nerve
-**Autor:** André Schwarz (Platzierung siehe „Cover“)
+**Autor:** André Schwarz (entschieden 01.12.2026; Platzierung siehe „Cover“)
 
 ## Aufbau
 
@@ -30,7 +30,7 @@ Jedes Kapitel endet mit **Protokoll-Box** (was du heute tust) und **Messpunkt** 
 Kapitel 1–3 = „Blick ins Buch“ bei Amazon (~10 %): kurz, stark, Mini-Übung am Ende von Kapitel 3.
 
 ## Vorwort (dreisprachig)
-- **Ausführlich:** erste Doppelseite im Buch, drei kurze Absätze nebeneinander (DE · EN · dritte Sprache offen). Erscheint im „Blick ins Buch“.
+- **Ausführlich:** erste Doppelseite im Buch, drei kurze Absätze nebeneinander (DE · EN · FR). Erscheint im „Blick ins Buch“.
 - **Kurzfassung:** Rückumschlag.
 - Hinweis: KDP bedruckt die Innenseite des Umschlags nach aktuellem Stand nicht – deshalb Doppelseite statt „Einband“. In KDP gegenprüfen.
 
@@ -56,13 +56,13 @@ Kapitel 1–3 = „Blick ins Buch“ bei Amazon (~10 %): kurz, stark, Mini-Übun
 - Inspirationsbilder von André → Grundlage für den Cover-Entwurf.
 
 ## Name / Pseudonym (Optionen)
-- Empfehlung: **André Schwarz** auf dem Cover, **mindful7777** als Marke/Reihe darüber („Ein mindful7777-Buch“).
+- **Entschieden:** **André Schwarz** auf dem Cover, **mindful7777** als Marke/Reihe darüber („Ein mindful7777-Buch“).
 - Pseudonym-Ideen mit Marke: „André 7777“, „A. Schwarz · mindful7777“, „André Mindful“.
 - Name in KDP-Metadaten, auf dem Cover und auf `buch.html` (JSON-LD `author`) muss übereinstimmen.
 
 ## Offene To-dos (Priorität)
 1. Inspirationsbilder hochladen → Cover-Entwurf
-2. Dritte Sprache fürs Vorwort festlegen
+2. ~~Dritte Sprache fürs Vorwort~~ → Französisch (entschieden)
 3. ✚-Begriffe im Glossar freigeben
 4. Impressum-Service wählen → `docs/buch/impressum-vorlage.md` ausfüllen
 5. Buch bei KDP veröffentlichen → Launch-Schalter (`assets/buch-config.js`)
