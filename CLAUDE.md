@@ -201,6 +201,11 @@ if (!sessionStorage.getItem('vip-access')) {
 }
 ```
 
+## Bild-Slots (seit 12/2026)
+- Geplante Bilder stehen als unsichtbare `<figure class="m7-bild" data-bild="ID">` in den Seiten.
+- Quelle + Prompts: `scripts/bild_slots.py` → erzeugt `docs/bild-prompts.md` (nicht von Hand ändern).
+- Bild fertig: `assets/images/ki/ID.webp` ablegen + ID in `assets/bild-slots.js` bei `FERTIG` eintragen.
+
 ## Wichtige Einzeldateien
 
 - knowledge/verbotene_phrasen.md → VOR jedem Content-Output lesen
