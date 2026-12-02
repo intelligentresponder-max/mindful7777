@@ -80,6 +80,43 @@ Das ist am Anfang normal und geht vorbei. Du trainierst einen Reflex, keinen Auf
 
 Ein Anker, der nicht mehr benutzt wird, verblasst langsam. Du musst das Protokoll nach drei Wochen nicht jeden Tag machen, aber regelmäßig. Ein guter Rhythmus ist: drei- bis viermal pro Woche das volle Protokoll, dazu der Anker in kleinen Alltagsmomenten. Damit bleibt die Kopplung stark.
 
+<!-- icon: notebook-pen -->
+## Dein Protokoll-Tagebuch in drei Zeilen
+
+Ein kurzes Tagebuch macht die drei Wochen sichtbar und hilft dir in der Kalibrierung. Es braucht nicht mehr als drei Zeilen pro Tag:
+
+1. **Zahl:** Anspannung vorher → nachher (zum Beispiel 6 → 3).
+2. **Moment:** Wann hast du die Ruhe zum ersten Mal gespürt? (Atmung, Geste oder Stille)
+3. **Notiz:** Was war heute besonders? (Stress, Schlaf, Ort, Uhrzeit)
+
+Nach einer Woche liest du die drei Zeilen am Stück. Oft fällt dir dann etwas auf, das du im Alltag übersehen hättest, zum Beispiel dass das Protokoll nach dem Sport besonders gut wirkt oder dass späte Abende schwieriger sind.
+
+<!-- icon: link-2 -->
+## Das Protokoll an etwas binden, das du sowieso tust
+
+Der häufigste Grund, warum ein Protokoll ausfällt, ist nicht fehlende Motivation, sondern ein fehlender fester Platz im Tag. Zwei einfache Werkzeuge helfen:
+
+**Andocken.** Verbinde das Protokoll mit einer Handlung, die ohnehin jeden Tag passiert. „Nach dem Heimkommen, Schlüssel ablegen, dann Protokoll.“ Oder: „Nach dem Zähneputzen, dann Schlaf-Anker.“ Die bestehende Gewohnheit wird zum Auslöser für die neue.
+
+**Wenn-dann-Pläne.** Formuliere vorher, was du in schwierigen Situationen tust. In der Psychologie sind solche Vorsätze gut untersucht und gelten als wirksames Werkzeug, um Absichten umzusetzen. Beispiele:
+
+- „Wenn ich nach 22 Uhr nach Hause komme, dann mache ich das Protokoll im Bett als Schlaf-Anker.“
+- „Wenn ich unterwegs übernachte, dann nehme ich eine Socke meines Ankers mit.“
+- „Wenn ich einen Tag vergessen habe, dann mache ich am nächsten Morgen den 60-Sekunden-Test und abends normal weiter.“
+
+Schreib dir zwei solcher Sätze auf. Sie kosten eine Minute und retten viele Abende.
+
+<!-- icon: chart-line -->
+## Woche 4 und danach
+
+Nach 21 Tagen hast du einen Anker, der wirkt. Wie es weitergeht, entscheidest du in der Kalibrierung. Drei sinnvolle Wege:
+
+- **Festigen:** Noch eine Woche täglich, wenn dein Vergleich am Tag 21 nur kleine Veränderungen zeigt.
+- **Übertragen:** Den Unterwegs-Anker aufbauen (Kapitel 5) und den Anker in den Alltag tragen (Kapitel 12).
+- **Erweitern:** Mit dem Stack beginnen (Kapitel 8) und das erste weitere Protokoll hinzufügen.
+
+Egal welcher Weg: Das Sock-Anchor-Protokoll bleibt dein Basistraining, drei- bis viermal pro Woche.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 

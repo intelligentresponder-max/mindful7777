@@ -74,6 +74,46 @@ Im Alltag kommt Stress selten zur geplanten Zeit. Für diesen Fall gibt es eine 
 
 Das dauert etwa eine Minute. Danach entscheidest du, wie es weitergeht, mit etwas mehr Abstand zur Situation.
 
+<!-- icon: laptop -->
+## Ein Arbeitstag mit dem Stack
+
+_Beispielablauf. Uhrzeiten nach deinem Alltag anpassen._
+
+| Zeit | Moment | Protokoll |
+|---|---|---|
+| 06:45 | Aufstehen | Morgen-Stack: Wasser, Mobilität, 3 min Atmung, ein Satz |
+| 08:30 | Arbeitsbeginn | Präsenz-Reset, dann erste Aufgabe |
+| 10:30 | nach 90 min Sitzen | Bewegungs-Reset (Kapitel 10) |
+| 12:00 | Input-Fenster 1 | Nachrichten und Social Media, 15 min |
+| 14:00 | Koffeinstopp | Wasser oder Tee statt Kaffee |
+| 15:00 | vor schwierigem Gespräch | Atem-Protokoll, Unterwegs-Anker |
+| 17:30 | Input-Fenster 2 | Nachrichten, dann Handy weg |
+| 18:30 | Feierabend | Sock-Anchor-Protokoll |
+| 21:30 | Bildschirm aus | 60 min ohne Bildschirm |
+| 22:30 | im Bett | Schlaf-Anker |
+
+Niemand macht alles davon an jedem Tag. Der Plan zeigt, wie die Protokolle zusammenspielen. Fang mit zwei Zeilen an.
+
+<!-- icon: message-square-text -->
+## Meetings und Gespräche
+
+Gerade in Gesprächen zeigt sich, ob dein Nervensystem flexibel ist. Drei Momente lohnen sich besonders:
+
+- **Davor:** eine Minute Atem-Protokoll, die letzten drei Ausatmungen etwas länger. Dazu der Unterwegs-Anker.
+- **Währenddessen:** Wenn es hitzig wird, einmal bewusst lang ausatmen, bevor du antwortest. Niemand bemerkt es, aber du gewinnst zwei Sekunden Abstand.
+- **Danach:** Präsenz-Reset, bevor du in das nächste Meeting gehst. So nimmst du die Stimmung des letzten Gesprächs nicht mit.
+
+<!-- icon: laptop -->
+## Digitale Ruhe konkret
+
+Input-Fenster gelingen leichter, wenn das Handy dich nicht ständig ruft. Fünf Einstellungen, die wenig Aufwand kosten:
+
+1. **Benachrichtigungen aus** für alle Apps außer Anrufen und den wichtigsten Kontakten.
+2. **Social Media vom Startbildschirm** in einen Ordner auf der zweiten Seite verschieben.
+3. **Fokus- oder Nicht-stören-Modus** zu festen Zeiten automatisch einschalten.
+4. **Ladestation außerhalb des Schlafzimmers.** Als Wecker reicht ein einfacher Wecker.
+5. **Bildschirmzeit wöchentlich ansehen**, am besten in der Kalibrierung am Sonntag.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
