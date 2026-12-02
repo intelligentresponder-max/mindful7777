@@ -158,7 +158,7 @@ def process(page, write):
 
 
 def copy_icons(src):
-    names = {v['icon'] for v in VOKABULAR['themen'].values()}
+    names = {v['icon'] for v in VOKABULAR['themen'].values()} | set(VOKABULAR.get('zusatz', []))
     for n in sorted(names):
         shutil.copy(os.path.join(src, n + '.svg'), os.path.join(ICON_DIR, n + '.svg'))
     lic = os.path.join(os.path.dirname(os.path.normpath(src)), 'LICENSE')

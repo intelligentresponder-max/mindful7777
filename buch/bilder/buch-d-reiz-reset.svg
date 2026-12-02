@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1346 709" width="114mm" height="60mm" role="img" aria-labelledby="t d">
+<title id="t">Vom Reiz zum Reset</title>
+<desc id="d">Drei Felder: vorher löst der Reiz nichts Festes aus; 21 Tage wird er mit einem ruhigen Zustand gekoppelt; danach löst der Reiz allein den Reset aus.</desc>
+<rect width="1346" height="709" fill="#FFFFFF"/>
+<rect x="33.6" y="56.7" width="403.8" height="595.6" rx="18" fill="none" stroke="#BDBDBD" stroke-width="3"/>
+<text x="235.6" y="141.8" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle">Vorher</text>
+<g transform="translate(68.4,308.5) scale(3.8333)" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v16" /><path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /><path d="M9 11h6" /><circle cx="12" cy="4" r="2" /></g>
+<g transform="translate(207.6,326.5) scale(2.3333)" fill="none" stroke="#6B6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></g>
+<g transform="translate(310.7,308.5) scale(3.8333)" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /><path d="M12 17h.01" /></g>
+<text x="235.6" y="567.2" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Reiz → keine feste Reaktion</text>
+<rect x="487.9" y="56.7" width="403.8" height="595.6" rx="18" fill="none" stroke="#BDBDBD" stroke-width="3"/>
+<text x="689.8" y="141.8" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle">Kopplung (21 Tage)</text>
+<g transform="translate(522.7,308.5) scale(3.8333)" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v16" /><path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /><path d="M9 11h6" /><circle cx="12" cy="4" r="2" /></g>
+<g transform="translate(661.8,326.5) scale(2.3333)" fill="none" stroke="#6B6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></g>
+<g transform="translate(765.0,308.5) scale(3.8333)" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></g>
+<text x="689.8" y="567.2" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Reiz + ruhiger Zustand</text>
+<rect x="942.2" y="56.7" width="403.8" height="595.6" rx="18" fill="none" stroke="#111111" stroke-width="4"/>
+<text x="1144.1" y="141.8" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle">Danach</text>
+<g transform="translate(977.0,308.5) scale(3.8333)" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v16" /><path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /><path d="M9 11h6" /><circle cx="12" cy="4" r="2" /></g>
+<g transform="translate(1116.1,326.5) scale(2.3333)" fill="none" stroke="#6B6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></g>
+<g transform="translate(1219.2,308.5) scale(3.8333)" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></g>
+<text x="1144.1" y="567.2" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Reiz allein → Reset</text>
+</svg>
