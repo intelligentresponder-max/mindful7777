@@ -72,6 +72,7 @@
 .fine{font-size:.85rem;color:var(--ink-soft);border-left:2px solid var(--gold);padding-left:12px;margin-top:8px}
 .toc{counter-reset:k;list-style:none;padding:0;margin:18px 0;columns:2 260px;column-gap:28px}
 .toc li{counter-increment:k;break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.toc .m7-icon-mask{flex:none;width:1.1em;height:1.1em;margin-top:2px;background:var(--gold-deep,#B8864F);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
 .toc li::before{content:counter(k,decimal-leading-zero);font-family:var(--mono);color:var(--gold-deep);font-size:.85rem;padding-top:2px}
 .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
 .review{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
@@ -85,6 +86,7 @@
 .buy-bar .cta-btn{background:var(--gold);color:var(--ink);white-space:nowrap;padding:12px 18px;flex:none}
 @media(max-width:720px){.buy-bar.show{display:flex}body.has-buybar{padding-bottom:76px}}
 </style>
+<style id="m7-icon-css">.m7-icon{display:inline-block;width:1em;height:1em;vertical-align:-.125em;margin-right:.4em;flex:none;stroke:var(--m7-icon,#D4A574);fill:none;overflow:visible}:where(img[width][height]){height:auto}</style>
 </head>
 <body>
 <div class="watermark-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
@@ -105,7 +107,7 @@
 <header class="hero book-hero">
   <div>
     <span class="status" id="status" data-i18n="hero.status">Erscheint demnächst auf Amazon</span>
-    <h1 class="serif" id="book-title">Das mindful7777-Protokoll</h1>
+    <h1 class="serif"><svg class="m7-icon" data-icon="book-open" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span id="book-title">Das mindful7777-Protokoll</span></h1>
     <p class="sub" id="book-sub">Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv</p>
     <div class="btn-row">
       <a class="cta-btn btn-magic" id="amazon-btn" href="#bonus" data-i18n="hero.soon">Erscheint bald – vormerken</a>
@@ -121,16 +123,16 @@
 
 <main class="container">
   <!-- Bild-Slot buch-mockup: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="buch-mockup" data-slot="buch-mockup-0" data-format="16:9" data-alt-de="Das Buch auf dem Schreibtisch neben weißen Socken und einem Smartphone mit HRV-Kurve" data-alt-en="The book on a desk next to white socks and a smartphone showing an HRV curve" hidden style="display:none"></figure>
-  <h2 data-i18n="about.h"><span class="n">01</span>Worum es geht</h2>
+  <h2><svg class="m7-icon" data-icon="book-open" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span data-i18n="about.h"><span class="n">01</span>Worum es geht</span></h2>
   <p data-i18n="about.p">Entspannung muss kein Zufall sein. Das Buch zeigt, wie du mit klassischer Konditionierung einen festen Anker aufbaust, ihn über Atmung und Vagus-Nerv mit einem ruhigen Zustand koppelst und diesen Reset später on demand abrufst – Schritt für Schritt, mit Protokollen statt Glaubenssätzen.</p>
 
   <div class="points">
-    <div class="point"><span class="k">PAVLOV</span><h3 data-i18n="p1.h">Der Anker</h3><p data-i18n="p1.p">Ein fester Reiz, gekoppelt mit einem festen Ablauf – bis dein Nervensystem darauf reagiert.</p></div>
-    <div class="point"><span class="k">VAGUS · HRV</span><h3 data-i18n="p2.h">Die Atmung</h3><p data-i18n="p2.p">Atemprotokolle, die den Parasympathikus ansprechen – und Kennzahlen wie die HRV, an denen du Fortschritt ablesen kannst.</p></div>
-    <div class="point"><span class="k">BETA → ALPHA → THETA</span><h3 data-i18n="p3.h">Der Stack</h3><p data-i18n="p3.p">Wie die sieben Protokolle aufeinander aufbauen: vom ersten Reset bis zur Kalibrierung im Alltag.</p></div>
+    <div class="point"><span class="k">PAVLOV</span><h3><svg class="m7-icon" data-icon="anchor" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v16"/><path d="m19 13 2-1a9 9 0 0 1-18 0l2 1"/><path d="M9 11h6"/><circle cx="12" cy="4" r="2"/></svg><span data-i18n="p1.h">Der Anker</span></h3><p data-i18n="p1.p">Ein fester Reiz, gekoppelt mit einem festen Ablauf – bis dein Nervensystem darauf reagiert.</p></div>
+    <div class="point"><span class="k">VAGUS · HRV</span><h3><svg class="m7-icon" data-icon="wind" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></svg><span data-i18n="p2.h">Die Atmung</span></h3><p data-i18n="p2.p">Atemprotokolle, die den Parasympathikus ansprechen – und Kennzahlen wie die HRV, an denen du Fortschritt ablesen kannst.</p></div>
+    <div class="point"><span class="k">BETA → ALPHA → THETA</span><h3><svg class="m7-icon" data-icon="layers-3" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><span data-i18n="p3.h">Der Stack</span></h3><p data-i18n="p3.p">Wie die sieben Protokolle aufeinander aufbauen: vom ersten Reset bis zur Kalibrierung im Alltag.</p></div>
   </div>
 
-  <h2 data-i18n="out.h"><span class="n">02</span>Was du nach dem Lesen kannst</h2>
+  <h2><svg class="m7-icon" data-icon="book-open" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span data-i18n="out.h"><span class="n">02</span>Was du nach dem Lesen kannst</span></h2>
   <ul class="outcomes">
     <li><div><b data-i18n="out.1h">Deinen eigenen Anker aufbauen</b><span data-i18n="out.1p">Einen festen Reiz in 14–21 Tagen mit einem ruhigen Zustand koppeln – mit Tagesplan zum Abhaken.</span></div></li>
     <li><div><b data-i18n="out.2h">Den 90-Sekunden-Reset abrufen</b><span data-i18n="out.2p">Den Sock-Anchor-Ablauf ohne Anleitung durchführen, wann immer du ihn brauchst.</span></div></li>
@@ -141,30 +143,30 @@
   <p class="fine" data-i18n="out.fine">Hinweis: Die Inhalte dienen der Information und Entspannung. Sie ersetzen keine medizinische oder psychotherapeutische Beratung, Diagnose oder Behandlung. Wie stark sich Puls und HRV verändern, ist individuell verschieden. Bei gesundheitlichen Beschwerden wende dich bitte an eine Ärztin, einen Arzt oder eine Psychotherapeutin.</p>
 
   <section id="toc-sec" hidden>
-    <h2 data-i18n="toc.h">Blick ins Buch</h2>
+    <h2><svg class="m7-icon" data-icon="book-open" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span data-i18n="toc.h">Blick ins Buch</span></h2>
     <ol class="toc" id="toc"></ol>
   </section>
 
   <section id="rev-sec" hidden>
-    <h2 data-i18n="rev.h">Was Leser auf Amazon sagen</h2>
+    <h2><svg class="m7-icon" data-icon="message-square-quote" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14a2 2 0 0 0 2-2V8h-2"/><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/><path d="M8 14a2 2 0 0 0 2-2V8H8"/></svg><span data-i18n="rev.h">Was Leser auf Amazon sagen</span></h2>
     <div class="reviews" id="reviews"></div>
   </section>
 
   <!-- TODO André: Bio in assets/buch-config.js (autor.bio.de / autor.bio.en) eintragen – nur bestätigte Fakten. Solange leer, bleibt der Abschnitt unsichtbar. -->
   <section id="author-sec" hidden>
-    <h2 data-i18n="aut.h">Über den Autor</h2>
-    <div class="author"><div class="mono" aria-hidden="true">A</div><div><h3 id="author-name" style="margin:0 0 6px">André Schwarz</h3><p id="author-bio"></p></div></div>
+    <h2><svg class="m7-icon" data-icon="user-round" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span data-i18n="aut.h">Über den Autor</span></h2>
+    <div class="author"><div class="mono" aria-hidden="true">A</div><div><h3 style="margin:0 0 6px"><svg class="m7-icon" data-icon="user-round" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span id="author-name">André Schwarz</span></h3><p id="author-bio"></p></div></div>
   </section>
 
   <!-- Bild-Slot buch-website: Prompt in docs/bild-prompts.md --><figure class="m7-bild" data-bild="buch-website" data-slot="buch-website-0" data-format="16:9" data-alt-de="Buch und Smartphone, verbunden durch eine goldene Linie und einen QR-Code" data-alt-en="Book and smartphone connected by a gold line and a QR code" hidden style="display:none"></figure>
-  <h2 data-i18n="site.h"><span class="n">03</span>Buch und Website gehören zusammen</h2>
+  <h2><svg class="m7-icon" data-icon="book-open" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span data-i18n="site.h"><span class="n">03</span>Buch und Website gehören zusammen</span></h2>
   <p data-i18n="site.p">Das Buch ist der rote Faden. Auf dieser Website findest du die Vertiefung: den <a href="00-blog-index.html">Blog</a> mit Hintergründen zu jedem Begriff und – für Leser – den VIP-Bereich mit Werkzeugen, Vorlagen und neuen Protokollen.</p>
 </main>
 
 <section class="bonus" id="bonus">
   <div class="container">
     <p class="eyebrow" style="color:var(--gold)" data-i18n="bonus.eyebrow">Kostenlos für Leser</p>
-    <h2 data-i18n="bonus.h">Dein Zugang zum VIP-Bereich</h2>
+    <h2><svg class="m7-icon" data-icon="key-round" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg><span data-i18n="bonus.h">Dein Zugang zum VIP-Bereich</span></h2>
     <p data-i18n="bonus.p">Trag deine E-Mail-Adresse ein. Du bekommst eine Bestätigungsmail und danach automatisch dein persönliches Willkommen mit dem VIP-Passwort. <a href="vip.html">Was im VIP-Bereich liegt →</a></p>
     <ol class="steps">
       <li data-i18n="bonus.s1">E-Mail eintragen und absenden</li>
@@ -253,7 +255,8 @@ function applyBook(lang){
   const pick=x=>typeof x==='string'?x:(x&&(x[lang]||x.de))||'';
   const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const kap=(B.kapitel||[]).map(pick).filter(Boolean);
-  document.getElementById('toc').innerHTML=kap.map(k=>'<li><span>'+esc(k)+'</span></li>').join('');
+  const ico=x=>(x&&/^[a-z0-9-]+$/.test(x.icon||''))?'<span class="m7-icon-mask" aria-hidden="true" style="--i:url(assets/icons/'+x.icon+'.svg)"></span>':'';
+  document.getElementById('toc').innerHTML=(B.kapitel||[]).filter(x=>pick(x)).map(x=>'<li>'+ico(x)+'<span>'+esc(pick(x))+'</span></li>').join('');
   document.getElementById('toc-sec').hidden=!kap.length;
   const rev=(B.rezensionen||[]).filter(r=>r&&r.text&&r.quelle);
   document.getElementById('reviews').innerHTML=rev.map(r=>'<blockquote class="review"><p>„'+esc(r.text)+'“</p><footer>'+esc(r.name||'')+(r.name?' · ':'')+(r.url&&/^https:\/\//.test(r.url)?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.quelle)+'</a>':esc(r.quelle))+'</footer></blockquote>').join('');
@@ -269,6 +272,7 @@ function applyBook(lang){
     if(B.untertitel&&B.untertitel.de){ld.alternativeHeadline=B.untertitel.de;ld.description=B.untertitel.de+". Mit kostenlosem VIP-Bereich für Leserinnen und Leser.";}
     if(A.name)ld.author.name=A.name;
     if(B.isbn)ld.isbn=B.isbn;else delete ld.isbn;
+    if(B.cover&&/^assets\/[\w\/.-]+$/.test(B.cover))ld.image=new URL(B.cover,location.href).href;
     const az=B.amazonDe||B.amazonCom;
     if(B.asin&&az){ld.offers={"@type":"Offer","url":az,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"Amazon"}};ld.identifier={"@type":"PropertyValue","propertyID":"ASIN","value":B.asin};}
     else{delete ld.offers;delete ld.identifier;}

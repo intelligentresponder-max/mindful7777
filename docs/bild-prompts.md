@@ -11,7 +11,7 @@ _Automatisch erzeugt von `scripts/bild_slots.py` – Änderungen dort vornehmen,
 | Davon im eBook (`sock-anchor-ebook.html`) | 5 (vorher 0) |
 | Verschiedene neue Motive | 60 |
 | Bilder gesamt, wenn alle Slots gefüllt sind | 154 (**+157 %**) |
-| Geprüfte Seiten | 88 |
+| Geprüfte Seiten | 90 |
 
 ## So kommt ein Bild online
 
@@ -37,12 +37,12 @@ Solange ein Slot nicht in `FERTIG` steht, ist er unsichtbar: kein kaputtes Bild,
 |---|---|
 | 16:9 | 1600 × 900 |
 | 4:3 | 1600 × 1200 |
-| 3:2 | 1500 × 1000 |
-| 1:1 | 1200 × 1200 |
+| 3:2 | 1600 × 1067 |
+| 1:1 | 1600 × 1600 |
 
 ## Alle Motive
 
-### `blog01-wellen` · Illustration · 16:9 (1600 × 900)
+### `blog01-wellen` · Diagramm (SVG aus Code) · 16:9 (1600 × 900)
 
 - **Datei:** `assets/images/ki/blog01-wellen.webp`
 - **Seiten:** `blog/01-theta-zustand.html` (1 Platzierung)
@@ -94,7 +94,7 @@ Close-up editorial photo of a hand gently closing a laptop lid on a wooden desk,
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `blog03-vagus` · Illustration · 16:9 (1600 × 900)
+### `blog03-vagus` · Diagramm (SVG aus Code) · 16:9 (1600 × 900)
 
 - **Datei:** `assets/images/ki/blog03-vagus.webp`
 - **Seiten:** `blog/03-vagusnerv-atmung.html` (1 Platzierung)
@@ -107,7 +107,7 @@ Minimal anatomical line illustration of a human torso silhouette in side view, o
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `blog03-atmung` · Diagramm · 16:9 (1600 × 900)
+### `blog03-atmung` · Diagramm (SVG aus Code) · 16:9 (1600 × 900)
 
 - **Datei:** `assets/images/ki/blog03-atmung.webp`
 - **Seiten:** `blog/03-vagusnerv-atmung.html` (1 Platzierung)
@@ -211,7 +211,7 @@ Top-down flat lay on midnight blue linen: a pair of neatly folded white crew soc
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `blog07-schritte` · Diagramm · 16:9 (1600 × 900)
+### `blog07-schritte` · Diagramm (SVG aus Code) · 16:9 (1600 × 900)
 
 - **Datei:** `assets/images/ki/blog07-schritte.webp`
 - **Seiten:** `blog/07-sock-anchor-protokoll.html` (1 Platzierung)
@@ -289,7 +289,7 @@ Editorial photo of an adult sitting on a windowsill by an open window at dusk, s
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `blog11-karte` · Diagramm · 3:2 (1500 × 1000)
+### `blog11-karte` · Diagramm · 3:2 (1600 × 1067)
 
 - **Datei:** `assets/images/ki/blog11-karte.webp`
 - **Seiten:** `blog/11-emotionale-flashbacks.html` (1 Platzierung)
@@ -458,7 +458,7 @@ Cinematic editorial photo of an athlete standing in a dim stadium tunnel just be
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `erfolg-kreislauf` · Diagramm · 1:1 (1200 × 1200)
+### `erfolg-kreislauf` · Diagramm · 1:1 (1600 × 1600)
 
 - **Datei:** `assets/images/ki/erfolg-kreislauf.webp`
 - **Seiten:** `funnel/blog-erfolg-hypnose-en.html`, `funnel/blog-erfolg-hypnose.html` (2 Platzierungen)

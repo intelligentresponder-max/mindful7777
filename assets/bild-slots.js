@@ -5,14 +5,22 @@
      <figure class="m7-bild" data-bild="ID" hidden ...></figure>
    Sie bleiben unsichtbar (kein kaputtes Bild, kein 404), bis das
    Bild fertig ist. Dann:
-     1. Datei ablegen:  assets/images/ki/ID.webp   (oder .jpg / .png)
+     1. Datei ablegen:  assets/images/ki/ID.webp  (1600 px breit)
+                        + assets/images/ki/ID-800.webp (800 px, für srcset)
+        (oder nur ID.jpg / ID.png – dann ohne srcset)
      2. ID unten in FERTIG eintragen, z. B.  'blog01-wellen': 'webp',
-   Prompts, Alt-Texte und Formate: docs/bild-prompts.md
-   Slots neu setzen/prüfen:        python3 scripts/bild_slots.py
+     3. In assets/bilder.json beim Eintrag status: 'fertig' + Lizenz setzen
+   Alt-Texte, Bildunterschriften, Lizenz: assets/bilder.json
+   Prompts:                               docs/bild-auftrag.md
+   Slots neu setzen/prüfen:               python3 scripts/bild_slots.py
    ============================================================ */
 (function () {
   var FERTIG = {
-    // 'blog01-wellen': 'webp',
+    // Diagramme aus scripts/diagramme.py (SVG aus Code → WebP über scripts/buch-export.mjs)
+    'blog01-wellen': 'webp',
+    'blog03-atmung': 'webp',
+    'blog03-vagus': 'webp',
+    'blog07-schritte': 'webp',
   };
 
   var me = document.currentScript || document.querySelector('script[src*="bild-slots.js"]');
@@ -34,8 +42,19 @@
       img.loading = 'lazy';
       img.decoding = 'async';
       img.onerror = (function (fig) { return function () { fig.hidden = true; fig.style.display = 'none'; }; })(f);
-      img.src = base + 'assets/images/ki/' + id + '.' + ext;
+      var src = base + 'assets/images/ki/' + id;
+      if (ext === 'webp') {
+        img.srcset = src + '-800.webp 800w, ' + src + '.webp 1600w';
+        img.sizes = '(max-width: 860px) 100vw, 800px';
+      }
+      img.src = src + '.' + ext;
       f.appendChild(img);
+      var cap = f.getAttribute(en ? 'data-cap-en' : 'data-cap-de') || f.getAttribute('data-cap-de');
+      if (cap) {
+        var fc = document.createElement('figcaption');
+        fc.textContent = cap;
+        f.appendChild(fc);
+      }
       f.hidden = false;
       f.style.display = '';
       shown++;
@@ -44,7 +63,8 @@
       var s = document.createElement('style');
       s.id = 'm7-bild-css';
       s.textContent = '.m7-bild{margin:2rem 0;max-width:100%}' +
-        '.m7-bild img{display:block;width:100%;height:auto;border:1px solid #D4A574}';
+        '.m7-bild img{display:block;width:100%;height:auto;border:1px solid #D4A574}' +
+        '.m7-bild figcaption{margin-top:.6rem;font-size:.9rem;line-height:1.5;opacity:.8}';
       document.head.appendChild(s);
     }
   }

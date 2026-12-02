@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1346 709" width="114mm" height="60mm" role="img" aria-labelledby="t d">
+<title id="t">Verlauf des Vagus-Nervs</title>
+<desc id="d">Schema: der Vagus-Nerv verläuft vom Hirnstamm über Kehlkopf, Lunge und Herz bis zu Magen und Darm.</desc>
+<rect width="1346" height="709" fill="#FFFFFF"/>
+<circle cx="403.8" cy="95.0" r="58.0" fill="none" stroke="#BDBDBD" stroke-width="4"/>
+<path d="M375.8,150.0 L373.8,190.0 C253.8,205.0 238.8,260.0 243.8,420.0 L263.8,660.0 M431.8,150.0 L433.8,190.0 C553.8,205.0 568.8,260.0 563.8,420.0 L543.8,660.0" fill="none" stroke="#BDBDBD" stroke-width="4" stroke-linecap="round"/>
+<path d="M403.8,120.0 C413.8,170.0 403.8,220.0 393.8,260.0 S343.8,290.0 333.8,300.0 M393.8,260.0 C413.8,300.0 428.8,330.0 428.8,345.0 M393.8,260.0 C373.8,360.0 363.8,420.0 368.8,450.0 C373.8,500.0 413.8,520.0 413.8,560.0" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+<circle cx="403.8" cy="120.0" r="11.0" fill="#111111"/>
+<line x1="417.8" y1="120.0" x2="724.3" y2="90.3" stroke="#BDBDBD" stroke-width="3"/>
+<text x="740.3" y="99.3" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start">1  Hirnstamm</text>
+<circle cx="409.8" cy="185.0" r="11.0" fill="#111111"/>
+<line x1="423.8" y1="185.0" x2="724.3" y2="189.5" stroke="#BDBDBD" stroke-width="3"/>
+<text x="740.3" y="198.5" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start">2  Kehlkopf</text>
+<circle cx="333.8" cy="300.0" r="11.0" fill="#111111"/>
+<line x1="347.8" y1="300.0" x2="724.3" y2="288.8" stroke="#BDBDBD" stroke-width="3"/>
+<text x="740.3" y="297.8" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start">3  Lunge</text>
+<circle cx="428.8" cy="345.0" r="11.0" fill="#111111"/>
+<line x1="442.8" y1="345.0" x2="724.3" y2="388.0" stroke="#BDBDBD" stroke-width="3"/>
+<text x="740.3" y="397.0" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start">4  Herz</text>
+<circle cx="368.8" cy="450.0" r="11.0" fill="#111111"/>
+<line x1="382.8" y1="450.0" x2="724.3" y2="487.3" stroke="#BDBDBD" stroke-width="3"/>
+<text x="740.3" y="496.3" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start">5  Magen</text>
+<circle cx="413.8" cy="560.0" r="11.0" fill="#111111"/>
+<line x1="427.8" y1="560.0" x2="724.3" y2="586.6" stroke="#BDBDBD" stroke-width="3"/>
+<text x="740.3" y="595.6" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start">6  Darm</text>
+</svg>

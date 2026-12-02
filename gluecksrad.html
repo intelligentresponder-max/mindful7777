@@ -50,6 +50,7 @@
 .claim-btn{margin-top:14px;display:inline-block}
 .spins-left{font-family:var(--mono);font-size:.74rem;color:var(--ink-soft);margin-top:10px;letter-spacing:.06em}
 </style>
+<style id="m7-icon-css">.m7-icon{display:inline-block;width:1em;height:1em;vertical-align:-.125em;margin-right:.4em;flex:none;stroke:var(--m7-icon,#D4A574);fill:none;overflow:visible}:where(img[width][height]){height:auto}</style>
 </head>
 <body>
 
@@ -67,7 +68,7 @@
 
 <header class="hero" style="text-align:center;padding-bottom:10px">
   <span class="eyebrow" data-i18n="eyebrow">EIN DREH</span>
-  <h1 class="serif" data-i18n="h1">Dreh dir deinen Bonus</h1>
+  <h1 class="serif"><svg class="m7-icon" data-icon="ferris-wheel" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M12 2v4"/><path d="m6.8 15-3.5 2"/><path d="m20.7 7-3.5 2"/><path d="M6.8 9 3.3 7"/><path d="m20.7 17-3.5-2"/><path d="m9 22 3-8 3 8"/><path d="M8 22h8"/><path d="M18 18.7a9 9 0 1 0-12 0"/></svg><span data-i18n="h1">Dreh dir deinen Bonus</span></h1>
   <p class="sub" data-i18n="sub" style="margin-inline:auto">Jeder gewinnt etwas. Vom PDF bis zum Joker — dreh einmal und sichere dir deinen Einstieg in den Neural Reset.</p>
 </header>
 
@@ -82,7 +83,7 @@
 
   <div class="result" id="result" aria-live="polite">
     <div class="result-card" id="resultCard">
-      <h3 id="resultTitle"></h3>
+      <h3><svg class="m7-icon" data-icon="ferris-wheel" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M12 2v4"/><path d="m6.8 15-3.5 2"/><path d="m20.7 7-3.5 2"/><path d="M6.8 9 3.3 7"/><path d="m20.7 17-3.5-2"/><path d="m9 22 3-8 3 8"/><path d="M8 22h8"/><path d="M18 18.7a9 9 0 1 0-12 0"/></svg><span id="resultTitle"></span></h3>
       <p id="resultText"></p>
       <a class="cta-btn claim-btn" id="claimBtn" href="#" data-i18n="claim">Bonus sichern</a>
     </div>

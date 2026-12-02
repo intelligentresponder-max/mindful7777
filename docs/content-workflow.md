@@ -25,6 +25,10 @@ Einrichtung des Claude-Projekts: `docs/claude-projekt/ANLEITUNG.md`.
    oder `og-default.jpg`).
 4. Bilder nur lokal (`assets/images/stock/`, Nachweis in `CREDITS.md`), max. 1400 px breit,
    **Alt-Text beschreibt, was zu sehen ist** (kein Dateiname, kein „Bild“), Rahmen 1 px `#D4A574`.
+   Jedes Bild in `assets/bilder.json` eintragen (ID, Lizenz, Alt DE/EN); geplante Bilder als Slot über
+   `scripts/bild_slots.py`, Prompts mit `python3 scripts/bild_prompts.py` (`docs/bild-auftrag.md`).
+4a. **Icons:** `python3 scripts/icons_einsetzen.py` – jede Überschrift bekommt ihr Icon aus dem Vokabular
+   (`docs/icons.md`).
 5. Vor `</body>`: `<script src="../assets/thema-vorschlagen.js" defer></script>`.
 6. Eintragen: Karte im Wissens-Cluster von `index.html` (DE im HTML + EN im Wörterbuch),
    `sitemap.xml` (`lastmod` = heute).
@@ -61,6 +65,7 @@ python3 -I -B scripts/link_checker.py
 git checkout reports/link_check_report.txt
 ```
 - 0 tote lokale Pfade; Report nicht committen.
+- `python3 scripts/medien_check.py` grün (Icons, Alt-Texte, Bildmaße, Lizenzen; läuft auch automatisch im PR).
 - Browser bei 390 px: kein Querscrollen, keine JS-Fehler, jede Sprache umschaltbar,
   `<html lang>` folgt der Sprache.
 - Markencheck (Schnelltest in `knowledge/verbotene_phrasen.md`).

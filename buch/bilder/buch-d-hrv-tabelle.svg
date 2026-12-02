@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1346 709" width="114mm" height="60mm" role="img" aria-labelledby="t d">
+<title id="t">HRV-Tabelle zum Ausfüllen</title>
+<desc id="d">Leere Tabelle für 7 Tage: Datum, Ruhepuls, HRV (RMSSD), Anker-Durchgänge, Notiz.</desc>
+<rect width="1346" height="709" fill="#FFFFFF"/>
+<rect x="40.379999999999995" y="42.54" width="1278.0" height="79.4" fill="#EFEFEF"/>
+<text x="54.4" y="93.4" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">Tag</text>
+<text x="143.8" y="93.4" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">Datum</text>
+<text x="335.5" y="93.4" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">Ruhepuls (bpm)</text>
+<text x="591.1" y="93.4" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">HRV · RMSSD (ms)</text>
+<text x="872.3" y="93.4" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">Durchgänge</text>
+<text x="1102.4" y="93.4" fill="#111111" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">Notiz</text>
+<line x1="40.379999999999995" y1="121.9" x2="1318.4" y2="121.9" stroke="#111111" stroke-width="3"/>
+<text x="54.4" y="172.8" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start">1</text>
+<line x1="40.379999999999995" y1="201.4" x2="1318.4" y2="201.4" stroke="#111111" stroke-width="3"/>
+<text x="54.4" y="252.2" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start">2</text>
+<line x1="40.379999999999995" y1="280.8" x2="1318.4" y2="280.8" stroke="#111111" stroke-width="3"/>
+<text x="54.4" y="331.6" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start">3</text>
+<line x1="40.379999999999995" y1="360.2" x2="1318.4" y2="360.2" stroke="#111111" stroke-width="3"/>
+<text x="54.4" y="411.0" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start">4</text>
+<line x1="40.379999999999995" y1="439.6" x2="1318.4" y2="439.6" stroke="#111111" stroke-width="3"/>
+<text x="54.4" y="490.4" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start">5</text>
+<line x1="40.379999999999995" y1="519.0" x2="1318.4" y2="519.0" stroke="#111111" stroke-width="3"/>
+<text x="54.4" y="569.8" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start">6</text>
+<line x1="40.379999999999995" y1="598.4" x2="1318.4" y2="598.4" stroke="#111111" stroke-width="3"/>
+<text x="54.4" y="649.2" fill="#6B6B6B" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start">7</text>
+<line x1="40.379999999999995" y1="677.8" x2="1318.4" y2="677.8" stroke="#111111" stroke-width="3"/>
+<line x1="40.4" y1="42.54" x2="40.4" y2="677.8" stroke="#BDBDBD" stroke-width="3"/>
+<line x1="129.8" y1="42.54" x2="129.8" y2="677.8" stroke="#BDBDBD" stroke-width="3"/>
+<line x1="321.5" y1="42.54" x2="321.5" y2="677.8" stroke="#BDBDBD" stroke-width="3"/>
+<line x1="577.1" y1="42.54" x2="577.1" y2="677.8" stroke="#BDBDBD" stroke-width="3"/>
+<line x1="858.3" y1="42.54" x2="858.3" y2="677.8" stroke="#BDBDBD" stroke-width="3"/>
+<line x1="1088.4" y1="42.54" x2="1088.4" y2="677.8" stroke="#BDBDBD" stroke-width="3"/>
+<line x1="1318.4" y1="42.54" x2="1318.4" y2="677.8" stroke="#BDBDBD" stroke-width="3"/>
+<rect x="40.379999999999995" y="42.54" width="1278.0" height="635.3" fill="none" stroke="#111111" stroke-width="3"/>
+</svg>

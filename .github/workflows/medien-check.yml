@@ -1,0 +1,26 @@
+name: Medien-Check
+
+# Prüft bei jedem Pull Request: Icon an jeder Überschrift, keine Tabu-Icons,
+# Alt-Texte und Bildmaße, kein Hotlinking, jedes Bild im Manifest mit Lizenz.
+# Lokal: python3 scripts/medien_check.py
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  medien:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Medien-Check
+        run: python3 scripts/medien_check.py
+      - name: Icon-Check
+        run: python3 scripts/icons_einsetzen.py --check
+      - name: Bild-Slots-Check
+        run: python3 scripts/bild_slots.py --check
