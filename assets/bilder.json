@@ -2034,7 +2034,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "relaxing sofa evening",
+    "person resting eyes closed",
+    "white socks sofa"
+   ]
   },
   {
    "id": "blog02-abend",
@@ -2054,7 +2059,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "desk at night laptop",
+    "phone notifications night",
+    "late night work desk"
+   ]
   },
   {
    "id": "blog02-ausweg",
@@ -2085,7 +2095,12 @@
     "datei": "buch/bilder/blog02-ausweg.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "closing laptop",
+    "laptop lid hand",
+    "evening desk lamp"
+   ]
   },
   {
    "id": "blog03-vagus",
@@ -2147,7 +2162,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "blog04-abend",
@@ -2167,7 +2184,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "evening routine stretching",
+    "phone face down",
+    "dim living room"
+   ]
   },
   {
    "id": "blog05-glocke",
@@ -2198,7 +2220,12 @@
     "datei": "buch/bilder/blog05-glocke.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "brass bell",
+    "desk bell",
+    "vintage bell dark background"
+   ]
   },
   {
    "id": "blog05-anker",
@@ -2218,7 +2245,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "putting on socks",
+    "white sock foot",
+    "hands sock closeup"
+   ]
   },
   {
    "id": "blog06-modi",
@@ -2238,7 +2270,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "blog06-umschalten",
@@ -2258,7 +2292,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "athlete resting bench",
+    "gym recovery breathing",
+    "after workout calm"
+   ]
   },
   {
    "id": "blog07-flatlay",
@@ -2289,7 +2328,12 @@
     "datei": "buch/bilder/blog07-flatlay.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "white socks flat lay",
+    "smartphone timer",
+    "folded socks"
+   ]
   },
   {
    "id": "blog07-schritte",
@@ -2341,7 +2385,12 @@
     "datei": "buch/bilder/blog07-tracker.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "habit tracker notebook",
+    "21 day challenge journal",
+    "checklist notebook"
+   ]
   },
   {
    "id": "blog08-zweites",
@@ -2361,7 +2410,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "white sneakers socks",
+    "legs white sneakers group",
+    "street style socks"
+   ]
   },
   {
    "id": "blog09-profil",
@@ -2381,7 +2435,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "tablet questionnaire",
+    "tablet on desk",
+    "calm workspace tablet"
+   ]
   },
   {
    "id": "blog09-sinne",
@@ -2401,7 +2460,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "blog10-atem",
@@ -2421,7 +2482,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "open window breathing",
+    "person by window",
+    "calm morning window"
+   ]
   },
   {
    "id": "blog11-karte",
@@ -2441,7 +2507,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "sportler-visualisierung",
@@ -2461,7 +2529,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "athlete eyes closed",
+    "focus before race",
+    "athlete concentration"
+   ]
   },
   {
    "id": "recovery-zeitleiste",
@@ -2481,7 +2554,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "socken-aufbau",
@@ -2501,7 +2576,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "white sock towel",
+    "socks and water glass",
+    "minimal still life socks"
+   ]
   },
   {
    "id": "stressreset-techniken",
@@ -2521,7 +2601,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "theta-regeneration",
@@ -2541,7 +2623,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "lying on yoga mat headphones",
+    "rest after workout",
+    "relaxation mat"
+   ]
   },
   {
    "id": "schlaf-ritual",
@@ -2572,7 +2659,12 @@
     "datei": "buch/bilder/schlaf-ritual.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "bedroom night lamp",
+    "made bed evening",
+    "bedside table night"
+   ]
   },
   {
    "id": "remote-session",
@@ -2592,7 +2684,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "video call armchair headphones",
+    "online session home",
+    "laptop video call"
+   ]
   },
   {
    "id": "remote-technik",
@@ -2612,7 +2709,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "laptop headphones desk",
+    "home office setup",
+    "phone stand desk"
+   ]
   },
   {
    "id": "fern-plattform",
@@ -2632,7 +2734,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "video call laptop",
+    "quiet home office",
+    "laptop on desk"
+   ]
   },
   {
    "id": "fern-vorgespraech",
@@ -2652,7 +2759,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "checklist laptop",
+    "clipboard pen desk",
+    "planning notes laptop"
+   ]
   },
   {
    "id": "fern-reichweite",
@@ -2672,7 +2784,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "erfolg-athlet",
@@ -2692,7 +2806,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "athlete tunnel",
+    "athlete headphones focus",
+    "stadium tunnel"
+   ]
   },
   {
    "id": "erfolg-kreislauf",
@@ -2712,7 +2831,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "selbsthypnose-haltung",
@@ -2732,7 +2853,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "person sitting eyes closed chair",
+    "upright sitting relaxation",
+    "calm seated person"
+   ]
   },
   {
    "id": "selbsthypnose-ablauf",
@@ -2752,7 +2878,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "hypnose-mythen",
@@ -2772,7 +2900,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "pocket watch",
+    "pocket watch chain table",
+    "vintage watch"
+   ]
   },
   {
    "id": "hypnose-phasen",
@@ -2792,7 +2925,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "sport-start",
@@ -2812,7 +2947,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "sprinter starting blocks",
+    "track start",
+    "sprint start"
+   ]
   },
   {
    "id": "sport-phasen",
@@ -2832,7 +2972,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "sport-disziplinen",
@@ -2852,7 +2994,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "tennis player",
+    "boxing training",
+    "runner track"
+   ]
   },
   {
    "id": "sport-plan",
@@ -2872,7 +3019,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "training journal",
+    "stopwatch notebook",
+    "workout plan"
+   ]
   },
   {
    "id": "sap-socke",
@@ -2892,7 +3044,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "white sock hand",
+    "sock texture",
+    "white cotton sock"
+   ]
   },
   {
    "id": "sap-physiologie",
@@ -2912,7 +3069,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "lead-konditionierung",
@@ -2932,7 +3091,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "taking off socks",
+    "edge of bed evening",
+    "white socks bedroom"
+   ]
   },
   {
    "id": "lead-abend",
@@ -2952,7 +3116,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "living room evening clock",
+    "cozy evening living room",
+    "white socks coffee table"
+   ]
   },
   {
    "id": "buch-mockup",
@@ -2972,7 +3141,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "book on desk",
+    "book mockup desk",
+    "book and smartphone"
+   ]
   },
   {
    "id": "buch-website",
@@ -2992,7 +3166,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "vip-werkzeuge",
@@ -3012,7 +3188,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "notebook headphones desk",
+    "workspace tools flat lay",
+    "planner headphones"
+   ]
   },
   {
    "id": "vip-messbar",
@@ -3032,7 +3213,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "heart rate chest strap",
+    "smartwatch heart rate",
+    "fitness tracker data"
+   ]
   },
   {
    "id": "glossar-baender",
@@ -3052,7 +3238,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "glossar-messung",
@@ -3072,7 +3260,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "heart rate monitor morning",
+    "chest strap",
+    "hrv measurement"
+   ]
   },
   {
    "id": "index-protokolle",
@@ -3092,7 +3285,9 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "als_svg_bauen": true
   },
   {
    "id": "ares-beta",
@@ -3112,7 +3307,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "athlete action motion blur",
+    "sprinter dark background",
+    "sports action night"
+   ]
   },
   {
    "id": "ares-theta",
@@ -3132,7 +3332,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "athlete lying floor",
+    "resting athlete dark",
+    "athlete recovery floor"
+   ]
   },
   {
    "id": "ares-sock",
@@ -3152,7 +3357,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "white sock black background",
+    "sock studio",
+    "sock closeup dark"
+   ]
   },
   {
    "id": "ebook-k1",
@@ -3172,7 +3382,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "person reading armchair",
+    "absorbed in book",
+    "reading lamp"
+   ]
   },
   {
    "id": "ebook-k2",
@@ -3192,7 +3407,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "quiet reading corner",
+    "headphones armchair",
+    "calm room preparation"
+   ]
   },
   {
    "id": "ebook-k3",
@@ -3212,7 +3432,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "printed script notes",
+    "paper notes pen table",
+    "manuscript page"
+   ]
   },
   {
    "id": "ebook-k4",
@@ -3232,7 +3457,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "listening headphones lying down",
+    "sofa headphones relax",
+    "audio relaxation"
+   ]
   },
   {
    "id": "ebook-k5",
@@ -3252,7 +3482,12 @@
    "lizenz": "offen – beim Eintragen festlegen (KI-Tool-Bedingungen bzw. eigenes Foto)",
    "lizenz_status": "offen",
    "fotograf": "",
-   "abgerufen_am": ""
+   "abgerufen_am": "",
+   "stock_suche": [
+    "tablet headphones flat lay",
+    "product flat lay tablet",
+    "digital product mockup"
+   ]
   },
   {
    "id": "buch-d-reiz-reset",
@@ -3561,7 +3796,12 @@
     "datei": "buch/bilder/buch-k04.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "heart rate chest strap",
+    "smartwatch table morning",
+    "fitness tracker table"
+   ]
   },
   {
    "id": "buch-k05",
@@ -3592,7 +3832,12 @@
     "datei": "buch/bilder/buch-k05.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "hand wristband",
+    "fabric bracelet wrist",
+    "hand gesture closeup"
+   ]
   },
   {
    "id": "buch-k11",
@@ -3623,7 +3868,12 @@
     "datei": "buch/bilder/buch-k11.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "checklist clipboard laptop",
+    "planning desk checklist",
+    "clipboard pen"
+   ]
   },
   {
    "id": "buch-k12",
@@ -3654,7 +3904,12 @@
     "datei": "buch/bilder/buch-k12.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "starting block track",
+    "window sill evening light",
+    "running track morning"
+   ]
   },
   {
    "id": "buch-h-k04",
@@ -3685,7 +3940,12 @@
     "datei": "buch/bilder/buch-h-k04.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "checking smartwatch morning",
+    "edge of bed morning",
+    "resting heart rate"
+   ]
   },
   {
    "id": "buch-h-k06",
@@ -3716,7 +3976,12 @@
     "datei": "buch/bilder/buch-h-k06.png",
     "dpi": 300,
     "farbe": "Graustufen"
-   }
+   },
+   "stock_suche": [
+    "kitchen timer hand",
+    "kitchen timer",
+    "white sock table"
+   ]
   },
   {
    "id": "buch-h-k11",
@@ -3747,6 +4012,43 @@
     "datei": "buch/bilder/buch-h-k11.png",
     "dpi": 300,
     "farbe": "Graustufen"
+   },
+   "stock_suche": [
+    "two chairs facing",
+    "empty consultation room",
+    "notepad side table"
+   ]
+  },
+  {
+   "id": "buch-cover",
+   "bereich": "beides",
+   "datei": "assets/images/ki/buch-cover.webp",
+   "format": "Cover 6 × 9 Zoll",
+   "status": "geplant",
+   "typ": "Foto-Cover",
+   "style": "m7",
+   "alt_de": "Buchcover „Das mindful7777-Protokoll“ von André Schwarz",
+   "alt_en": "Book cover “Das mindful7777-Protokoll” by André Schwarz",
+   "bildunterschrift_de": "",
+   "bildunterschrift_en": "",
+   "prompt": "",
+   "hinweis": "Foto-Cover laut docs/buch/gliederung.md: Foto im oberen Zwei-Drittel, Navy-Band unten mit Titel. Lieber eigenes Foto oder KI-Bild, kein Stockfoto (Exklusivität). Erkennbare Personen nur mit Model-Release. André wählt das Foto aus. Danach cover in assets/buch-config.js eintragen.",
+   "quelle": "eigenes Foto oder KI-Bild (Auswahl durch André)",
+   "lizenz": "offen – beim Eintragen festlegen",
+   "lizenz_status": "offen",
+   "fotograf": "",
+   "abgerufen_am": "",
+   "stock_suche": [],
+   "buch": {
+    "kapitel": [
+     0
+    ],
+    "rolle": "Cover",
+    "format": "6 × 9 Zoll + Beschnitt",
+    "pixel": "laut KDP-Cover-Rechner",
+    "datei": "buch/bilder/buch-cover.pdf",
+    "dpi": 300,
+    "farbe": "Farbe (Hochglanz)"
    }
   }
  ]

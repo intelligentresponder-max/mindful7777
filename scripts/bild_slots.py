@@ -38,7 +38,7 @@ STYLE = {
 NEGATIVE = ('mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, '
             'light beams, halo, text, watermark, logo, distorted hands, extra fingers')
 
-FORMATE = {'16:9': '1600 × 900', '4:3': '1600 × 1200', '3:2': '1500 × 1000', '1:1': '1200 × 1200'}
+FORMATE = {'16:9': '1600 × 900', '4:3': '1600 × 1200', '3:2': '1600 × 1067', '1:1': '1600 × 1600'}
 
 # Platzierung der Web-Bild-Slots. Alle übrigen Angaben (Alt-Texte, Format, Prompt, Lizenz, Bildunterschrift)
 # stehen in assets/bilder.json – dort pflegen, nicht hier.
@@ -298,6 +298,57 @@ def write_doc():
     return img, slots
 
 
+def fertig_ids():
+    js = open(os.path.join(ROOT, 'assets', 'bild-slots.js'), encoding='utf-8').read()
+    block = re.search(r'var FERTIG = \{(.*?)\};', js, re.S).group(1)
+    block = re.sub(r'//[^\n]*', '', block)
+    return dict(re.findall(r"'([^']+)'\s*:\s*'([a-z]+)'", block))
+
+
+def sitemap_bilder(check_only=False):
+    """<image:image>-Einträge in sitemap.xml aus dem Manifest + fertigen Slots erzeugen (idempotent)."""
+    p = os.path.join(ROOT, 'sitemap.xml')
+    sm = open(p, encoding='utf-8').read()
+    orig = sm
+    if 'xmlns:image=' not in sm:
+        sm = sm.replace('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
+                        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
+                        '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"', 1)
+    fertig = fertig_ids()
+    dateien = {b['datei']: b for b in MANIFEST['bilder'] if b.get('status') == 'fertig'}
+    n = 0
+
+    def fill(m):
+        nonlocal n
+        block = re.sub(r'\s*<image:image>.*?</image:image>', '', m.group(0), flags=re.S)
+        loc = re.search(r'<loc>([^<]+)</loc>', block).group(1)
+        page = loc[len(BASE):] if loc.startswith(BASE) else None
+        if not page or not os.path.exists(os.path.join(ROOT, page)):
+            return block
+        src = open(os.path.join(ROOT, page), encoding='utf-8').read()
+        body = re.sub(r'<(script|style)\b[^>]*>.*?</\1>', '', src, flags=re.S | re.I)
+        urls = []
+        for im in re.findall(r'<img\b[^>]*\ssrc="([^"#?]+)"', body, re.I):
+            rel = os.path.normpath(os.path.join(os.path.dirname(page), im)).replace(os.sep, '/')
+            b = dateien.get(rel)
+            if b and b.get('verwendung') == 'inhalt':
+                urls.append(BASE + rel)
+        for sid in re.findall(r'data-bild="([^"]+)"', body):
+            if sid in fertig:
+                urls.append(f'{BASE}assets/images/ki/{sid}.{fertig[sid]}')
+        urls = list(dict.fromkeys(urls))
+        if not urls:
+            return block
+        n += len(urls)
+        add = ''.join(f'\n    <image:image><image:loc>{html.escape(u)}</image:loc></image:image>' for u in urls)
+        return re.sub(r'\s*</url>$', '', block) + add + '\n  </url>'
+
+    sm = re.sub(r'<url>.*?</url>', fill, sm, flags=re.S)
+    if sm != orig and not check_only:
+        open(p, 'w', encoding='utf-8').write(sm)
+    return n
+
+
 if __name__ == '__main__':
     check = '--check' in sys.argv
     n, probs = apply(check_only=check)
@@ -307,5 +358,7 @@ if __name__ == '__main__':
         print(f'{n} Slots würden eingesetzt, {len(probs)} Probleme')
     else:
         img, slots = write_doc()
-        print(f'{n} Slots eingesetzt · {img} Bilder + {slots} Slots · docs/bild-prompts.md geschrieben')
+        k = sitemap_bilder()
+        print(f'{n} Slots eingesetzt · {img} Bilder + {slots} Slots · docs/bild-prompts.md geschrieben · '
+              f'{k} Bilder in sitemap.xml')
     sys.exit(1 if probs else 0)

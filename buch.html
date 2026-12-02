@@ -86,7 +86,7 @@
 .buy-bar .cta-btn{background:var(--gold);color:var(--ink);white-space:nowrap;padding:12px 18px;flex:none}
 @media(max-width:720px){.buy-bar.show{display:flex}body.has-buybar{padding-bottom:76px}}
 </style>
-<style id="m7-icon-css">.m7-icon{display:inline-block;width:1em;height:1em;vertical-align:-.125em;margin-right:.4em;flex:none;stroke:var(--m7-icon,#D4A574);fill:none;overflow:visible}</style>
+<style id="m7-icon-css">.m7-icon{display:inline-block;width:1em;height:1em;vertical-align:-.125em;margin-right:.4em;flex:none;stroke:var(--m7-icon,#D4A574);fill:none;overflow:visible}:where(img[width][height]){height:auto}</style>
 </head>
 <body>
 <div class="watermark-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
@@ -272,6 +272,7 @@ function applyBook(lang){
     if(B.untertitel&&B.untertitel.de){ld.alternativeHeadline=B.untertitel.de;ld.description=B.untertitel.de+". Mit kostenlosem VIP-Bereich für Leserinnen und Leser.";}
     if(A.name)ld.author.name=A.name;
     if(B.isbn)ld.isbn=B.isbn;else delete ld.isbn;
+    if(B.cover&&/^assets\/[\w\/.-]+$/.test(B.cover))ld.image=new URL(B.cover,location.href).href;
     const az=B.amazonDe||B.amazonCom;
     if(B.asin&&az){ld.offers={"@type":"Offer","url":az,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"Amazon"}};ld.identifier={"@type":"PropertyValue","propertyID":"ASIN","value":B.asin};}
     else{delete ld.offers;delete ld.identifier;}

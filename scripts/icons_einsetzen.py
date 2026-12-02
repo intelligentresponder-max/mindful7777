@@ -41,7 +41,9 @@ ARES = ('ares-transformation',)
 
 CSS_ID = 'm7-icon-css'
 CSS = ('.m7-icon{display:inline-block;width:1em;height:1em;vertical-align:-.125em;margin-right:.4em;'
-       'flex:none;stroke:var(--m7-icon,#D4A574);fill:none;overflow:visible}')
+       'flex:none;stroke:var(--m7-icon,#D4A574);fill:none;overflow:visible}'
+       # width/height an <img> (gegen Springen beim Laden) dürfen das Bild nie verzerren:
+       ':where(img[width][height]){height:auto}')
 CSS_ARES = ':root{--m7-icon:#FF4D00}'
 
 

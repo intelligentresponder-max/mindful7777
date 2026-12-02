@@ -47,6 +47,9 @@ Kapitel 1–3 = „Blick ins Buch“ bei Amazon (~10 %): kurz, stark, Mini-Übun
 - **Innenteil Schwarz-Weiß** (deutlich günstiger als Farbe bei KDP): jedes Bild vorher in Graustufen prüfen; Diagramme mit Linienstärke ≥ 0,5 pt und ohne reine Farbunterschiede.
 - **Menge:** 12 Kapitelbilder + ca. 8 Diagramme + 2–4 Hochformat-Bilder.
 - Bild-Prompts für die Website-Motive: `docs/bild-prompts.md` (gleiche Motive → Wiedererkennung Buch ↔ Website).
+- **Stand 02.12.2026:** Alle Buchbilder stehen mit Format, Alt-Text und Prompt in `assets/bilder.json` (Feld `buch`).
+  8 Diagramme sind fertig als SVG/PDF/PNG unter `buch/bilder/` (Kapitel 1–3 vollständig: Reiz-Reset, Beta-Theta, Vagus, Atemkurve).
+  Prompts und Stock-Suche: `docs/bild-auftrag.md`. Icons und Bild-Platzhalter im Manuskript: `docs/buch/manuskript-vorlage.md`.
 
 ## Cover (Richtung: Foto-Cover)
 - **Foto-Cover, glänzend** (Hochglanz bringt Fotos zum Leuchten). Keine Socke als Symbol.

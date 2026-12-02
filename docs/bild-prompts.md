@@ -37,8 +37,8 @@ Solange ein Slot nicht in `FERTIG` steht, ist er unsichtbar: kein kaputtes Bild,
 |---|---|
 | 16:9 | 1600 × 900 |
 | 4:3 | 1600 × 1200 |
-| 3:2 | 1500 × 1000 |
-| 1:1 | 1200 × 1200 |
+| 3:2 | 1600 × 1067 |
+| 1:1 | 1600 × 1600 |
 
 ## Alle Motive
 
@@ -289,7 +289,7 @@ Editorial photo of an adult sitting on a windowsill by an open window at dusk, s
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `blog11-karte` · Diagramm · 3:2 (1500 × 1000)
+### `blog11-karte` · Diagramm · 3:2 (1600 × 1067)
 
 - **Datei:** `assets/images/ki/blog11-karte.webp`
 - **Seiten:** `blog/11-emotionale-flashbacks.html` (1 Platzierung)
@@ -458,7 +458,7 @@ Cinematic editorial photo of an athlete standing in a dim stadium tunnel just be
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `erfolg-kreislauf` · Diagramm · 1:1 (1200 × 1200)
+### `erfolg-kreislauf` · Diagramm · 1:1 (1600 × 1600)
 
 - **Datei:** `assets/images/ki/erfolg-kreislauf.webp`
 - **Seiten:** `funnel/blog-erfolg-hypnose-en.html`, `funnel/blog-erfolg-hypnose.html` (2 Platzierungen)

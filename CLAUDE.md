@@ -216,16 +216,34 @@ if (!sessionStorage.getItem('vip-access')) {
 }
 ```
 
+## Icons und Bilder (Dauerregel seit 02.12.2026)
+- **Jede Überschrift bekommt mindestens ein Icon, das zeigt, worum es im Abschnitt geht** – Buch, Website,
+  Blog, PDFs, E-Mails, alle künftigen Texte.
+- **Jedes Kapitel und jeder längere Artikel hat Bilder, die den Text unterstützen.** Jedes Bild hat eine feste
+  ID, eine geklärte Lizenz und einen Alt-Text, der es blinden Menschen beschreibt.
+- Icons: Lucide (ISC), `assets/icons/`, Vokabular `assets/icons/vokabular.json`, einsetzen/prüfen mit
+  `python3 scripts/icons_einsetzen.py [--check]`. Tabu-Icons (Esoterik) siehe `docs/icons.md`.
+- Bilder: Manifest `assets/bilder.json` (einzige Quelle für ID, Lizenz, Alt DE/EN, Bildunterschrift).
+  Eine ID gilt für immer. Kein Hotlinking.
+- Prüfung: `python3 scripts/medien_check.py` (auch als GitHub Action bei jedem PR).
+
 ## Bild-Slots (seit 12/2026)
 - Geplante Bilder stehen als unsichtbare `<figure class="m7-bild" data-bild="ID">` in den Seiten.
-- Quelle + Prompts: `scripts/bild_slots.py` → erzeugt `docs/bild-prompts.md` (nicht von Hand ändern).
-- Bild fertig: `assets/images/ki/ID.webp` ablegen + ID in `assets/bild-slots.js` bei `FERTIG` eintragen.
+- Platzierung: `scripts/bild_slots.py` (PLATZ); Angaben je Bild: `assets/bilder.json`. Das Script schreibt
+  `docs/bild-prompts.md` und die Bild-Einträge in `sitemap.xml` (nicht von Hand ändern).
+- Prompts + kostenlose Stock-Suche für Web und Buch: `python3 scripts/bild_prompts.py` → `docs/bild-auftrag.md`.
+- Diagramme als SVG aus Code: `python3 scripts/diagramme.py` + `node scripts/buch-export.mjs`
+  (Buch: `buch/bilder/`, Icons fürs Buch/Kindle: `buch/icons/`).
+- Bild fertig: `assets/images/ki/ID.webp` (1600 px) + `ID-800.webp` ablegen, ID in `assets/bild-slots.js` bei
+  `FERTIG` eintragen, in `assets/bilder.json` status `fertig` + Lizenz setzen.
 
 ## Wichtige Einzeldateien
 
 - knowledge/verbotene_phrasen.md → VOR jedem Content-Output lesen
 - assets/buch-config.js → Launch-Schalter (Amazon-Links), einzige Pflegestelle fürs Buch
 - assets/style.css → VOR Stil-Änderungen lesen
+- docs/icons.md → Icon- und Bildregeln, Werkzeuge
+- assets/bilder.json → alle Bilder mit Lizenz und Alt-Text
 - docs/mehrsprachigkeit.md → Sprachumschaltung, hreflang, Screenreader (neue Seiten)
 - docs/content-workflow.md → Ablauf + SEO-Pflichtfelder für neue Inhalte
 - sessions/leo7.html → PRIVAT, niemals verlinken

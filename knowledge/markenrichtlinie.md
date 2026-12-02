@@ -1,7 +1,7 @@
 ---
 zweck: Markenrichtlinie mindful7777 — Ton, Sprache, Design, Pflichtbestandteile
 agenten: content, visual, coaching
-stand: 01.12.2026
+stand: 02.12.2026
 verantwortlich: André
 quellen: CLAUDE.md, knowledge/disclaimer.md, knowledge/discord-onboarding-ffm777.md
 ---
@@ -54,6 +54,18 @@ Verbotsliste: `knowledge/verbotene_phrasen.md` (vor jedem Output prüfen).
 - Bilder nur lokal gehostet (`assets/images/stock/`, Nachweis in `CREDITS.md`), keine Logos/Marken Dritter;
   Alt-Text beschreibt, was zu sehen ist.
 - Klickflächen mindestens 44 × 44 px (Padding, nicht Schriftgröße).
+
+### Icons und Bilder (Dauerregel seit 02.12.2026)
+
+- **Jede Überschrift bekommt mindestens ein Icon, das zeigt, worum es im Abschnitt geht.** Das gilt für das
+  Amazon-Buch, die Website, den Blog, PDFs, E-Mails und alle künftigen Texte.
+- **Jedes Kapitel und jeder längere Artikel hat Bilder, die den Text unterstützen.** Jedes Bild hat eine feste ID,
+  eine geklärte Lizenz und einen Alt-Text, der es blinden Menschen beschreibt.
+- Icon-Set: Lucide (ISC), selbst gehostet in `assets/icons/`. Gleiches Thema = immer dasselbe Icon
+  (`assets/icons/vokabular.json`). Tabu: `sparkles`, `wand-sparkles`, `gem`, `flame`, `infinity`, `eye`,
+  `sun-moon`, `orbit`, `flower` – nichts, was nach Magie, Aura oder Kosmos aussieht.
+- Alle Bilder stehen in `assets/bilder.json` (Lizenz, Alt-Text DE/EN). Diagramme als SVG aus Code.
+- Details und Werkzeuge: `docs/icons.md`.
 
 ## 5. Sub-Brand Ares Transformation
 

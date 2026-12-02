@@ -27,6 +27,10 @@ window.MINDFUL_BUCH = {
   isbn: '',
   asin: '',
 
+  // Cover-Bild (Pfad relativ zur Website, z. B. 'assets/images/ki/buch-cover.webp', ID buch-cover in assets/bilder.json).
+  // Leer = Titelkarte og-buch.jpg. Wird als "image" ins Book-JSON-LD auf buch.html übernommen.
+  cover: '',
+
   // Inhaltsverzeichnis für „Blick ins Buch“ – z. B. ['Kapitel 1: Der Anker', …]
   // oder zweisprachig: [{ de: 'Kapitel 1: Der Anker', en: 'Chapter 1: The anchor' }, …]
   // icon = Name aus assets/icons/vokabular.json (Datei assets/icons/<icon>.svg). Quelle: docs/buch/gliederung.md

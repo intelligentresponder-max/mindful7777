@@ -54,6 +54,9 @@ def wrap(svg_body, mode, title, desc):
     w, h = SIZE[mode]
     th = THEMES[mode]
     dims = 'width="114mm" height="60mm"' if mode == 'buch' else f'width="{w}" height="{h}"'
+    if mode == 'buch':
+        # Druck: 1 px = 114 mm / 1346 ≈ 0,085 mm. 3 px ≈ 0,72 pt → keine Linie unter 0,5 pt
+        svg_body = re.sub(r'stroke-width="2"', 'stroke-width="3"', svg_body)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" {dims} role="img" '
             f'aria-labelledby="t d">\n<title id="t">{title}</title>\n<desc id="d">{desc}</desc>\n'
             f'<rect width="{w}" height="{h}" fill="{th["bg"]}"/>\n{svg_body}\n</svg>\n')
