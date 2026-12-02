@@ -103,7 +103,9 @@
   footer{border-top:1px solid var(--glass-border);padding:40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
   .footer-logo{font-family:"Bebas Neue",sans-serif;font-size:1.2rem;letter-spacing:.15em}
   .footer-logo span{color:var(--orange)}
-  .footer-links{display:flex;gap:24px;list-style:none}
+  .footer-links{display:flex;flex-wrap:wrap;gap:12px 24px;list-style:none}
+  @media(max-width:480px){footer{padding:32px 20px}.footer-links{justify-content:center}}
+  @media(max-width:360px){.hero-title{font-size:3.4rem}.section-title{font-size:2.5rem}}
   .footer-links a{font-size:.75rem;letter-spacing:.1em;opacity:.7;text-transform:uppercase;transition:opacity .2s}
   .footer-links a:hover{opacity:1}
   .footer-copy{font-family:"Space Mono",monospace;font-size:.6rem;opacity:.6;letter-spacing:.1em}
