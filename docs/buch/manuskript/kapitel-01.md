@@ -1,19 +1,19 @@
 <!--
-Das mindful7777-Protokoll · Kapitel 1 · ENTWURF 1 (Claude, 02.12.2026) · zur Korrektur durch André
+Das mindful7777-Protokoll · Kapitel 1 · ENTWURF 2 (Claude, 02.12.2026) · zur Korrektur durch André
 Grundlage: docs/buch/gliederung.md (Teil I „Verstehen“, Kapitel 1–3 = „Blick ins Buch“: kurz, stark),
 knowledge/markenrichtlinie.md, knowledge/verbotene_phrasen.md, blog/05 (Pawlow), blog/07 (Sock-Anchor).
-Einstieg: „Einstieg A“ ist freigegeben, liegt aber nicht im Repo. Der Einstieg unten ist ein Platzhalter-Vorschlag;
-André ersetzt ihn durch Einstieg A oder gibt ihn frei.
+Einstieg: neu geschrieben am 02.12.2026 (Andrés Vorgabe: fehlender Inhalt → neu beginnen, nicht warten).
 Umfang: ca. 1.600 Wörter (Ziel für Kap. 1–3 zusammen: ca. 10 % des Buchs).
-Icons: <!-- icon: … --> über jeder Überschrift (docs/icons.md). Bilder: <!-- bild: ID --> (assets/bilder.json).
+Icons: Kommentar „icon: name“ über jeder Überschrift (docs/icons.md). Bilder: Kommentar „bild: ID“ (assets/bilder.json).
 -->
+
+<!-- icon: brain -->
+# Teil I · Verstehen
 
 <!-- icon: brain -->
 # Kapitel 1: Kein Zufall: Ruhe als Reflex
 
 <!-- bild: blog05-glocke -->
-
-<!-- EINSTIEG (Platzhalter – durch „Einstieg A“ ersetzen oder freigeben) -->
 
 Mach es dir ganz bequem.
 
