@@ -64,6 +64,7 @@ Kapitel 1–3 = „Blick ins Buch“ bei Amazon (~10 %): kurz, stark, Mini-Übun
 - Name in KDP-Metadaten, auf dem Cover und auf `buch.html` (JSON-LD `author`) muss übereinstimmen.
 
 ## Offene To-dos (Priorität)
+0. **Kapitel 1 Entwurf 1** liegt in `docs/buch/manuskript/kapitel-01.md` (02.12.2026) – André korrigiert, Einstieg A einsetzen
 1. Inspirationsbilder hochladen → Cover-Entwurf
 2. ~~Dritte Sprache fürs Vorwort~~ → Französisch (entschieden)
 3. ✚-Begriffe im Glossar freigeben
