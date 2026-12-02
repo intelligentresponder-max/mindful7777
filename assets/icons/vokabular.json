@@ -1,0 +1,900 @@
+{
+ "_hinweis": "Festes Icon-Vokabular: gleiches Thema = immer dasselbe Icon. Reihenfolge zählt (spezifisch vor allgemein). stichworte = reguläre Ausdrücke, geprüft gegen den kleingeschriebenen Überschriftentext (DE + EN). Pflege: Thema ergänzen, dann python3 scripts/icons_einsetzen.py ausführen. Set + Lizenz: docs/icons.md",
+ "set": "lucide-static",
+ "version": "1.85.0",
+ "lizenz": "ISC (assets/icons/LICENSE-lucide.txt)",
+ "tabu": [
+  "sparkles",
+  "wand-sparkles",
+  "gem",
+  "flame",
+  "infinity",
+  "eye",
+  "sun-moon",
+  "orbit",
+  "flower"
+ ],
+ "themen": {
+  "glossar": {
+   "icon": "book-a",
+   "de": "Glossar",
+   "en": "Glossary",
+   "stichworte": [
+    "glossar",
+    "glossary"
+   ]
+  },
+  "quellen": {
+   "icon": "book-marked",
+   "de": "Quellen",
+   "en": "Sources",
+   "stichworte": [
+    "quellen",
+    "where this comes from",
+    "sources"
+   ]
+  },
+  "faq": {
+   "icon": "circle-help",
+   "de": "FAQ / Frage",
+   "en": "FAQ / question",
+   "stichworte": [
+    "^faq",
+    "themen interessieren",
+    "topics matter"
+   ]
+  },
+  "akut": {
+   "icon": "life-buoy",
+   "de": "Akut / Notfall",
+   "en": "Acute / emergency",
+   "stichworte": [
+    "akut",
+    "notfall",
+    "flashback",
+    "fawn",
+    "überflutet",
+    "akutschritte"
+   ]
+  },
+  "sicherheit": {
+   "icon": "shield-alert",
+   "de": "Disclaimer / Sicherheit",
+   "en": "Disclaimer / safety",
+   "stichworte": [
+    "wichtig vorab",
+    "sicherheit",
+    "safety",
+    "disclaimer",
+    "achtung"
+   ]
+  },
+  "hypnose-frage": {
+   "icon": "armchair",
+   "de": "Hypnose / Trance",
+   "en": "Hypnosis / trance",
+   "stichworte": [
+    "was ist hypnose",
+    "what is hypnosis"
+   ]
+  },
+  "grenzen": {
+   "icon": "ban",
+   "de": "Grenzen: was es nicht ist",
+   "en": "Limits: what it isn't",
+   "stichworte": [
+    "nicht ist",
+    "nicht kann",
+    "nicht erwarten",
+    "nicht verspreche",
+    "nicht bedeutet",
+    "was es nicht",
+    "isn.t",
+    "is not",
+    "cannot",
+    "not expect",
+    "doesn.t mean",
+    "mythen",
+    "esoterisch\\?",
+    "^zuerst$",
+    "^first$",
+    "myths"
+   ]
+  },
+  "vip": {
+   "icon": "key-round",
+   "de": "VIP / Leser-Bonus",
+   "en": "VIP / reader bonus",
+   "stichworte": [
+    "vip",
+    "zugang",
+    "so kommst du rein",
+    "leser-bonus",
+    "access"
+   ]
+  },
+  "rezensionen": {
+   "icon": "message-square-quote",
+   "de": "Stimmen / Zitate",
+   "en": "Voices / quotes",
+   "stichworte": [
+    "leser auf amazon",
+    "praktiker sagen",
+    "practitioners say",
+    "research says",
+    "forschung sagt"
+   ]
+  },
+  "autor": {
+   "icon": "user-round",
+   "de": "Autor / Person",
+   "en": "Author / person",
+   "stichworte": [
+    "autor",
+    "author",
+    "andré schwarz",
+    "about you",
+    "über mich"
+   ]
+  },
+  "buch": {
+   "icon": "book-open",
+   "de": "Buch",
+   "en": "Book",
+   "stichworte": [
+    "buch",
+    "\\bbook\\b(?! a )",
+    "mindful7777-protokoll",
+    "e-book",
+    "ebook",
+    "nach dem lesen"
+   ]
+  },
+  "blog": {
+   "icon": "newspaper",
+   "de": "Blog / Artikel",
+   "en": "Blog / articles",
+   "stichworte": [
+    "^blog$",
+    "neue artikel",
+    "new articles"
+   ]
+  },
+  "kontakt": {
+   "icon": "mail",
+   "de": "Kontakt / E-Mail",
+   "en": "Contact / e-mail",
+   "stichworte": [
+    "e-mail",
+    "newsletter",
+    "^kontakt$",
+    "^contact$",
+    "per mail"
+   ]
+  },
+  "community": {
+   "icon": "users",
+   "de": "Community",
+   "en": "Community",
+   "stichworte": [
+    "club",
+    "community",
+    "discord",
+    "who this is for",
+    "wer es nutzt",
+    "who uses",
+    "athleten, die",
+    "athletes who",
+    "welche athleten",
+    "which athletes",
+    "drei situationen",
+    "generationen"
+   ]
+  },
+  "gluecksrad": {
+   "icon": "ferris-wheel",
+   "de": "Glücksrad",
+   "en": "Wheel",
+   "stichworte": [
+    "glücksrad",
+    "dreh dir"
+   ]
+  },
+  "bonus": {
+   "icon": "gift",
+   "de": "Bonus / was du bekommst",
+   "en": "Bonus / what you get",
+   "stichworte": [
+    "bonus",
+    "was du bekommst",
+    "what you receive",
+    "bundle"
+   ]
+  },
+  "werkzeuge": {
+   "icon": "wrench",
+   "de": "Werkzeuge / Vorlagen",
+   "en": "Tools / templates",
+   "stichworte": [
+    "werkzeug",
+    "vorlagen",
+    "tool",
+    "extraktor",
+    "builder",
+    "pdf"
+   ]
+  },
+  "audio": {
+   "icon": "headphones",
+   "de": "Audio / geführte Session",
+   "en": "Audio / guided session",
+   "stichworte": [
+    "audio",
+    "geführte",
+    "guided",
+    "kopfhörer"
+   ]
+  },
+  "reichweite": {
+   "icon": "globe",
+   "de": "Reichweite",
+   "en": "Reach",
+   "stichworte": [
+    "reichweite",
+    "global"
+   ]
+  },
+  "sinne": {
+   "icon": "ear",
+   "de": "Sinneskanal",
+   "en": "Sensory channel",
+   "stichworte": [
+    "auditiv",
+    "sinnes",
+    "sensor"
+   ]
+  },
+  "fernsitzung": {
+   "icon": "video",
+   "de": "Fernsitzung / Aufzeichnung",
+   "en": "Remote session / recording",
+   "stichworte": [
+    "fernsitzung",
+    "remote",
+    "online",
+    "aufzeichnung",
+    "recording",
+    "sitzung"
+   ]
+  },
+  "plattform": {
+   "icon": "monitor",
+   "de": "Plattform / Technik",
+   "en": "Platform / tech",
+   "stichworte": [
+    "plattform",
+    "platform",
+    "technical requirements",
+    "technische"
+   ]
+  },
+  "zuhause": {
+   "icon": "house",
+   "de": "Zu Hause / ohne Anreise",
+   "en": "At home / no travel",
+   "stichworte": [
+    "zu hause",
+    "from home",
+    "reisezeit",
+    "travel"
+   ]
+  },
+  "wissenschaft": {
+   "icon": "flask-conical",
+   "de": "Forschung / Wissenschaft",
+   "en": "Research / science",
+   "stichworte": [
+    "wissenschaft",
+    "science",
+    "forschung",
+    "research",
+    "biologie",
+    "biology",
+    "neurolog"
+   ]
+  },
+  "zahlen": {
+   "icon": "chart-line",
+   "de": "Verlauf / Ergebnis",
+   "en": "Progress / results",
+   "stichworte": [
+    "zahlen",
+    "verlauf",
+    "ergebnis",
+    "langfristig",
+    "zeitleiste",
+    "timeline",
+    "zustände während",
+    "states during",
+    "erfolgskreislauf",
+    "success cycle",
+    "wächst mit"
+   ]
+  },
+  "messen": {
+   "icon": "ruler",
+   "de": "Messen / Messpunkt",
+   "en": "Measuring",
+   "stichworte": [
+    "messung",
+    "messen",
+    "messpunkt",
+    "measur",
+    "messbar"
+   ]
+  },
+  "hrv": {
+   "icon": "heart-pulse",
+   "de": "HRV / Puls",
+   "en": "HRV / pulse",
+   "stichworte": [
+    "hrv",
+    "puls",
+    "pulse",
+    "herzrate"
+   ]
+  },
+  "kalibrierung": {
+   "icon": "sliders-horizontal",
+   "de": "Kalibrierung",
+   "en": "Calibration",
+   "stichworte": [
+    "kalibrier",
+    "calibrat"
+   ]
+  },
+  "morgen": {
+   "icon": "sunrise",
+   "de": "Morgen-Stack",
+   "en": "Morning stack",
+   "stichworte": [
+    "morgen",
+    "morning"
+   ]
+  },
+  "schlaf": {
+   "icon": "moon",
+   "de": "Schlaf-Anker",
+   "en": "Sleep anchor",
+   "stichworte": [
+    "schlaf",
+    "sleep"
+   ]
+  },
+  "stack": {
+   "icon": "layers-3",
+   "de": "7-Protokolle-Stack",
+   "en": "7-protocol stack",
+   "stichworte": [
+    "stack",
+    "7 protokolle",
+    "7-protokolle",
+    "7-protocol",
+    "deep-stack",
+    "architektur",
+    "architecture"
+   ]
+  },
+  "plan": {
+   "icon": "notebook-pen",
+   "de": "21-Tage-Plan / Notizen",
+   "en": "21-day plan / notes",
+   "stichworte": [
+    "21",
+    "konditionierungsphase",
+    "conditioning phase",
+    "trainingsplan",
+    "training plan",
+    "notfallkarte",
+    "notizen",
+    "wann und wie oft",
+    "when and how often",
+    "für heute"
+   ]
+  },
+  "konditionierung": {
+   "icon": "bell-ring",
+   "de": "Konditionierung (Pavlov)",
+   "en": "Conditioning (Pavlov)",
+   "stichworte": [
+    "konditionier",
+    "condition",
+    "pawlow",
+    "pavlov",
+    "reflex",
+    "reiz",
+    "trigger"
+   ]
+  },
+  "vagus": {
+   "icon": "activity",
+   "de": "Vagus-Nerv / Nervensystem",
+   "en": "Vagus nerve / nervous system",
+   "stichworte": [
+    "vagus",
+    "nervensystem",
+    "nervous system",
+    "parasympath",
+    "sympath",
+    "physiolog",
+    "körper",
+    "body",
+    "schalter",
+    "switch",
+    "modi",
+    "modes"
+   ]
+  },
+  "atmung": {
+   "icon": "wind",
+   "de": "Atmung",
+   "en": "Breathing",
+   "stichworte": [
+    "atm",
+    "atem",
+    "breath",
+    "ausatmen",
+    "4-6",
+    "4-7-8"
+   ]
+  },
+  "wellen": {
+   "icon": "audio-waveform",
+   "de": "Gehirnwellen Beta / Alpha / Theta",
+   "en": "Brainwaves beta / alpha / theta",
+   "stichworte": [
+    "theta",
+    "beta",
+    "alpha",
+    "wellen",
+    "waves",
+    "stase",
+    "stasis"
+   ]
+  },
+  "stress": {
+   "icon": "gauge",
+   "de": "Stress / Cortisol",
+   "en": "Stress / cortisol",
+   "stichworte": [
+    "stress",
+    "cortisol",
+    "dauerzustand",
+    "dauerlauf",
+    "angst",
+    "anxiety",
+    "nervosität",
+    "schon lange schwer"
+   ]
+  },
+  "anker": {
+   "icon": "anchor",
+   "de": "Anker",
+   "en": "Anchor",
+   "stichworte": [
+    "anker",
+    "anchor",
+    "socke",
+    "sock",
+    "verankern",
+    "anchoring"
+   ]
+  },
+  "timer": {
+   "icon": "timer",
+   "de": "90 Sekunden / Timer",
+   "en": "90 seconds / timer",
+   "stichworte": [
+    "sekunden",
+    "seconds",
+    "minuten",
+    "minute",
+    "\\bmin\\b",
+    "timer"
+   ]
+  },
+  "abend": {
+   "icon": "sunset",
+   "de": "Abend / After Work",
+   "en": "Evening / after work",
+   "stichworte": [
+    "abend",
+    "evening",
+    "after-work",
+    "after work",
+    "afterwork",
+    "tag ist vorbei",
+    "day is done",
+    "tonight",
+    "heute nacht"
+   ]
+  },
+  "erholung": {
+   "icon": "bed",
+   "de": "Erholung / Regeneration",
+   "en": "Recovery",
+   "stichworte": [
+    "erholung",
+    "regeneration",
+    "recovery",
+    "ruhen",
+    "rest deeper",
+    "lounge",
+    "entspannt"
+   ]
+  },
+  "arbeit": {
+   "icon": "laptop",
+   "de": "Arbeit / Input-Fenster",
+   "en": "Work / input windows",
+   "stichworte": [
+    "input",
+    "\\barbeit\\b",
+    "\\bwork\\b",
+    "high-performer"
+   ]
+  },
+  "sport": {
+   "icon": "dumbbell",
+   "de": "Bewegung / Sport",
+   "en": "Movement / sport",
+   "stichworte": [
+    "sport",
+    "athlet",
+    "bewegung",
+    "movement",
+    "disziplin",
+    "discipline",
+    "training"
+   ]
+  },
+  "erfolg": {
+   "icon": "trophy",
+   "de": "Erfolg / Stärke",
+   "en": "Success / strength",
+   "stichworte": [
+    "erfolg",
+    "success",
+    "stärke",
+    "strength",
+    "gewinnt",
+    "wins",
+    "vorteil",
+    "edge",
+    "vertrauen",
+    "confidence",
+    "peak"
+   ]
+  },
+  "fokus": {
+   "icon": "target",
+   "de": "Fokus",
+   "en": "Focus",
+   "stichworte": [
+    "fokus",
+    "focus",
+    "konzentration",
+    "concentration",
+    "präsenz",
+    "presence",
+    "klarer denken",
+    "think clearer",
+    "visualis",
+    "rehearsal"
+   ]
+  },
+  "reset": {
+   "icon": "rotate-ccw",
+   "de": "Reset",
+   "en": "Reset",
+   "stichworte": [
+    "reset",
+    "umschalten",
+    "umzuschalten",
+    "rückführung",
+    "return",
+    "weg hinaus",
+    "gegensteuer",
+    "shift"
+   ]
+  },
+  "sprache": {
+   "icon": "message-square-text",
+   "de": "Sprache / NLP",
+   "en": "Language / NLP",
+   "stichworte": [
+    "sprach",
+    "nlp",
+    "language",
+    "übersetzung",
+    "translation",
+    "einwände",
+    "objection",
+    "abschluss",
+    "close",
+    "closing",
+    "rapport",
+    "story",
+    "vorannahmen",
+    "presupposition",
+    "muster",
+    "pattern",
+    "präsentation",
+    "presentation",
+    "bedarf",
+    "needs",
+    "nachfassen",
+    "follow-up",
+    "schmerz",
+    "pain",
+    "freund",
+    "suggestion",
+    "verkauf",
+    "sales"
+   ]
+  },
+  "geste": {
+   "icon": "hand",
+   "de": "Geste / Kinästhetisch",
+   "en": "Gesture / kinaesthetic",
+   "stichworte": [
+    "geste",
+    "gesture",
+    "kinästhetisch",
+    "hand"
+   ]
+  },
+  "bild": {
+   "icon": "image",
+   "de": "Visuell / Look",
+   "en": "Visual / look",
+   "stichworte": [
+    "visuell",
+    "^visual$",
+    "^look",
+    "lookbook"
+   ]
+  },
+  "kleidung": {
+   "icon": "shirt",
+   "de": "Weiße Socke / Stil",
+   "en": "White sock / style",
+   "stichworte": [
+    "weiße socke",
+    "weisse socken",
+    "white socks",
+    "classic",
+    "minimal man",
+    "off-duty",
+    "zieh dich",
+    "sauberkeit",
+    "frische",
+    "selbstsicher"
+   ]
+  },
+  "gewohnheit": {
+   "icon": "repeat",
+   "de": "Wiederholen / Gewohnheit",
+   "en": "Repeat / habit",
+   "stichworte": [
+    "wiederhol",
+    "repeat",
+    "gewohnheit",
+    "habit",
+    "ritual"
+   ]
+  },
+  "schritte": {
+   "icon": "footprints",
+   "de": "Schritt für Schritt",
+   "en": "Step by step",
+   "stichworte": [
+    "schritt",
+    "step",
+    "phase",
+    "so funktioniert",
+    "how it works",
+    "so baust",
+    "how to",
+    "so arbeitest",
+    "so nutzt",
+    "how you can",
+    "wie du",
+    "anwendungen",
+    "uses for",
+    "versionen",
+    "versions",
+    "techniken",
+    "techniques",
+    "praxis",
+    "practice",
+    "in aktion",
+    "in use",
+    "wo hypnose",
+    "where hypnosis",
+    "induktion",
+    "induction",
+    "vertiefung",
+    "deepening",
+    "eintritt",
+    "entry",
+    "moment"
+   ]
+  },
+  "checkliste": {
+   "icon": "clipboard-list",
+   "de": "Pre-Talk / Checkliste",
+   "en": "Pre-talk / checklist",
+   "stichworte": [
+    "vorbereitung",
+    "preparation",
+    "pre-talk",
+    "set-up",
+    "rahmen",
+    "frame",
+    "bevor",
+    "before",
+    "fragen",
+    "questions",
+    "profil",
+    "profile",
+    "quiz"
+   ]
+  },
+  "uebersicht": {
+   "icon": "layout-grid",
+   "de": "Überblick",
+   "en": "Overview",
+   "stichworte": [
+    "überblick",
+    "overview",
+    "alle protokolle",
+    "wissens-cluster",
+    "protokolle$",
+    "mentale protokolle"
+   ]
+  },
+  "weg": {
+   "icon": "compass",
+   "de": "Orientierung / Weg",
+   "en": "Orientation / path",
+   "stichworte": [
+    "finde deinen weg",
+    "find your way"
+   ]
+  },
+  "cta": {
+   "icon": "circle-arrow-right",
+   "de": "Nächster Schritt",
+   "en": "Next step",
+   "stichworte": [
+    "bereit",
+    "ready",
+    "starte",
+    "start",
+    "jetzt ausprobieren",
+    "try it",
+    "lieber erst",
+    "prefer",
+    "anfordern",
+    "ausprobieren",
+    "willst du",
+    "raus aus",
+    "join",
+    "scale",
+    "book a"
+   ]
+  },
+  "protokoll": {
+   "icon": "list-checks",
+   "de": "Protokoll-Box",
+   "en": "Protocol box",
+   "stichworte": [
+    "protokoll",
+    "protocol",
+    "regel",
+    "rule"
+   ]
+  },
+  "fokus-zeit": {
+   "icon": "calendar-check",
+   "de": "Tagesplan",
+   "en": "Day plan",
+   "stichworte": [
+    "heute",
+    "today"
+   ]
+  },
+  "hypnose": {
+   "icon": "armchair",
+   "de": "Hypnose / Trance",
+   "en": "Hypnosis / trance",
+   "stichworte": [
+    "hypnose",
+    "hypnosis",
+    "trance",
+    "unterbewusst",
+    "was ist",
+    "what is"
+   ]
+  },
+  "grundlagen": {
+   "icon": "brain",
+   "de": "Grundlagen / Gehirn",
+   "en": "Basics / brain",
+   "stichworte": [
+    "grundlag",
+    "basics",
+    "gehirn",
+    "brain",
+    "grundbegriffe",
+    "warum",
+    "why",
+    "was .* leiste",
+    "wofür",
+    "what .* does",
+    "entdeckte"
+   ]
+  },
+  "kapitel": {
+   "icon": "book-open",
+   "de": "Kapitel",
+   "en": "Chapter",
+   "stichworte": []
+  },
+  "messpunkt-box": {
+   "icon": "ruler",
+   "de": "Messpunkt-Box",
+   "en": "Measuring box",
+   "stichworte": []
+  },
+  "achtung-box": {
+   "icon": "shield-alert",
+   "de": "Achtung-Box",
+   "en": "Caution box",
+   "stichworte": []
+  }
+ },
+ "seiten": {
+  "_hinweis": "Standard-Thema je Seite, falls kein Stichwort passt. Fehlt eine Seite hier, gilt _standard.",
+  "_standard": "grundlagen",
+  "ares-transformation.html": "vagus",
+  "ares-transformation-en.html": "vagus",
+  "mindful7777_lookbook.html": "kleidung",
+  "verkaufsgespraech-als-copy.html": "sprache",
+  "sporthypnose.html": "sport",
+  "sporthypnose-en.html": "sport",
+  "stack-guide.html": "stack",
+  "stack-guide-en.html": "stack",
+  "buch.html": "buch",
+  "vip.html": "vip",
+  "glossar.html": "glossar",
+  "blog/fernsitzungen.html": "fernsitzung",
+  "fernsitzungen.html": "fernsitzung",
+  "blog/blog-remote-sessions-en.html": "fernsitzung",
+  "blog/09-trance-profil-onboarding.html": "checkliste",
+  "funnel/quiz.html": "checkliste",
+  "onboarding-fragebogen.html": "checkliste",
+  "blog/10-wenn-es-lange-schwer-ist.html": "stress",
+  "blog/11-emotionale-flashbacks.html": "akut",
+  "gluecksrad.html": "gluecksrad",
+  "mindful7777-pdf-maker.html": "werkzeuge",
+  "audio-extractor.html": "werkzeuge",
+  "sock-anchor-ebook.html": "hypnose",
+  "lead-magnet.html": "anker",
+  "teaser-sock-anker.html": "anker",
+  "sock-anchor-protocol.html": "anker",
+  "index.html": "protokoll",
+  "blog/index.html": "protokoll"
+ }
+}

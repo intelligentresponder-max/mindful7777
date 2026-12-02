@@ -29,7 +29,21 @@ window.MINDFUL_BUCH = {
 
   // Inhaltsverzeichnis für „Blick ins Buch“ – z. B. ['Kapitel 1: Der Anker', …]
   // oder zweisprachig: [{ de: 'Kapitel 1: Der Anker', en: 'Chapter 1: The anchor' }, …]
-  kapitel: [],
+  // icon = Name aus assets/icons/vokabular.json (Datei assets/icons/<icon>.svg). Quelle: docs/buch/gliederung.md
+  kapitel: [
+    { icon: 'brain',              de: 'Kein Zufall: Ruhe als Reflex', en: 'Not luck: calm as a reflex' },
+    { icon: 'audio-waveform',     de: 'Beta, Alpha, Theta: Was dein Gehirn beim Umschalten tut', en: 'Beta, alpha, theta: what your brain does when it shifts' },
+    { icon: 'activity',           de: 'Der Vagus-Nerv: dein eingebauter Ruhe-Schalter', en: 'The vagus nerve: your built-in calm switch' },
+    { icon: 'heart-pulse',        de: 'Messbar machen: Ruhepuls, HRV und dein Ausgangswert', en: 'Make it measurable: resting pulse, HRV and your baseline' },
+    { icon: 'bell-ring',          de: 'Vom Reiz zum Reset: Konditionierung für dich', en: 'From stimulus to reset: conditioning for you' },
+    { icon: 'timer',              de: 'Das Sock-Anchor-Protokoll: 90 Sekunden, Schritt für Schritt', en: 'The Sock-Anchor protocol: 90 seconds, step by step' },
+    { icon: 'notebook-pen',       de: '21 Tage Konditionierung – und was tun, wenn es hakt', en: '21 days of conditioning – and what to do when it sticks' },
+    { icon: 'layers-3',           de: 'Der 7-Protokolle-Stack und deine Kalibrierung', en: 'The 7-protocol stack and your calibration' },
+    { icon: 'target',             de: 'Fokus und Stress: Morgen-Stack, Präsenz-Reset, Atem-Protokoll, Input-Fenster', en: 'Focus and stress: morning stack, presence reset, breath protocol, input windows' },
+    { icon: 'moon',               de: 'Erholung: Bewegungs-Reset und Schlaf-Anker', en: 'Recovery: movement reset and sleep anchor' },
+    { icon: 'clipboard-list',     de: 'Rahmen vor Technik: Pre-Talk, Set-Up, Induktion', en: 'Frame before technique: pre-talk, set-up, induction' },
+    { icon: 'dumbbell',           de: 'Im Sport, im Alltag, fürs Leben', en: 'In sport, in everyday life, for life' }
+  ],
 
   // NUR echte Amazon-Rezensionen mit Quelle, z. B.
   // { text: '…', name: 'Vorname', quelle: 'Amazon.de', url: 'https://www.amazon.de/gp/customer-reviews/…' }
