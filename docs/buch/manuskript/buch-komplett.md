@@ -144,7 +144,7 @@ Die einfachste Messung kostet nichts: Wie angespannt fühlst du dich gerade, auf
 <!-- icon: shield-alert -->
 ## Was dieses Buch ist und was nicht
 
-Dieses Buch ist ein Trainingsbuch für mehr Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Behandlung. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest oder akut belastet bist, sprich bitte zuerst mit einer Fachperson. In Deutschland erreichst du die Telefonseelsorge kostenlos und rund um die Uhr unter 0800 111 0 111.
+Dieses Buch ist ein Trainingsbuch für mehr Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Behandlung. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest oder akut belastet bist, sprich bitte zuerst mit einer Fachperson. Kostenlos und rund um die Uhr erreichst du die Telefonseelsorge in Deutschland unter 0800 111 0 111, in Österreich unter 142 und in der Schweiz die Dargebotene Hand unter 143.
 
 Jede Übung in diesem Buch ist ein Angebot. Du entscheidest, was du ausprobierst, und du kannst jede Übung jederzeit beenden: Augen öffnen, normal weiteratmen, fertig.
 
@@ -170,7 +170,7 @@ Mehr nicht. Du brauchst für dieses Kapitel weder Socke noch Smartwatch. Nur ein
 <!-- icon: ruler -->
 ### Messpunkt
 
-- **Anspannung von 1 bis 10**, heute Abend vor dem Schlafengehen. Trag den Wert in die erste Zeile der HRV-Tabelle im Anhang ein (Spalte „Notiz“). Das ist dein erster Ausgangspunkt. In Kapitel 4 kommen Ruhepuls und HRV dazu.
+- **Anspannung von 1 bis 10**, heute Abend vor dem Schlafengehen. Trag den Wert in die erste Zeile der HRV-Tabelle im Anhang ein (Spalte „Anspannung“). Das ist dein erster Ausgangspunkt. In Kapitel 4 kommen Ruhepuls und HRV dazu.
 
 <!-- Ende Kapitel 1 · Überleitung zu Kapitel 2: „Was passiert in deinem Kopf, wenn der Reset einsetzt? Dein Gehirn schaltet um, und dieses Umschalten lässt sich messen.“ -->
 
@@ -192,9 +192,9 @@ Das ist im Kern die Idee dieses Kapitels: **Dein Zustand hat einen Takt.** Und d
 <!-- icon: audio-waveform -->
 ## Die vier Bänder, die du kennen solltest
 
-Fachleute teilen die Gehirnwellen nach ihrer Frequenz ein, also danach, wie oft pro Sekunde eine Welle schwingt. Angegeben wird das in Hertz (Hz).
+Fachleute teilen die Gehirnwellen danach ein, wie oft pro Sekunde eine Welle schwingt. Angegeben wird das in Hertz (Hz).
 
-| Band | Frequenz | Typischer Zustand |
+| Band | Hertz (Hz) | Typischer Zustand |
 |---|---|---|
 | **Beta** | 13–30 Hz | wach, konzentriert, aktiv, bei Daueranspannung auch Grübeln |
 | **Alpha** | 8–13 Hz | wach und entspannt, Augen geschlossen, ruhige Aufmerksamkeit |
@@ -231,7 +231,7 @@ Das Sock-Anchor-Protokoll ist deshalb so gebaut, dass du zuerst in diesen ruhige
 <!-- icon: ban -->
 ## Was du nicht glauben musst
 
-Rund um Gehirnwellen kursieren viele Versprechen: Musik, die dich in Minuten in Theta bringt, Frequenzen, die angeblich heilen, Geräte, die deinen Geist optimieren. Dieses Buch macht keine solchen Versprechen.
+Rund um Gehirnwellen kursieren viele Versprechen: Musik, die dich in Minuten in Theta bringt, Töne mit angeblicher Wunderwirkung, Geräte, die deinen Geist optimieren. Dieses Buch macht keine solchen Versprechen.
 
 Was gut belegt ist: Entspannung, geschlossene Augen und ruhige Atmung verändern die Mischung der Gehirnwellen messbar. Was du mit diesem Buch trainierst, ist dein Zugang zu diesem Wechsel. Ob du dabei Alpha, Theta oder beides erreichst, kannst du ohne Labor nicht genau sagen, und das musst du auch nicht. Entscheidend ist, was du an Puls, HRV und deinem eigenen Erleben messen kannst. Darum geht es in Kapitel 4.
 
@@ -937,8 +937,8 @@ Du hast jetzt einen Anker, der funktioniert. Damit hast du das kürzeste und wic
 
 | # | Protokoll | Wofür | Dauer | Kapitel |
 |---|---|---|---|---|
-| 1 | Präsenz-Reset | Aufmerksamkeit zurückholen beim Aufgabenwechsel | 60 s | 9 |
-| 2 | Morgen-Stack | einen klaren Start in den Tag | 10–15 min | 9 |
+| 1 | Morgen-Stack | einen klaren Start in den Tag | 10–15 min | 9 |
+| 2 | Präsenz-Reset | Aufmerksamkeit zurückholen beim Aufgabenwechsel | 60 s | 9 |
 | 3 | Atem-Protokoll | der schnellste Zugang zum Vagus-Nerv | 3 min | 9 |
 | 4 | Input-Fenster | steuern, was du aufnimmst | dauerhaft | 9 |
 | 5 | Bewegungs-Reset | Körper vor Kopf | 5 min | 10 |
@@ -1032,7 +1032,7 @@ In allen drei Profilen läuft die Kalibrierung jeden Sonntag mit. Nach vier Woch
 <!-- icon: ban -->
 ## Was ein Stack nicht sein soll
 
-Ein Stack ist kein Pflichtprogramm, das du abarbeitest. Wenn du merkst, dass die Protokolle selbst zu Stress werden, ist das ein Signal zum Reduzieren. Dann gilt: zurück auf ein oder zwei Protokolle, die dir gut tun. Weniger, aber regelmäßig, schlägt mehr, aber selten.
+Ein Stack ist kein Pflichtprogramm, das du abarbeitest. Wenn du merkst, dass die Protokolle selbst zu Stress werden, ist das ein Signal zum Reduzieren. Dann gilt: zurück auf ein oder zwei Protokolle, die dir guttun. Weniger, aber regelmäßig, schlägt mehr, aber selten.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -1072,7 +1072,7 @@ Wir beginnen mit dem Protokoll, das du schon kennst, denn es ist die Basis für 
 **Tipp für unterwegs:** Das Atem-Protokoll ist unsichtbar. Niemand im Meeting merkt, dass du gerade 4-6 atmest.
 
 <!-- icon: target -->
-## Protokoll 1: Präsenz-Reset
+## Protokoll 2: Präsenz-Reset
 
 **Auslöser:** beim Wechsel zwischen zwei Aufgaben, zum Beispiel von Meeting zu Meeting oder vom Handy zurück zur Arbeit.
 **Dauer:** 60 Sekunden.
@@ -1084,7 +1084,7 @@ Wir beginnen mit dem Protokoll, das du schon kennst, denn es ist die Basis für 
 **Kombination:** Wenn dein Unterwegs-Anker sitzt (Kapitel 5), setz ihn am Ende des Präsenz-Resets ein.
 
 <!-- icon: sunrise -->
-## Protokoll 2: Morgen-Stack
+## Protokoll 1: Morgen-Stack
 
 **Auslöser:** direkt nach dem Aufstehen, vor dem ersten Blick aufs Handy.
 **Dauer:** 10–15 Minuten.
@@ -1452,8 +1452,6 @@ Im Alltag gibt es viele kleine Übergänge, die sich für einen Reset eignen:
 
 Ein Tipp: Wähle für den Anfang **einen** Alltagsmoment und übe dort zwei Wochen lang. Erst dann den nächsten.
 
-<!-- bild: blog07-tracker -->
-
 <!-- icon: chart-line -->
 ## Fürs Leben
 
@@ -1487,7 +1485,7 @@ _Fiktive Beispiele zur Veranschaulichung._
 
 **Aylin, Läuferin.** Sie trainiert für einen Halbmarathon und ist am Start oft zu nervös. Sie baut einen Fokus-Anker auf: zwei Runden 4-6-Atmung, dann einmal die Schnürsenkel nachziehen, langsam. Nach dem Training macht sie den Recovery-Anker mit der Socke. Am Wettkampftag nutzt sie den Fokus-Anker in der Startaufstellung.
 
-**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Der gleiche Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens, gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
+**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Derselbe Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens, gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
 
 <!-- icon: calendar-check -->
 ## Dein 90-Tage-Plan
@@ -1564,7 +1562,7 @@ _Vor dem Druck Angaben (Auflage, Seiten) am Original prüfen._
 <!-- icon: shield-alert -->
 ## Disclaimer
 
-Dieses Buch dient der Entspannung, dem persönlichen Wohlbefinden und dem Training von Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Diagnose oder Behandlung. Bitte führe die Übungen nicht beim Autofahren oder beim Bedienen von Maschinen durch. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest, Epilepsie hast oder hattest oder akut belastet bist, sprich vor dem Training mit einer Fachperson. Bei akuten psychischen Beschwerden: Telefonseelsorge 0800 111 0 111 (kostenlos, rund um die Uhr). Individuelle Ergebnisse variieren.
+Dieses Buch dient der Entspannung, dem persönlichen Wohlbefinden und dem Training von Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Diagnose oder Behandlung. Bitte führe die Übungen nicht beim Autofahren oder beim Bedienen von Maschinen durch. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest, Epilepsie hast oder hattest oder akut belastet bist, sprich vor dem Training mit einer Fachperson. Bei akuten psychischen Beschwerden: Telefonseelsorge 0800 111 0 111 (Deutschland), 142 (Österreich), Dargebotene Hand 143 (Schweiz); kostenlos, rund um die Uhr. Individuelle Ergebnisse variieren.
 
 <!-- icon: key-round -->
 ## Leser-Bonus

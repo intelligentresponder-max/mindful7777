@@ -14,9 +14,9 @@ Das ist im Kern die Idee dieses Kapitels: **Dein Zustand hat einen Takt.** Und d
 <!-- icon: audio-waveform -->
 ## Die vier Bänder, die du kennen solltest
 
-Fachleute teilen die Gehirnwellen nach ihrer Frequenz ein, also danach, wie oft pro Sekunde eine Welle schwingt. Angegeben wird das in Hertz (Hz).
+Fachleute teilen die Gehirnwellen danach ein, wie oft pro Sekunde eine Welle schwingt. Angegeben wird das in Hertz (Hz).
 
-| Band | Frequenz | Typischer Zustand |
+| Band | Hertz (Hz) | Typischer Zustand |
 |---|---|---|
 | **Beta** | 13–30 Hz | wach, konzentriert, aktiv, bei Daueranspannung auch Grübeln |
 | **Alpha** | 8–13 Hz | wach und entspannt, Augen geschlossen, ruhige Aufmerksamkeit |
@@ -53,7 +53,7 @@ Das Sock-Anchor-Protokoll ist deshalb so gebaut, dass du zuerst in diesen ruhige
 <!-- icon: ban -->
 ## Was du nicht glauben musst
 
-Rund um Gehirnwellen kursieren viele Versprechen: Musik, die dich in Minuten in Theta bringt, Frequenzen, die angeblich heilen, Geräte, die deinen Geist optimieren. Dieses Buch macht keine solchen Versprechen.
+Rund um Gehirnwellen kursieren viele Versprechen: Musik, die dich in Minuten in Theta bringt, Töne mit angeblicher Wunderwirkung, Geräte, die deinen Geist optimieren. Dieses Buch macht keine solchen Versprechen.
 
 Was gut belegt ist: Entspannung, geschlossene Augen und ruhige Atmung verändern die Mischung der Gehirnwellen messbar. Was du mit diesem Buch trainierst, ist dein Zugang zu diesem Wechsel. Ob du dabei Alpha, Theta oder beides erreichst, kannst du ohne Labor nicht genau sagen, und das musst du auch nicht. Entscheidend ist, was du an Puls, HRV und deinem eigenen Erleben messen kannst. Darum geht es in Kapitel 4.
 
