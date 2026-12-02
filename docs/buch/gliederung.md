@@ -64,6 +64,7 @@ Kapitel 1–3 = „Blick ins Buch“ bei Amazon (~10 %): kurz, stark, Mini-Übun
 - Name in KDP-Metadaten, auf dem Cover und auf `buch.html` (JSON-LD `author`) muss übereinstimmen.
 
 ## Offene To-dos (Priorität)
+0. **Manuskript Entwurf 1 komplett** (02.12.2026): Vorwort DE/EN/FR, Kapitel 1–12, Anhang in `docs/buch/manuskript/`, zusammengebaut mit `python3 scripts/buch_zusammenbauen.py` → `buch-komplett.md` (ca. 9.900 Wörter). André korrigiert; danach Ausbau der Kapitel 4–12 und Satz.
 1. Inspirationsbilder hochladen → Cover-Entwurf
 2. ~~Dritte Sprache fürs Vorwort~~ → Französisch (entschieden)
 3. ✚-Begriffe im Glossar freigeben

@@ -24,3 +24,5 @@ jobs:
         run: python3 scripts/icons_einsetzen.py --check
       - name: Bild-Slots-Check
         run: python3 scripts/bild_slots.py --check
+      - name: Link-Vorschau-Check (X, Facebook, LinkedIn)
+        run: python3 scripts/social_meta.py --check

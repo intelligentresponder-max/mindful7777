@@ -341,7 +341,18 @@
    "abgerufen_am": "",
    "verwendung": "og",
    "seiten": [
-    "buch.html"
+    "blog/07-sock-anchor-protokoll.html",
+    "blog/08-weisse-socke-modetrend.html",
+    "blog/blog-sock-anchor-induction-en.html",
+    "blog/blog-sock-anchor-induktion-de.html",
+    "blog/socken-anker-de.html",
+    "blog/socken-anker.html",
+    "buch.html",
+    "index.html",
+    "lead-magnet.html",
+    "sock-anchor-ebook.html",
+    "sock-anchor-protocol.html",
+    "teaser-sock-anker.html"
    ]
   },
   {
@@ -680,21 +691,9 @@
    "lizenz_status": "zu klären",
    "fotograf": "",
    "abgerufen_am": "",
-   "verwendung": "og",
-   "seiten": [
-    "blog/07-sock-anchor-protokoll.html",
-    "blog/08-weisse-socke-modetrend.html",
-    "blog/blog-sock-anchor-induction-en.html",
-    "blog/blog-sock-anchor-induktion-de.html",
-    "blog/socken-anker-de.html",
-    "blog/socken-anker.html",
-    "index.html",
-    "lead-magnet.html",
-    "sock-anchor-ebook.html",
-    "sock-anchor-protocol.html",
-    "teaser-sock-anker.html"
-   ],
-   "hinweis": "Herkunft klären oder durch eigenes Bild ersetzen. Lichtlinien wirken esoterisch – Ersatz empfohlen."
+   "verwendung": "unbenutzt",
+   "seiten": [],
+   "hinweis": "Herkunft klären oder durch eigenes Bild ersetzen. Lichtlinien wirken esoterisch – Ersatz empfohlen. Seit 02.12.2026 nicht mehr verwendet (Vorschaubild jetzt og-buch.jpg)."
   },
   {
    "id": "og-sporthypnose",

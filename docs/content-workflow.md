@@ -29,6 +29,8 @@ Einrichtung des Claude-Projekts: `docs/claude-projekt/ANLEITUNG.md`.
    `scripts/bild_slots.py`, Prompts mit `python3 scripts/bild_prompts.py` (`docs/bild-auftrag.md`).
 4a. **Icons:** `python3 scripts/icons_einsetzen.py` – jede Überschrift bekommt ihr Icon aus dem Vokabular
    (`docs/icons.md`).
+4b. **Link-Vorschau für X & Co.:** `python3 scripts/social_meta.py` ergänzt `twitter:card` (großes Bild),
+   `twitter:title/description` und den Alt-Text des Vorschaubilds aus `assets/bilder.json`.
 5. Vor `</body>`: `<script src="../assets/thema-vorschlagen.js" defer></script>`.
 6. Eintragen: Karte im Wissens-Cluster von `index.html` (DE im HTML + EN im Wörterbuch),
    `sitemap.xml` (`lastmod` = heute).

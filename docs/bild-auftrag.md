@@ -1507,7 +1507,7 @@ Herkunft nachtragen (Quelle, Lizenz) oder durch ein eigenes Bild ersetzen. Bis d
 | `feel-good-trance-photo-instagram` | `assets/images/feel-good-trance-photo-instagram.jpg` | — | Lichtlinien wirken esoterisch (Markenregel) – nicht verwenden. |
 | `image-1htt` | `assets/images/image-1htt.png` | — | Lichtlinien wirken esoterisch (Markenregel) – nicht verwenden. |
 | `og-lookbook` | `assets/images/og-lookbook.jpg` | mindful7777_lookbook.html | Herkunft klären oder durch eigenes Bild ersetzen. |
-| `og-sock-anchor` | `assets/images/og-sock-anchor.jpg` | blog/07-sock-anchor-protokoll.html, blog/08-weisse-socke-modetrend.html, blog/blog-sock-anchor-induction-en.html | Herkunft klären oder durch eigenes Bild ersetzen. Lichtlinien wirken esoterisch – Ersatz empfohlen. |
+| `og-sock-anchor` | `assets/images/og-sock-anchor.jpg` | — | Herkunft klären oder durch eigenes Bild ersetzen. Lichtlinien wirken esoterisch – Ersatz empfohlen. Seit 02.12.2026 nicht mehr verwendet (Vorschaubild jetzt og-buch.jpg). |
 | `white-socks-detail` | `assets/images/stock/white-socks-detail.jpg` | mindful7777_lookbook.html | Ausschnitt aus assets/images/white-socks.jpg |
 | `white-socks-signatur` | `assets/images/stock/white-socks-signatur.jpg` | mindful7777_lookbook.html | Ausschnitt aus assets/images/white-socks.jpg |
 | `tennis-blog-header` | `assets/images/tennis-blog-header.jpg` | blog/blog-sock-anchor-induction-en.html, blog/blog-sock-anchor-induktion-de.html | unbekannt |
