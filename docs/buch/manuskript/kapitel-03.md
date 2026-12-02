@@ -75,6 +75,37 @@ Wenn dir beim Atmen schwindelig wird, atme sofort wieder normal. Das passiert ma
 
 Damit endet Teil I. Du weißt jetzt, warum Ruhe trainierbar ist, was dabei im Gehirn passiert und über welchen Nerv du den Wechsel ansprichst. In Teil II wird daraus dein Protokoll.
 
+<!-- icon: sliders-horizontal -->
+## Was deinen Vagustonus beeinflusst
+
+Der Vagustonus ist keine feste Größe. Er verändert sich mit deinem Alltag. Einiges davon kannst du nicht beeinflussen, etwa Alter und Veranlagung. Vieles aber schon. Diese Faktoren werden in der Forschung und in der Praxis immer wieder genannt:
+
+- **Schlaf.** Zu wenig oder unruhiger Schlaf drückt die HRV am nächsten Morgen oft deutlich.
+- **Bewegung.** Regelmäßige Ausdauerbewegung geht häufig mit einem höheren Vagustonus einher. Sehr harte Einheiten senken die HRV kurzfristig, bis du dich erholt hast.
+- **Alkohol.** Schon wenige Gläser am Abend sind am nächsten Morgen in der HRV vieler Menschen sichtbar.
+- **Dauerstress.** Wer lange im Leistungsmodus bleibt, gibt dem Parasympathikus wenig Raum.
+- **Langsame Atmung.** Regelmäßige Phasen mit verlängerter Ausatmung trainieren genau den Wechsel, um den es hier geht.
+
+Du musst nicht alles auf einmal ändern. Es reicht, wenn du weißt, warum deine Werte an manchen Tagen anders aussehen. Ein schlechter Morgenwert nach einer kurzen Nacht ist kein Rückschritt im Training, sondern eine Folge der Nacht.
+
+<!-- icon: wind -->
+## Drei Mini-Übungen für den Vagus-Nerv
+
+Die 4-6-Atmung ist dein Hauptwerkzeug. Diese drei Varianten kannst du ergänzend nutzen, wenn du Abwechslung willst oder die Atmung allein noch nicht reicht.
+
+**1. Summen beim Ausatmen.** Atme 4 Sekunden durch die Nase ein und summe beim Ausatmen leise einen tiefen Ton, so lange es angenehm ist. Das Summen verlängert die Ausatmung fast von selbst, und du spürst das leise Summen im Brustkorb und im Hals.
+
+**2. Lippenbremse.** Atme durch die Nase ein und durch leicht gespitzte Lippen aus, als würdest du eine Kerze nur zum Flackern bringen. Der kleine Widerstand macht die Ausatmung automatisch langsamer.
+
+**3. Kühles Wasser im Gesicht.** Kühles Wasser auf Stirn und Wangen kann den Herzschlag kurz verlangsamen. Man nennt das den Tauchreflex. Ein paar Hände voll kaltes Wasser nach einem anstrengenden Tag reichen. Bei Herz-Kreislauf-Erkrankungen bitte vorher ärztlich abklären.
+
+Alle drei Übungen dauern weniger als eine Minute. Sie ersetzen das Protokoll nicht, aber sie sind gute Werkzeuge für Momente, in denen du keine Zeit für mehr hast.
+
+<!-- icon: shield-alert -->
+## Wann du vorsichtig sein solltest
+
+Langsames Atmen ist für die allermeisten Menschen unbedenklich. Trotzdem gilt: Wenn du eine Herz-, Lungen- oder Kreislauferkrankung hast, schwanger bist oder Medikamente nimmst, die Puls oder Blutdruck beeinflussen, sprich vor intensiverem Training mit deiner Ärztin oder deinem Arzt. Und wenn dir eine Übung nicht guttut, hör auf. Dein Körper gibt das Tempo vor.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 

@@ -68,6 +68,44 @@ Du kannst sie unterstützen, indem du in der dritten Woche bewusst den Ort wechs
 
 Ein Anker löst keinen Zustand gegen deinen Willen aus. Er macht es leichter, einen Zustand zu erreichen, den du erreichen willst. Wenn du in einer Situation hellwach sein musst, etwa beim Autofahren, nutzt du ihn nicht. Und wenn sich ein Anker für dich nicht gut anfühlt, wählst du einen anderen. Du bestimmst das Training, nicht umgekehrt.
 
+<!-- icon: brain -->
+## Die Anker, die du schon hast
+
+Du hast längst Anker, nur hast du sie nie bewusst gebaut. Ein bestimmtes Lied versetzt dich zurück in eine Zeit. Der Geruch von Sonnencreme bringt Urlaubsgefühle. Das Geräusch des Schlüssels in der Haustür sagt deinem Körper: Feierabend. All das sind Kopplungen, die durch Wiederholung entstanden sind.
+
+Diese Beobachtung ist wichtig, weil sie zeigt: Du musst die Fähigkeit nicht erst lernen. Du nutzt sie schon jeden Tag. Neu ist nur, dass du einen Anker jetzt mit Absicht setzt.
+
+<!-- icon: ban -->
+## Störanker erkennen und entkoppeln
+
+Nicht alle Anker sind hilfreich. Manche Kopplungen arbeiten gegen dich, ohne dass du es merkst. Typische Beispiele:
+
+- **Bett und Handy.** Wer im Bett Mails liest und durch Videos scrollt, bringt dem Körper bei: Bett bedeutet wach und aktiv.
+- **Sofa und Arbeit.** Wer abends auf dem Sofa noch schnell den Laptop aufklappt, verwischt die Grenze zwischen Arbeit und Erholung.
+- **Benachrichtigungston und Anspannung.** Ein Ton, der oft unangenehme Nachrichten ankündigt, kann schon allein Stress auslösen.
+
+Entkoppeln funktioniert mit demselben Prinzip wie Ankern, nur umgekehrt: Der Reiz tritt wiederholt **ohne** die alte Reaktion auf, oder er verschwindet aus dem Zusammenhang. Konkret heißt das: Handy raus aus dem Schlafzimmer. Laptop nur am Schreibtisch. Benachrichtigungstöne ändern oder stummschalten. Nach einigen Wochen verliert die alte Kopplung an Kraft.
+
+<!-- icon: anchor -->
+## Ein Beispiel: das Armband
+
+_Fiktives Beispiel zur Veranschaulichung._
+
+Lena ist Ärztin und arbeitet im Schichtdienst. Eine Socke als Anker passt nicht in ihren Alltag, im Dienst trägt sie Arbeitsschuhe und hat keine Ruhe für langsame Gesten an den Füßen. Sie wählt ein schmales Stoffarmband, das sie ohnehin immer trägt.
+
+Ihr Anker: das Armband einmal langsam um das Handgelenk drehen, so langsam, dass sie den Stoff auf der Haut spürt. Sie übt drei Wochen lang jeden Tag nach dem Dienst, zu Hause, nach drei Runden 4-6-Atmung. In der dritten Woche testet sie den Anker im Pausenraum. Er bringt noch nicht die volle Ruhe, aber einen spürbaren Unterschied, und das mitten in einem langen Dienst.
+
+Was Lena richtig macht: Sie dreht das Armband im Alltag nicht nebenbei, sondern nur im Protokoll. So bleibt der Reiz eindeutig.
+
+<!-- icon: repeat -->
+## Den Anker frisch halten
+
+Ein trainierter Anker bleibt nur stark, wenn er gepflegt wird. Drei Regeln helfen:
+
+- **Mehr Kopplung als Gebrauch.** Nutze den Anker im Alltag nicht häufiger, als du ihn im vollen Protokoll trainierst.
+- **Nicht im Ernstfall verbrauchen.** Setze den Anker in sehr belastenden Momenten nur ein, wenn er schon gut trainiert ist. Wenn er dann nicht wirkt, schwächt das die Kopplung.
+- **Regelmäßig auffrischen.** Drei- bis viermal pro Woche das volle Protokoll hält die Verbindung stabil.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 

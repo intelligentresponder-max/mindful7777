@@ -87,6 +87,43 @@ Für Menschen, die ihren Anker bereits 21 Tage trainiert haben, ist Schritt 4 be
 
 Auch wenn du allein übst, gelten die drei Phasen im Kleinen. Dein Pre-Talk ist die Klarheit, warum du übst. Dein Set-Up ist der Moment, in dem du dich hinsetzt und bewusst ankommst. Deine Induktion ist das Sock-Anchor-Protokoll. Wer den Rahmen ernst nimmt, braucht für den Rest weniger Anstrengung.
 
+<!-- icon: message-square-text -->
+## Sprache in der Anleitung
+
+Wie du anleitest, ist genauso wichtig wie was du anleitest. Ein paar Grundsätze haben sich bewährt:
+
+- **Langsam sprechen.** Langsamer als im Alltag, mit Pausen. Die Pausen sind Teil der Anleitung.
+- **Im Rhythmus der Ausatmung.** Sprich die wichtigsten Worte, während die Person ausatmet. So unterstützt die Stimme die Bremsphase des Vagus-Nervs.
+- **Positiv formulieren.** „Deine Schultern werden schwerer“ statt „Du bist nicht mehr angespannt“. Der Körper folgt Bildern, nicht Verneinungen.
+- **Einladen statt befehlen.** „Vielleicht bemerkst du …“ lässt Raum. Jede Reaktion ist richtig.
+- **Die Worte der Person nutzen.** Wenn sie im Pre-Talk von einem Strand gesprochen hat, nimm das Bild auf, nicht deines.
+
+<!-- icon: message-square-text -->
+## Ein Pre-Talk in fünf Minuten
+
+_Beispiel für den Gesprächsablauf. In eigenen Worten führen._
+
+1. **Begrüßen und fragen:** „Was möchtest du heute mitnehmen?“ Zuhören, nachfragen, zusammenfassen.
+2. **Erklären:** „Wir machen eine geführte Entspannung. Du bleibst die ganze Zeit wach genug, um zu hören, was ich sage. Du kannst jederzeit sprechen, die Augen öffnen oder aufstehen.“
+3. **Mythen klären:** „Du wirst nichts tun, was du nicht willst. Es ist eher wie kurz vor dem Einschlafen.“
+4. **Grenzen erfragen:** „Gibt es etwas, das ich wissen sollte? Themen, die du heute nicht ansprechen möchtest?“
+5. **Zustimmung einholen:** „Ist das für dich so in Ordnung?“ Erst nach einem klaren Ja geht es weiter.
+
+<!-- icon: circle-help -->
+## Wenn jemand kaum reagiert
+
+Manche Menschen spüren bei den Vorübungen wenig. Das ist kein Problem und auch kein Zeichen, dass Entspannung bei ihnen nicht funktioniert. Häufige Gründe: Unsicherheit, zu viel Selbstbeobachtung, der falsche Sinneskanal. Was hilft: offen nachfragen, wie es war, die Vorübung mit einem anderen Bild wiederholen, oder direkt mit der Atmung beginnen, die bei fast allen Menschen eine spürbare Veränderung bringt. Niemand muss sich beweisen.
+
+<!-- icon: video -->
+## Sitzungen online
+
+Viele Sitzungen finden heute per Video statt. Der Rahmen bleibt derselbe, ein paar Punkte kommen dazu:
+
+- **Technik vorher testen:** Ton, Kamera, stabile Verbindung. Kopfhörer verbessern die Verständlichkeit deutlich.
+- **Sicherer Ort:** Die Person sitzt bequem, ungestört, nicht im Auto, nicht beim Gehen.
+- **Plan für Abbrüche:** Wenn die Verbindung abreißt, öffnet die Person die Augen und ruft zurück. Das wird im Pre-Talk vereinbart.
+- **Kamera so einstellen**, dass du Gesicht und Oberkörper siehst. So kannst du Atmung und Reaktionen verfolgen.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 

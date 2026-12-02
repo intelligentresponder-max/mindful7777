@@ -71,6 +71,43 @@ Zwei typische Fallen:
 
 Wenn deine Werte dauerhaft auffällig sind, etwa ein ungewöhnlich hoher Ruhepuls oder anhaltendes Herzstolpern, gehört das zu einer Ärztin oder einem Arzt, nicht in ein Trainingsbuch.
 
+<!-- icon: notebook-pen -->
+## Ein Beispiel: die Ausgangswoche von Max
+
+_Fiktives Beispiel zur Veranschaulichung. Die Zahlen sind ausgedacht und keine Richtwerte._
+
+Max ist 38, arbeitet als Projektleiter und schläft schlecht ein. Er hat eine Smartwatch, die morgens einen HRV-Wert anzeigt. So sieht seine Ausgangswoche aus:
+
+| Tag | Ruhepuls | HRV (ms) | Anspannung abends | 60-s-Test: Puls vor → nach | Notiz |
+|---|---|---|---|---|---|
+| 1 | 64 | 38 | 7 | 72 → 68 | langer Bürotag |
+| 2 | 62 | 41 | 6 | 70 → 66 | |
+| 3 | 66 | 33 | 8 | 74 → 71 | Wein am Vorabend |
+| 4 | 63 | 40 | 6 | 69 → 65 | |
+| 5 | 61 | 43 | 5 | 68 → 63 | Sport mittags |
+| 6 | 60 | 45 | 4 | 66 → 62 | Wochenende |
+| 7 | 61 | 42 | 5 | 67 → 63 | |
+| **Ø** | **62** | **40** | **6** | **69 → 65** | |
+
+Was Max daraus lernt: Sein schlechtester Tag folgt auf einen Abend mit Wein. Am Wochenende sind die Werte besser. Und im 60-Sekunden-Test sinkt sein Puls jedes Mal um ein paar Schläge. Das ist sein Ausgangswert. In drei Wochen wird er dieselbe Tabelle noch einmal ausfüllen.
+
+Wichtig: Dein Ausgangswert wird ganz anders aussehen. Das ist richtig so. Es geht nur um deinen eigenen Vergleich.
+
+<!-- icon: heart-pulse -->
+## Wearables richtig nutzen
+
+Wenn du ein Gerät benutzt, holst du mit ein paar Regeln deutlich bessere Daten heraus:
+
+- **Brustgurt vor Handgelenk.** Ein Brustgurt misst den Herzschlag elektrisch und meist genauer als ein optischer Sensor am Handgelenk. Für Trends reicht aber auch eine Uhr.
+- **Gleiche Messsituation.** Morgens, im Liegen oder Sitzen, vor Kaffee und Handy. Wenn deine Uhr nachts automatisch misst, nutze diesen Wert und nicht einen zufälligen vom Tag.
+- **Lange genug messen.** Kurzmessungen per App sollten mindestens ein bis zwei Minuten dauern, ruhig und ohne Sprechen.
+- **App-Bewertungen nicht überbewerten.** Viele Apps verwandeln die HRV in Farben oder Punkte. Schau lieber auf deinen eigenen Wochenschnitt als auf die Bewertung der App.
+
+<!-- icon: ban -->
+## Wenn du gar nicht messen willst
+
+Manche Menschen merken, dass Messen sie unter Druck setzt. Das ist ein guter Grund, es anders zu machen. Die Minimalversion dieses Buches funktioniert mit nur einer Zahl: **Anspannung von 1 bis 10, vor und nach dem Protokoll.** Dazu einmal pro Woche ein Satz: Wie war die Woche? Auch das ist eine Messung, und sie reicht, um nach drei Wochen einen Unterschied zu sehen.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 

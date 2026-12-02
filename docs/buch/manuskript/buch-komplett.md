@@ -237,6 +237,42 @@ Was gut belegt ist: Entspannung, geschlossene Augen und ruhige Atmung verändern
 
 Vorher brauchst du noch ein Stück Anatomie: den Nerv, über den du den Wechsel am direktesten ansprichst.
 
+<!-- icon: sunset -->
+## Ein Abend in Wellen
+
+Damit die Bänder greifbar werden, begleite einmal einen ganz normalen Abend.
+
+**18:40 Uhr.** Du kommst nach Hause, das letzte Telefonat hängt noch nach. Im Kopf läuft eine Liste: Was ist morgen offen, wem musst du noch antworten? Das ist Beta in Reinform. Schnell, nach außen gerichtet, lösungsorientiert, und gerade nicht mehr nützlich.
+
+**18:50 Uhr.** Du setzt dich hin, schließt die Augen und atmest ein paar Mal langsam aus. Die Liste ist noch da, aber sie wird leiser. Geräusche aus der Wohnung rücken in den Hintergrund. Hier nimmt Alpha zu: wach, aber entspannt.
+
+**18:53 Uhr.** Du bleibst sitzen. Ein Bild vom Wochenende taucht auf, ohne dass du daran denken wolltest. Für einen Moment weißt du nicht, ob eine Minute oder fünf vergangen sind. Das ist der Bereich, in dem Theta stärker wird.
+
+**18:55 Uhr.** Du öffnest die Augen. Die Liste ist immer noch da, aber sie fühlt sich anders an. Nicht erledigt, aber auch nicht mehr drängend.
+
+Diese 15 Minuten lassen sich nicht in jedem Detail messen, schon gar nicht ohne Labor. Aber sie beschreiben gut, was die meisten Menschen erleben. Mit dem Protokoll aus diesem Buch wird aus 15 Minuten nach und nach etwa 90 Sekunden, weil dein Anker den Weg abkürzt.
+
+<!-- icon: ear -->
+## Woran du den Wechsel bemerkst
+
+Ohne EEG bist du auf dein eigenes Erleben angewiesen. Diese Zeichen berichten viele Menschen, wenn sie aus Beta herauskommen:
+
+- **Geräusche werden leiser**, obwohl sich die Lautstärke nicht ändert.
+- **Das Zeitgefühl verschiebt sich.** Eine Minute fühlt sich länger oder kürzer an.
+- **Der Körper wird schwer oder weit.** Hände und Füße fühlen sich wärmer an.
+- **Gedanken werden zu Bildern.** Statt Sätzen tauchen Szenen auf.
+- **Der Kiefer löst sich**, die Zunge liegt locker im Mund.
+- **Ein tiefer Atemzug kommt von selbst**, manchmal ein Gähnen.
+
+Du musst nicht alle bemerken. Schon eines davon zeigt dir, dass der Wechsel begonnen hat. Notiere in den nächsten Tagen, welches Zeichen bei dir zuerst auftaucht. Das wird später dein persönlicher Marker: Sobald du ihn spürst, weißt du, dass du im richtigen Zustand für deinen Anker bist.
+
+<!-- icon: target -->
+## Alpha ist kein Umweg, sondern eine Station
+
+Viele Leser fragen: Muss ich bis Theta kommen, damit es wirkt? Die Antwort ist nein. Schon der Wechsel in einen entspannten Alpha-Zustand ist für dein Nervensystem ein deutliches Signal. Für die Kopplung zählt vor allem, dass der Unterschied zwischen vorher und nachher spürbar ist.
+
+Theta ist eher die Tiefe, die sich mit Übung einstellt, nicht das Ziel jeder einzelnen Sitzung. An Abenden, an denen du sehr aufgedreht bist, ist schon Alpha ein großer Schritt. An ruhigen Abenden geht es tiefer. Beides ist Training.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
@@ -328,6 +364,37 @@ Wenn dir beim Atmen schwindelig wird, atme sofort wieder normal. Das passiert ma
 
 Damit endet Teil I. Du weißt jetzt, warum Ruhe trainierbar ist, was dabei im Gehirn passiert und über welchen Nerv du den Wechsel ansprichst. In Teil II wird daraus dein Protokoll.
 
+<!-- icon: sliders-horizontal -->
+## Was deinen Vagustonus beeinflusst
+
+Der Vagustonus ist keine feste Größe. Er verändert sich mit deinem Alltag. Einiges davon kannst du nicht beeinflussen, etwa Alter und Veranlagung. Vieles aber schon. Diese Faktoren werden in der Forschung und in der Praxis immer wieder genannt:
+
+- **Schlaf.** Zu wenig oder unruhiger Schlaf drückt die HRV am nächsten Morgen oft deutlich.
+- **Bewegung.** Regelmäßige Ausdauerbewegung geht häufig mit einem höheren Vagustonus einher. Sehr harte Einheiten senken die HRV kurzfristig, bis du dich erholt hast.
+- **Alkohol.** Schon wenige Gläser am Abend sind am nächsten Morgen in der HRV vieler Menschen sichtbar.
+- **Dauerstress.** Wer lange im Leistungsmodus bleibt, gibt dem Parasympathikus wenig Raum.
+- **Langsame Atmung.** Regelmäßige Phasen mit verlängerter Ausatmung trainieren genau den Wechsel, um den es hier geht.
+
+Du musst nicht alles auf einmal ändern. Es reicht, wenn du weißt, warum deine Werte an manchen Tagen anders aussehen. Ein schlechter Morgenwert nach einer kurzen Nacht ist kein Rückschritt im Training, sondern eine Folge der Nacht.
+
+<!-- icon: wind -->
+## Drei Mini-Übungen für den Vagus-Nerv
+
+Die 4-6-Atmung ist dein Hauptwerkzeug. Diese drei Varianten kannst du ergänzend nutzen, wenn du Abwechslung willst oder die Atmung allein noch nicht reicht.
+
+**1. Summen beim Ausatmen.** Atme 4 Sekunden durch die Nase ein und summe beim Ausatmen leise einen tiefen Ton, so lange es angenehm ist. Das Summen verlängert die Ausatmung fast von selbst, und du spürst das leise Summen im Brustkorb und im Hals.
+
+**2. Lippenbremse.** Atme durch die Nase ein und durch leicht gespitzte Lippen aus, als würdest du eine Kerze nur zum Flackern bringen. Der kleine Widerstand macht die Ausatmung automatisch langsamer.
+
+**3. Kühles Wasser im Gesicht.** Kühles Wasser auf Stirn und Wangen kann den Herzschlag kurz verlangsamen. Man nennt das den Tauchreflex. Ein paar Hände voll kaltes Wasser nach einem anstrengenden Tag reichen. Bei Herz-Kreislauf-Erkrankungen bitte vorher ärztlich abklären.
+
+Alle drei Übungen dauern weniger als eine Minute. Sie ersetzen das Protokoll nicht, aber sie sind gute Werkzeuge für Momente, in denen du keine Zeit für mehr hast.
+
+<!-- icon: shield-alert -->
+## Wann du vorsichtig sein solltest
+
+Langsames Atmen ist für die allermeisten Menschen unbedenklich. Trotzdem gilt: Wenn du eine Herz-, Lungen- oder Kreislauferkrankung hast, schwanger bist oder Medikamente nimmst, die Puls oder Blutdruck beeinflussen, sprich vor intensiverem Training mit deiner Ärztin oder deinem Arzt. Und wenn dir eine Übung nicht guttut, hör auf. Dein Körper gibt das Tempo vor.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
@@ -414,6 +481,43 @@ Zwei typische Fallen:
 
 Wenn deine Werte dauerhaft auffällig sind, etwa ein ungewöhnlich hoher Ruhepuls oder anhaltendes Herzstolpern, gehört das zu einer Ärztin oder einem Arzt, nicht in ein Trainingsbuch.
 
+<!-- icon: notebook-pen -->
+## Ein Beispiel: die Ausgangswoche von Max
+
+_Fiktives Beispiel zur Veranschaulichung. Die Zahlen sind ausgedacht und keine Richtwerte._
+
+Max ist 38, arbeitet als Projektleiter und schläft schlecht ein. Er hat eine Smartwatch, die morgens einen HRV-Wert anzeigt. So sieht seine Ausgangswoche aus:
+
+| Tag | Ruhepuls | HRV (ms) | Anspannung abends | 60-s-Test: Puls vor → nach | Notiz |
+|---|---|---|---|---|---|
+| 1 | 64 | 38 | 7 | 72 → 68 | langer Bürotag |
+| 2 | 62 | 41 | 6 | 70 → 66 | |
+| 3 | 66 | 33 | 8 | 74 → 71 | Wein am Vorabend |
+| 4 | 63 | 40 | 6 | 69 → 65 | |
+| 5 | 61 | 43 | 5 | 68 → 63 | Sport mittags |
+| 6 | 60 | 45 | 4 | 66 → 62 | Wochenende |
+| 7 | 61 | 42 | 5 | 67 → 63 | |
+| **Ø** | **62** | **40** | **6** | **69 → 65** | |
+
+Was Max daraus lernt: Sein schlechtester Tag folgt auf einen Abend mit Wein. Am Wochenende sind die Werte besser. Und im 60-Sekunden-Test sinkt sein Puls jedes Mal um ein paar Schläge. Das ist sein Ausgangswert. In drei Wochen wird er dieselbe Tabelle noch einmal ausfüllen.
+
+Wichtig: Dein Ausgangswert wird ganz anders aussehen. Das ist richtig so. Es geht nur um deinen eigenen Vergleich.
+
+<!-- icon: heart-pulse -->
+## Wearables richtig nutzen
+
+Wenn du ein Gerät benutzt, holst du mit ein paar Regeln deutlich bessere Daten heraus:
+
+- **Brustgurt vor Handgelenk.** Ein Brustgurt misst den Herzschlag elektrisch und meist genauer als ein optischer Sensor am Handgelenk. Für Trends reicht aber auch eine Uhr.
+- **Gleiche Messsituation.** Morgens, im Liegen oder Sitzen, vor Kaffee und Handy. Wenn deine Uhr nachts automatisch misst, nutze diesen Wert und nicht einen zufälligen vom Tag.
+- **Lange genug messen.** Kurzmessungen per App sollten mindestens ein bis zwei Minuten dauern, ruhig und ohne Sprechen.
+- **App-Bewertungen nicht überbewerten.** Viele Apps verwandeln die HRV in Farben oder Punkte. Schau lieber auf deinen eigenen Wochenschnitt als auf die Bewertung der App.
+
+<!-- icon: ban -->
+## Wenn du gar nicht messen willst
+
+Manche Menschen merken, dass Messen sie unter Druck setzt. Das ist ein guter Grund, es anders zu machen. Die Minimalversion dieses Buches funktioniert mit nur einer Zahl: **Anspannung von 1 bis 10, vor und nach dem Protokoll.** Dazu einmal pro Woche ein Satz: Wie war die Woche? Auch das ist eine Messung, und sie reicht, um nach drei Wochen einen Unterschied zu sehen.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
@@ -497,6 +601,44 @@ Du kannst sie unterstützen, indem du in der dritten Woche bewusst den Ort wechs
 ## Ein Anker ist ein Werkzeug, kein Zwang
 
 Ein Anker löst keinen Zustand gegen deinen Willen aus. Er macht es leichter, einen Zustand zu erreichen, den du erreichen willst. Wenn du in einer Situation hellwach sein musst, etwa beim Autofahren, nutzt du ihn nicht. Und wenn sich ein Anker für dich nicht gut anfühlt, wählst du einen anderen. Du bestimmst das Training, nicht umgekehrt.
+
+<!-- icon: brain -->
+## Die Anker, die du schon hast
+
+Du hast längst Anker, nur hast du sie nie bewusst gebaut. Ein bestimmtes Lied versetzt dich zurück in eine Zeit. Der Geruch von Sonnencreme bringt Urlaubsgefühle. Das Geräusch des Schlüssels in der Haustür sagt deinem Körper: Feierabend. All das sind Kopplungen, die durch Wiederholung entstanden sind.
+
+Diese Beobachtung ist wichtig, weil sie zeigt: Du musst die Fähigkeit nicht erst lernen. Du nutzt sie schon jeden Tag. Neu ist nur, dass du einen Anker jetzt mit Absicht setzt.
+
+<!-- icon: ban -->
+## Störanker erkennen und entkoppeln
+
+Nicht alle Anker sind hilfreich. Manche Kopplungen arbeiten gegen dich, ohne dass du es merkst. Typische Beispiele:
+
+- **Bett und Handy.** Wer im Bett Mails liest und durch Videos scrollt, bringt dem Körper bei: Bett bedeutet wach und aktiv.
+- **Sofa und Arbeit.** Wer abends auf dem Sofa noch schnell den Laptop aufklappt, verwischt die Grenze zwischen Arbeit und Erholung.
+- **Benachrichtigungston und Anspannung.** Ein Ton, der oft unangenehme Nachrichten ankündigt, kann schon allein Stress auslösen.
+
+Entkoppeln funktioniert mit demselben Prinzip wie Ankern, nur umgekehrt: Der Reiz tritt wiederholt **ohne** die alte Reaktion auf, oder er verschwindet aus dem Zusammenhang. Konkret heißt das: Handy raus aus dem Schlafzimmer. Laptop nur am Schreibtisch. Benachrichtigungstöne ändern oder stummschalten. Nach einigen Wochen verliert die alte Kopplung an Kraft.
+
+<!-- icon: anchor -->
+## Ein Beispiel: das Armband
+
+_Fiktives Beispiel zur Veranschaulichung._
+
+Lena ist Ärztin und arbeitet im Schichtdienst. Eine Socke als Anker passt nicht in ihren Alltag, im Dienst trägt sie Arbeitsschuhe und hat keine Ruhe für langsame Gesten an den Füßen. Sie wählt ein schmales Stoffarmband, das sie ohnehin immer trägt.
+
+Ihr Anker: das Armband einmal langsam um das Handgelenk drehen, so langsam, dass sie den Stoff auf der Haut spürt. Sie übt drei Wochen lang jeden Tag nach dem Dienst, zu Hause, nach drei Runden 4-6-Atmung. In der dritten Woche testet sie den Anker im Pausenraum. Er bringt noch nicht die volle Ruhe, aber einen spürbaren Unterschied, und das mitten in einem langen Dienst.
+
+Was Lena richtig macht: Sie dreht das Armband im Alltag nicht nebenbei, sondern nur im Protokoll. So bleibt der Reiz eindeutig.
+
+<!-- icon: repeat -->
+## Den Anker frisch halten
+
+Ein trainierter Anker bleibt nur stark, wenn er gepflegt wird. Drei Regeln helfen:
+
+- **Mehr Kopplung als Gebrauch.** Nutze den Anker im Alltag nicht häufiger, als du ihn im vollen Protokoll trainierst.
+- **Nicht im Ernstfall verbrauchen.** Setze den Anker in sehr belastenden Momenten nur ein, wenn er schon gut trainiert ist. Wenn er dann nicht wirkt, schwächt das die Kopplung.
+- **Regelmäßig auffrischen.** Drei- bis viermal pro Woche das volle Protokoll hält die Verbindung stabil.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -584,6 +726,52 @@ Insgesamt etwa 90 Sekunden. Wenn du am Anfang länger brauchst, ist das völlig 
 **Was, wenn ich nichts spüre?** In den ersten Tagen spüren viele Menschen wenig. Das ist normal. Konditionierung passiert nicht im Moment, sondern über Wiederholung. Bleib bei den Messungen, sie zeigen dir Veränderungen, bevor du sie bewusst bemerkst.
 
 **Darf ich die Socke tagsüber normal ausziehen?** Ja. Entscheidend ist die langsame, bewusste Ausführung. Das schnelle Ausziehen nach dem Sport ist für deinen Körper ein anderer Reiz.
+
+<!-- icon: sunset -->
+## Ein Abend mit dem Protokoll
+
+So kann es aussehen, wenn du das Protokoll zum ersten Mal machst.
+
+Du kommst nach Hause, legst Tasche und Jacke ab. Das Handy kommt in die Schublade im Flur. Du setzt dich auf deinen festen Platz, die Sofaecke. Die Socken hast du noch an.
+
+Du stellst die Füße auf den Boden und sagst dir innerlich: „Jetzt ist Feierabend.“ Dann atmest du ein, vier Sekunden, und aus, sechs Sekunden. Beim ersten Atemzug bist du noch im Kopf beim Tag. Beim zweiten merkst du, wie die Schultern ein wenig sinken. Beim dritten wird es leiser.
+
+Du beugst dich nach vorn und greifst die Socke am Bündchen. Ganz langsam ziehst du sie nach unten, über die Ferse, über den Fuß. Du spürst den Stoff und dann die kühle Luft. Es dauert vielleicht zwanzig Sekunden, länger als je zuvor.
+
+Dann sitzt du einfach da. Die Augen sind geschlossen. Ein Gedanke an morgen kommt, du lässt ihn vorbeiziehen. Deine Hände liegen schwer auf den Oberschenkeln. Nach einer halben Minute öffnest du die Augen, atmest einmal normal und stehst auf.
+
+Das war es. Neunzig Sekunden. Vielleicht hat es sich unspektakulär angefühlt. Genau so soll es sein.
+
+<!-- icon: ban -->
+## Die häufigsten Ausführungsfehler
+
+Aus den Rückmeldungen vieler Menschen, die mit Ankern üben, kehren fünf Fehler immer wieder:
+
+1. **Zu schnell.** Die Geste wird in drei Sekunden erledigt statt in zwanzig. Langsamkeit ist kein Detail, sie ist der Kern des Ankers.
+2. **Anker vor der Ruhe.** Wer die Socke auszieht, bevor die Atmung gewirkt hat, koppelt den Anker an Anspannung statt an Ruhe.
+3. **Handy in Reichweite.** Ein einziger Blick aufs Display unterbricht den Zustand.
+4. **Wechselnder Anker.** Mal die linke, mal die rechte Socke, mal eine dicke Wintersocke. Für den Körper sind das verschiedene Reize.
+5. **Bewerten statt erleben.** „Wirkt es schon?“ ist ein Beta-Gedanke. Lass die Bewertung für die Messung danach.
+
+<!-- icon: bed -->
+## Varianten
+
+**Im Liegen.** Wenn du das Protokoll im Bett machst, ziehst du die Socke im Liegen aus, ein Bein leicht angewinkelt. Das ist die Grundlage für den Schlaf-Anker in Kapitel 10.
+
+**Mit Unterwegs-Anker.** Ab Woche 4 ergänzt du am Ende von Schritt 3 deinen kleinen Anker, etwa Daumen und Zeigefinger. So überträgst du die Kopplung auf eine Geste, die du überall nutzen kannst.
+
+**Mit Begleitstimme.** Wenn dir am Anfang Struktur hilft, nimm die fünf Schritte mit deiner eigenen Stimme auf und spiel sie ab. Sprich langsam, mit Pausen, die so lang sind wie die Atemzüge. Nach einer Woche brauchst du die Aufnahme meist nicht mehr.
+
+<!-- icon: message-square-text -->
+## Die fünf Sätze zum Mitsprechen
+
+Für die ersten Tage kannst du dir diese Sätze innerlich vorsagen, einen pro Schritt:
+
+1. „Jetzt ist Feierabend.“
+2. „Ein, zwei, drei, vier. Aus, zwei, drei, vier, fünf, sechs.“
+3. „Ganz langsam.“
+4. „Nichts zu tun.“
+5. „Morgen wieder.“
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -681,6 +869,43 @@ Das ist am Anfang normal und geht vorbei. Du trainierst einen Reflex, keinen Auf
 
 Ein Anker, der nicht mehr benutzt wird, verblasst langsam. Du musst das Protokoll nach drei Wochen nicht jeden Tag machen, aber regelmäßig. Ein guter Rhythmus ist: drei- bis viermal pro Woche das volle Protokoll, dazu der Anker in kleinen Alltagsmomenten. Damit bleibt die Kopplung stark.
 
+<!-- icon: notebook-pen -->
+## Dein Protokoll-Tagebuch in drei Zeilen
+
+Ein kurzes Tagebuch macht die drei Wochen sichtbar und hilft dir in der Kalibrierung. Es braucht nicht mehr als drei Zeilen pro Tag:
+
+1. **Zahl:** Anspannung vorher → nachher (zum Beispiel 6 → 3).
+2. **Moment:** Wann hast du die Ruhe zum ersten Mal gespürt? (Atmung, Geste oder Stille)
+3. **Notiz:** Was war heute besonders? (Stress, Schlaf, Ort, Uhrzeit)
+
+Nach einer Woche liest du die drei Zeilen am Stück. Oft fällt dir dann etwas auf, das du im Alltag übersehen hättest, zum Beispiel dass das Protokoll nach dem Sport besonders gut wirkt oder dass späte Abende schwieriger sind.
+
+<!-- icon: link-2 -->
+## Das Protokoll an etwas binden, das du sowieso tust
+
+Der häufigste Grund, warum ein Protokoll ausfällt, ist nicht fehlende Motivation, sondern ein fehlender fester Platz im Tag. Zwei einfache Werkzeuge helfen:
+
+**Andocken.** Verbinde das Protokoll mit einer Handlung, die ohnehin jeden Tag passiert. „Nach dem Heimkommen, Schlüssel ablegen, dann Protokoll.“ Oder: „Nach dem Zähneputzen, dann Schlaf-Anker.“ Die bestehende Gewohnheit wird zum Auslöser für die neue.
+
+**Wenn-dann-Pläne.** Formuliere vorher, was du in schwierigen Situationen tust. In der Psychologie sind solche Vorsätze gut untersucht und gelten als wirksames Werkzeug, um Absichten umzusetzen. Beispiele:
+
+- „Wenn ich nach 22 Uhr nach Hause komme, dann mache ich das Protokoll im Bett als Schlaf-Anker.“
+- „Wenn ich unterwegs übernachte, dann nehme ich eine Socke meines Ankers mit.“
+- „Wenn ich einen Tag vergessen habe, dann mache ich am nächsten Morgen den 60-Sekunden-Test und abends normal weiter.“
+
+Schreib dir zwei solcher Sätze auf. Sie kosten eine Minute und retten viele Abende.
+
+<!-- icon: chart-line -->
+## Woche 4 und danach
+
+Nach 21 Tagen hast du einen Anker, der wirkt. Wie es weitergeht, entscheidest du in der Kalibrierung. Drei sinnvolle Wege:
+
+- **Festigen:** Noch eine Woche täglich, wenn dein Vergleich am Tag 21 nur kleine Veränderungen zeigt.
+- **Übertragen:** Den Unterwegs-Anker aufbauen (Kapitel 5) und den Anker in den Alltag tragen (Kapitel 12).
+- **Erweitern:** Mit dem Stack beginnen (Kapitel 8) und das erste weitere Protokoll hinzufügen.
+
+Egal welcher Weg: Das Sock-Anchor-Protokoll bleibt dein Basistraining, drei- bis viermal pro Woche.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
@@ -774,6 +999,41 @@ Am Ende geht es nicht darum, alle sieben Protokolle für immer durchzuziehen. Es
 
 Die nächsten beiden Kapitel beschreiben die Protokolle 1 bis 6 im Detail.
 
+<!-- icon: notebook-pen -->
+## Ein Beispiel: vier Wochen Kalibrierung
+
+_Fiktives Beispiel zur Veranschaulichung._
+
+| Woche | Protokoll | Tage | Was sich verändert hat | Änderung für nächste Woche |
+|---|---|---|---|---|
+| 1 | Sock-Anchor + Atem-Protokoll | 6/7 | Anspannung abends Ø 6 → 5 | Schlaf-Anker dazu |
+| 2 | + Schlaf-Anker | 7/7 | Einschlafzeit geschätzt 30 → 20 min | Handy aus dem Schlafzimmer (Input-Fenster) |
+| 3 | + Input-Fenster | 5/7 | Bildschirmzeit −1 h/Tag, Einschlafen leichter | zwei Fenster sind zu wenig, auf drei erhöhen |
+| 4 | Input-Fenster angepasst | 7/7 | Ruhepuls morgens Ø 2 Schläge niedriger | Bewegungs-Reset dazu |
+
+So sieht eine gute Kalibrierung aus: kurz, ehrlich, mit genau einer Änderung pro Woche. Woche 3 zeigt auch, dass Anpassen erlaubt ist. Ein Protokoll, das nicht zu deinem Alltag passt, wird angepasst, nicht durchgequält.
+
+<!-- icon: users -->
+## Drei Stack-Profile zum Start
+
+Wenn du nicht weißt, womit du beginnen sollst, wähle das Profil, das am besten zu dir passt:
+
+**Profil Büro: Fokus und Abschalten**
+Atem-Protokoll → Präsenz-Reset → Input-Fenster → Morgen-Stack. Für alle, deren Kopf tagsüber zwischen Meetings springt und abends nicht abschaltet.
+
+**Profil Sport: Leistung und Erholung**
+Atem-Protokoll → Bewegungs-Reset → Schlaf-Anker → Recovery-Anker (Kapitel 12). Für alle, die viel trainieren und schneller regenerieren wollen.
+
+**Profil Schlaf: besser einschlafen**
+Schlaf-Anker → Input-Fenster → Bewegungs-Reset (tagsüber, draußen) → Atem-Protokoll vor dem Schlafen. Für alle, deren größtes Thema das Einschlafen ist.
+
+In allen drei Profilen läuft die Kalibrierung jeden Sonntag mit. Nach vier Wochen weißt du, ob das Profil passt oder ob du umbaust.
+
+<!-- icon: ban -->
+## Was ein Stack nicht sein soll
+
+Ein Stack ist kein Pflichtprogramm, das du abarbeitest. Wenn du merkst, dass die Protokolle selbst zu Stress werden, ist das ein Signal zum Reduzieren. Dann gilt: zurück auf ein oder zwei Protokolle, die dir gut tun. Weniger, aber regelmäßig, schlägt mehr, aber selten.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
@@ -864,6 +1124,46 @@ Im Alltag kommt Stress selten zur geplanten Zeit. Für diesen Fall gibt es eine 
 
 Das dauert etwa eine Minute. Danach entscheidest du, wie es weitergeht, mit etwas mehr Abstand zur Situation.
 
+<!-- icon: laptop -->
+## Ein Arbeitstag mit dem Stack
+
+_Beispielablauf. Uhrzeiten nach deinem Alltag anpassen._
+
+| Zeit | Moment | Protokoll |
+|---|---|---|
+| 06:45 | Aufstehen | Morgen-Stack: Wasser, Mobilität, 3 min Atmung, ein Satz |
+| 08:30 | Arbeitsbeginn | Präsenz-Reset, dann erste Aufgabe |
+| 10:30 | nach 90 min Sitzen | Bewegungs-Reset (Kapitel 10) |
+| 12:00 | Input-Fenster 1 | Nachrichten und Social Media, 15 min |
+| 14:00 | Koffeinstopp | Wasser oder Tee statt Kaffee |
+| 15:00 | vor schwierigem Gespräch | Atem-Protokoll, Unterwegs-Anker |
+| 17:30 | Input-Fenster 2 | Nachrichten, dann Handy weg |
+| 18:30 | Feierabend | Sock-Anchor-Protokoll |
+| 21:30 | Bildschirm aus | 60 min ohne Bildschirm |
+| 22:30 | im Bett | Schlaf-Anker |
+
+Niemand macht alles davon an jedem Tag. Der Plan zeigt, wie die Protokolle zusammenspielen. Fang mit zwei Zeilen an.
+
+<!-- icon: message-square-text -->
+## Meetings und Gespräche
+
+Gerade in Gesprächen zeigt sich, ob dein Nervensystem flexibel ist. Drei Momente lohnen sich besonders:
+
+- **Davor:** eine Minute Atem-Protokoll, die letzten drei Ausatmungen etwas länger. Dazu der Unterwegs-Anker.
+- **Währenddessen:** Wenn es hitzig wird, einmal bewusst lang ausatmen, bevor du antwortest. Niemand bemerkt es, aber du gewinnst zwei Sekunden Abstand.
+- **Danach:** Präsenz-Reset, bevor du in das nächste Meeting gehst. So nimmst du die Stimmung des letzten Gesprächs nicht mit.
+
+<!-- icon: laptop -->
+## Digitale Ruhe konkret
+
+Input-Fenster gelingen leichter, wenn das Handy dich nicht ständig ruft. Fünf Einstellungen, die wenig Aufwand kosten:
+
+1. **Benachrichtigungen aus** für alle Apps außer Anrufen und den wichtigsten Kontakten.
+2. **Social Media vom Startbildschirm** in einen Ordner auf der zweiten Seite verschieben.
+3. **Fokus- oder Nicht-stören-Modus** zu festen Zeiten automatisch einschalten.
+4. **Ladestation außerhalb des Schlafzimmers.** Als Wecker reicht ein einfacher Wecker.
+5. **Bildschirmzeit wöchentlich ansehen**, am besten in der Kalibrierung am Sonntag.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
@@ -931,6 +1231,39 @@ Anhaltende Schlafprobleme über mehrere Wochen gehören zu einer Ärztin oder ei
 ## Erholung im Wochenrhythmus
 
 Die beiden Protokolle passen gut zusammen: tagsüber Bewegungs-Reset nach langem Sitzen, abends Schlaf-Anker. In der Kalibrierung am Sonntag schaust du, wie sich deine Einschlafzeit und deine Anspannung am Abend entwickeln. Wenn beides besser wird, hat dein Stack eine solide Basis für die Erholung.
+
+<!-- icon: moon -->
+## Die Schlafumgebung
+
+Der Schlaf-Anker wirkt am besten in einer Umgebung, die Schlaf leicht macht. Drei Dinge sind bewährt:
+
+- **Dunkel.** Vorhänge oder Rollos, die das Licht abhalten, kein leuchtendes Display im Blickfeld.
+- **Kühl.** Ein eher kühles Schlafzimmer wird von vielen Menschen als angenehmer zum Einschlafen empfunden als ein warmes.
+- **Ruhig.** Wenn Geräusche stören, können Ohrstöpsel helfen.
+
+Das Bett selbst ist Teil der Kopplung. Je mehr du es nur zum Schlafen nutzt, desto stärker wird die Verbindung Bett und Ruhe.
+
+<!-- icon: sunset -->
+## Eine Abendroutine in 30 Minuten
+
+Wer abends direkt vom Bildschirm ins Bett geht, verlangt vom Nervensystem einen sehr abrupten Wechsel. Eine kurze Routine macht den Übergang weicher:
+
+1. **30 Minuten vorher:** Bildschirm aus, Licht dimmen.
+2. **Etwas Ruhiges:** ein paar Seiten auf Papier lesen, aufräumen, Tee.
+3. **Morgen vorbereiten:** drei Dinge für morgen auf einen Zettel schreiben. Was auf dem Papier steht, muss der Kopf nicht mehr festhalten.
+4. **Im Bett:** Schlaf-Anker.
+
+Diese Routine ist selbst ein Anker. Nach einigen Wochen beginnt dein Körper schon beim Dimmen des Lichts mit dem Herunterfahren.
+
+<!-- icon: timer -->
+## Kurze Pause am Tag
+
+Auch tagsüber kann ein kurzer Reset helfen, etwa im Mittagstief. Wenn du die Möglichkeit hast, ist eine kurze Pause von 10 bis 20 Minuten im Liegen oder Sitzen eine gute Gelegenheit für dein Protokoll: drei Runden 4-6-Atmung, Anker, dann einfach ruhen. Stell dir einen Wecker. Längere Pausen am Nachmittag können bei manchen Menschen den Nachtschlaf stören. Probier aus, was bei dir passt, und notiere es in der Kalibrierung.
+
+<!-- icon: dumbbell -->
+## Erholung nach Belastung
+
+Nach einem harten Training, einem langen Flug oder einem besonders anstrengenden Tag ist dein System stärker aktiviert als sonst. Hier lohnt es sich, das Protokoll bewusst zu verlängern: fünf statt drei Runden Atmung, eine Minute statt dreißig Sekunden im Theta-Moment. Der Anker bleibt gleich. So nutzt du ihn genau dann, wenn du ihn am meisten brauchst, und stärkst die Kopplung zugleich.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -1035,6 +1368,43 @@ Für Menschen, die ihren Anker bereits 21 Tage trainiert haben, ist Schritt 4 be
 
 Auch wenn du allein übst, gelten die drei Phasen im Kleinen. Dein Pre-Talk ist die Klarheit, warum du übst. Dein Set-Up ist der Moment, in dem du dich hinsetzt und bewusst ankommst. Deine Induktion ist das Sock-Anchor-Protokoll. Wer den Rahmen ernst nimmt, braucht für den Rest weniger Anstrengung.
 
+<!-- icon: message-square-text -->
+## Sprache in der Anleitung
+
+Wie du anleitest, ist genauso wichtig wie was du anleitest. Ein paar Grundsätze haben sich bewährt:
+
+- **Langsam sprechen.** Langsamer als im Alltag, mit Pausen. Die Pausen sind Teil der Anleitung.
+- **Im Rhythmus der Ausatmung.** Sprich die wichtigsten Worte, während die Person ausatmet. So unterstützt die Stimme die Bremsphase des Vagus-Nervs.
+- **Positiv formulieren.** „Deine Schultern werden schwerer“ statt „Du bist nicht mehr angespannt“. Der Körper folgt Bildern, nicht Verneinungen.
+- **Einladen statt befehlen.** „Vielleicht bemerkst du …“ lässt Raum. Jede Reaktion ist richtig.
+- **Die Worte der Person nutzen.** Wenn sie im Pre-Talk von einem Strand gesprochen hat, nimm das Bild auf, nicht deines.
+
+<!-- icon: message-square-text -->
+## Ein Pre-Talk in fünf Minuten
+
+_Beispiel für den Gesprächsablauf. In eigenen Worten führen._
+
+1. **Begrüßen und fragen:** „Was möchtest du heute mitnehmen?“ Zuhören, nachfragen, zusammenfassen.
+2. **Erklären:** „Wir machen eine geführte Entspannung. Du bleibst die ganze Zeit wach genug, um zu hören, was ich sage. Du kannst jederzeit sprechen, die Augen öffnen oder aufstehen.“
+3. **Mythen klären:** „Du wirst nichts tun, was du nicht willst. Es ist eher wie kurz vor dem Einschlafen.“
+4. **Grenzen erfragen:** „Gibt es etwas, das ich wissen sollte? Themen, die du heute nicht ansprechen möchtest?“
+5. **Zustimmung einholen:** „Ist das für dich so in Ordnung?“ Erst nach einem klaren Ja geht es weiter.
+
+<!-- icon: circle-help -->
+## Wenn jemand kaum reagiert
+
+Manche Menschen spüren bei den Vorübungen wenig. Das ist kein Problem und auch kein Zeichen, dass Entspannung bei ihnen nicht funktioniert. Häufige Gründe: Unsicherheit, zu viel Selbstbeobachtung, der falsche Sinneskanal. Was hilft: offen nachfragen, wie es war, die Vorübung mit einem anderen Bild wiederholen, oder direkt mit der Atmung beginnen, die bei fast allen Menschen eine spürbare Veränderung bringt. Niemand muss sich beweisen.
+
+<!-- icon: video -->
+## Sitzungen online
+
+Viele Sitzungen finden heute per Video statt. Der Rahmen bleibt derselbe, ein paar Punkte kommen dazu:
+
+- **Technik vorher testen:** Ton, Kamera, stabile Verbindung. Kopfhörer verbessern die Verständlichkeit deutlich.
+- **Sicherer Ort:** Die Person sitzt bequem, ungestört, nicht im Auto, nicht beim Gehen.
+- **Plan für Abbrüche:** Wenn die Verbindung abreißt, öffnet die Person die Augen und ruft zurück. Das wird im Pre-Talk vereinbart.
+- **Kamera so einstellen**, dass du Gesicht und Oberkörper siehst. So kannst du Atmung und Reaktionen verfolgen.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
@@ -1107,6 +1477,33 @@ Was jetzt zählt, ist nicht das nächste Buch, sondern der nächste Abend. Setz 
 Im kostenlosen VIP-Bereich für Leser findest du Werkzeuge, die dich dabei begleiten: einen Atem-Timer, den Stack zum Nachlesen und neue Protokolle. Den Zugang findest du über den QR-Code im Anhang.
 
 **WHY NOT? BE THE CHANGE.**
+
+<!-- icon: users -->
+## Drei Wege, das Protokoll zu nutzen
+
+_Fiktive Beispiele zur Veranschaulichung._
+
+**Jonas, Führungskraft.** Sein Problem ist der Abend: Nach zehn Stunden Meetings läuft der Kopf weiter. Er nutzt das Sock-Anchor-Protokoll direkt nach dem Heimkommen und vor wichtigen Gesprächen seinen Unterwegs-Anker, Daumen und Zeigefinger. Nach zwei Monaten sagt er: Der Feierabend beginnt jetzt, wenn ich ihn beginne, nicht wenn der Kopf irgendwann aufgibt.
+
+**Aylin, Läuferin.** Sie trainiert für einen Halbmarathon und ist am Start oft zu nervös. Sie baut einen Fokus-Anker auf: zwei Runden 4-6-Atmung, dann einmal die Schnürsenkel nachziehen, langsam. Nach dem Training macht sie den Recovery-Anker mit der Socke. Am Wettkampftag nutzt sie den Fokus-Anker in der Startaufstellung.
+
+**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Der gleiche Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens, gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
+
+<!-- icon: calendar-check -->
+## Dein 90-Tage-Plan
+
+Wenn du alles aus diesem Buch zusammennimmst, ergibt sich ein Plan für etwa drei Monate:
+
+| Zeitraum | Fokus | Kapitel |
+|---|---|---|
+| Woche 0 | Ausgangswert messen | 4 |
+| Woche 1–3 | Sock-Anchor-Protokoll, 21 Tage | 5–7 |
+| Woche 4 | Vergleich, Unterwegs-Anker beginnen | 5, 7 |
+| Woche 5–11 | Stack aufbauen, ein Protokoll pro Woche | 8–10 |
+| ab Woche 6 | Anker in einen Alltags- oder Sportmoment übertragen | 12 |
+| Woche 12 | Bilanz: Ausgangswert gegen heute | 4, 8 |
+
+Am Ende der zwölf Wochen hast du einen Anker, einen Stack, der zu dir passt, und vier Messreihen, die dir zeigen, was sich verändert hat. Vor allem aber hast du eine Fähigkeit, die dir niemand mehr nehmen kann.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute

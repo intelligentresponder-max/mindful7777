@@ -59,6 +59,42 @@ Was gut belegt ist: Entspannung, geschlossene Augen und ruhige Atmung verändern
 
 Vorher brauchst du noch ein Stück Anatomie: den Nerv, über den du den Wechsel am direktesten ansprichst.
 
+<!-- icon: sunset -->
+## Ein Abend in Wellen
+
+Damit die Bänder greifbar werden, begleite einmal einen ganz normalen Abend.
+
+**18:40 Uhr.** Du kommst nach Hause, das letzte Telefonat hängt noch nach. Im Kopf läuft eine Liste: Was ist morgen offen, wem musst du noch antworten? Das ist Beta in Reinform. Schnell, nach außen gerichtet, lösungsorientiert, und gerade nicht mehr nützlich.
+
+**18:50 Uhr.** Du setzt dich hin, schließt die Augen und atmest ein paar Mal langsam aus. Die Liste ist noch da, aber sie wird leiser. Geräusche aus der Wohnung rücken in den Hintergrund. Hier nimmt Alpha zu: wach, aber entspannt.
+
+**18:53 Uhr.** Du bleibst sitzen. Ein Bild vom Wochenende taucht auf, ohne dass du daran denken wolltest. Für einen Moment weißt du nicht, ob eine Minute oder fünf vergangen sind. Das ist der Bereich, in dem Theta stärker wird.
+
+**18:55 Uhr.** Du öffnest die Augen. Die Liste ist immer noch da, aber sie fühlt sich anders an. Nicht erledigt, aber auch nicht mehr drängend.
+
+Diese 15 Minuten lassen sich nicht in jedem Detail messen, schon gar nicht ohne Labor. Aber sie beschreiben gut, was die meisten Menschen erleben. Mit dem Protokoll aus diesem Buch wird aus 15 Minuten nach und nach etwa 90 Sekunden, weil dein Anker den Weg abkürzt.
+
+<!-- icon: ear -->
+## Woran du den Wechsel bemerkst
+
+Ohne EEG bist du auf dein eigenes Erleben angewiesen. Diese Zeichen berichten viele Menschen, wenn sie aus Beta herauskommen:
+
+- **Geräusche werden leiser**, obwohl sich die Lautstärke nicht ändert.
+- **Das Zeitgefühl verschiebt sich.** Eine Minute fühlt sich länger oder kürzer an.
+- **Der Körper wird schwer oder weit.** Hände und Füße fühlen sich wärmer an.
+- **Gedanken werden zu Bildern.** Statt Sätzen tauchen Szenen auf.
+- **Der Kiefer löst sich**, die Zunge liegt locker im Mund.
+- **Ein tiefer Atemzug kommt von selbst**, manchmal ein Gähnen.
+
+Du musst nicht alle bemerken. Schon eines davon zeigt dir, dass der Wechsel begonnen hat. Notiere in den nächsten Tagen, welches Zeichen bei dir zuerst auftaucht. Das wird später dein persönlicher Marker: Sobald du ihn spürst, weißt du, dass du im richtigen Zustand für deinen Anker bist.
+
+<!-- icon: target -->
+## Alpha ist kein Umweg, sondern eine Station
+
+Viele Leser fragen: Muss ich bis Theta kommen, damit es wirkt? Die Antwort ist nein. Schon der Wechsel in einen entspannten Alpha-Zustand ist für dein Nervensystem ein deutliches Signal. Für die Kopplung zählt vor allem, dass der Unterschied zwischen vorher und nachher spürbar ist.
+
+Theta ist eher die Tiefe, die sich mit Übung einstellt, nicht das Ziel jeder einzelnen Sitzung. An Abenden, an denen du sehr aufgedreht bist, ist schon Alpha ein großer Schritt. An ruhigen Abenden geht es tiefer. Beides ist Training.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 

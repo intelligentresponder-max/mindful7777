@@ -52,6 +52,39 @@ Anhaltende Schlafprobleme über mehrere Wochen gehören zu einer Ärztin oder ei
 
 Die beiden Protokolle passen gut zusammen: tagsüber Bewegungs-Reset nach langem Sitzen, abends Schlaf-Anker. In der Kalibrierung am Sonntag schaust du, wie sich deine Einschlafzeit und deine Anspannung am Abend entwickeln. Wenn beides besser wird, hat dein Stack eine solide Basis für die Erholung.
 
+<!-- icon: moon -->
+## Die Schlafumgebung
+
+Der Schlaf-Anker wirkt am besten in einer Umgebung, die Schlaf leicht macht. Drei Dinge sind bewährt:
+
+- **Dunkel.** Vorhänge oder Rollos, die das Licht abhalten, kein leuchtendes Display im Blickfeld.
+- **Kühl.** Ein eher kühles Schlafzimmer wird von vielen Menschen als angenehmer zum Einschlafen empfunden als ein warmes.
+- **Ruhig.** Wenn Geräusche stören, können Ohrstöpsel helfen.
+
+Das Bett selbst ist Teil der Kopplung. Je mehr du es nur zum Schlafen nutzt, desto stärker wird die Verbindung Bett und Ruhe.
+
+<!-- icon: sunset -->
+## Eine Abendroutine in 30 Minuten
+
+Wer abends direkt vom Bildschirm ins Bett geht, verlangt vom Nervensystem einen sehr abrupten Wechsel. Eine kurze Routine macht den Übergang weicher:
+
+1. **30 Minuten vorher:** Bildschirm aus, Licht dimmen.
+2. **Etwas Ruhiges:** ein paar Seiten auf Papier lesen, aufräumen, Tee.
+3. **Morgen vorbereiten:** drei Dinge für morgen auf einen Zettel schreiben. Was auf dem Papier steht, muss der Kopf nicht mehr festhalten.
+4. **Im Bett:** Schlaf-Anker.
+
+Diese Routine ist selbst ein Anker. Nach einigen Wochen beginnt dein Körper schon beim Dimmen des Lichts mit dem Herunterfahren.
+
+<!-- icon: timer -->
+## Kurze Pause am Tag
+
+Auch tagsüber kann ein kurzer Reset helfen, etwa im Mittagstief. Wenn du die Möglichkeit hast, ist eine kurze Pause von 10 bis 20 Minuten im Liegen oder Sitzen eine gute Gelegenheit für dein Protokoll: drei Runden 4-6-Atmung, Anker, dann einfach ruhen. Stell dir einen Wecker. Längere Pausen am Nachmittag können bei manchen Menschen den Nachtschlaf stören. Probier aus, was bei dir passt, und notiere es in der Kalibrierung.
+
+<!-- icon: dumbbell -->
+## Erholung nach Belastung
+
+Nach einem harten Training, einem langen Flug oder einem besonders anstrengenden Tag ist dein System stärker aktiviert als sonst. Hier lohnt es sich, das Protokoll bewusst zu verlängern: fünf statt drei Runden Atmung, eine Minute statt dreißig Sekunden im Theta-Moment. Der Anker bleibt gleich. So nutzt du ihn genau dann, wenn du ihn am meisten brauchst, und stärkst die Kopplung zugleich.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 

@@ -77,6 +77,41 @@ Am Ende geht es nicht darum, alle sieben Protokolle für immer durchzuziehen. Es
 
 Die nächsten beiden Kapitel beschreiben die Protokolle 1 bis 6 im Detail.
 
+<!-- icon: notebook-pen -->
+## Ein Beispiel: vier Wochen Kalibrierung
+
+_Fiktives Beispiel zur Veranschaulichung._
+
+| Woche | Protokoll | Tage | Was sich verändert hat | Änderung für nächste Woche |
+|---|---|---|---|---|
+| 1 | Sock-Anchor + Atem-Protokoll | 6/7 | Anspannung abends Ø 6 → 5 | Schlaf-Anker dazu |
+| 2 | + Schlaf-Anker | 7/7 | Einschlafzeit geschätzt 30 → 20 min | Handy aus dem Schlafzimmer (Input-Fenster) |
+| 3 | + Input-Fenster | 5/7 | Bildschirmzeit −1 h/Tag, Einschlafen leichter | zwei Fenster sind zu wenig, auf drei erhöhen |
+| 4 | Input-Fenster angepasst | 7/7 | Ruhepuls morgens Ø 2 Schläge niedriger | Bewegungs-Reset dazu |
+
+So sieht eine gute Kalibrierung aus: kurz, ehrlich, mit genau einer Änderung pro Woche. Woche 3 zeigt auch, dass Anpassen erlaubt ist. Ein Protokoll, das nicht zu deinem Alltag passt, wird angepasst, nicht durchgequält.
+
+<!-- icon: users -->
+## Drei Stack-Profile zum Start
+
+Wenn du nicht weißt, womit du beginnen sollst, wähle das Profil, das am besten zu dir passt:
+
+**Profil Büro: Fokus und Abschalten**
+Atem-Protokoll → Präsenz-Reset → Input-Fenster → Morgen-Stack. Für alle, deren Kopf tagsüber zwischen Meetings springt und abends nicht abschaltet.
+
+**Profil Sport: Leistung und Erholung**
+Atem-Protokoll → Bewegungs-Reset → Schlaf-Anker → Recovery-Anker (Kapitel 12). Für alle, die viel trainieren und schneller regenerieren wollen.
+
+**Profil Schlaf: besser einschlafen**
+Schlaf-Anker → Input-Fenster → Bewegungs-Reset (tagsüber, draußen) → Atem-Protokoll vor dem Schlafen. Für alle, deren größtes Thema das Einschlafen ist.
+
+In allen drei Profilen läuft die Kalibrierung jeden Sonntag mit. Nach vier Wochen weißt du, ob das Profil passt oder ob du umbaust.
+
+<!-- icon: ban -->
+## Was ein Stack nicht sein soll
+
+Ein Stack ist kein Pflichtprogramm, das du abarbeitest. Wenn du merkst, dass die Protokolle selbst zu Stress werden, ist das ein Signal zum Reduzieren. Dann gilt: zurück auf ein oder zwei Protokolle, die dir gut tun. Weniger, aber regelmäßig, schlägt mehr, aber selten.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 

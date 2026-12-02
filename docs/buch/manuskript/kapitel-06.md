@@ -71,6 +71,52 @@ Insgesamt etwa 90 Sekunden. Wenn du am Anfang länger brauchst, ist das völlig 
 
 **Darf ich die Socke tagsüber normal ausziehen?** Ja. Entscheidend ist die langsame, bewusste Ausführung. Das schnelle Ausziehen nach dem Sport ist für deinen Körper ein anderer Reiz.
 
+<!-- icon: sunset -->
+## Ein Abend mit dem Protokoll
+
+So kann es aussehen, wenn du das Protokoll zum ersten Mal machst.
+
+Du kommst nach Hause, legst Tasche und Jacke ab. Das Handy kommt in die Schublade im Flur. Du setzt dich auf deinen festen Platz, die Sofaecke. Die Socken hast du noch an.
+
+Du stellst die Füße auf den Boden und sagst dir innerlich: „Jetzt ist Feierabend.“ Dann atmest du ein, vier Sekunden, und aus, sechs Sekunden. Beim ersten Atemzug bist du noch im Kopf beim Tag. Beim zweiten merkst du, wie die Schultern ein wenig sinken. Beim dritten wird es leiser.
+
+Du beugst dich nach vorn und greifst die Socke am Bündchen. Ganz langsam ziehst du sie nach unten, über die Ferse, über den Fuß. Du spürst den Stoff und dann die kühle Luft. Es dauert vielleicht zwanzig Sekunden, länger als je zuvor.
+
+Dann sitzt du einfach da. Die Augen sind geschlossen. Ein Gedanke an morgen kommt, du lässt ihn vorbeiziehen. Deine Hände liegen schwer auf den Oberschenkeln. Nach einer halben Minute öffnest du die Augen, atmest einmal normal und stehst auf.
+
+Das war es. Neunzig Sekunden. Vielleicht hat es sich unspektakulär angefühlt. Genau so soll es sein.
+
+<!-- icon: ban -->
+## Die häufigsten Ausführungsfehler
+
+Aus den Rückmeldungen vieler Menschen, die mit Ankern üben, kehren fünf Fehler immer wieder:
+
+1. **Zu schnell.** Die Geste wird in drei Sekunden erledigt statt in zwanzig. Langsamkeit ist kein Detail, sie ist der Kern des Ankers.
+2. **Anker vor der Ruhe.** Wer die Socke auszieht, bevor die Atmung gewirkt hat, koppelt den Anker an Anspannung statt an Ruhe.
+3. **Handy in Reichweite.** Ein einziger Blick aufs Display unterbricht den Zustand.
+4. **Wechselnder Anker.** Mal die linke, mal die rechte Socke, mal eine dicke Wintersocke. Für den Körper sind das verschiedene Reize.
+5. **Bewerten statt erleben.** „Wirkt es schon?“ ist ein Beta-Gedanke. Lass die Bewertung für die Messung danach.
+
+<!-- icon: bed -->
+## Varianten
+
+**Im Liegen.** Wenn du das Protokoll im Bett machst, ziehst du die Socke im Liegen aus, ein Bein leicht angewinkelt. Das ist die Grundlage für den Schlaf-Anker in Kapitel 10.
+
+**Mit Unterwegs-Anker.** Ab Woche 4 ergänzt du am Ende von Schritt 3 deinen kleinen Anker, etwa Daumen und Zeigefinger. So überträgst du die Kopplung auf eine Geste, die du überall nutzen kannst.
+
+**Mit Begleitstimme.** Wenn dir am Anfang Struktur hilft, nimm die fünf Schritte mit deiner eigenen Stimme auf und spiel sie ab. Sprich langsam, mit Pausen, die so lang sind wie die Atemzüge. Nach einer Woche brauchst du die Aufnahme meist nicht mehr.
+
+<!-- icon: message-square-text -->
+## Die fünf Sätze zum Mitsprechen
+
+Für die ersten Tage kannst du dir diese Sätze innerlich vorsagen, einen pro Schritt:
+
+1. „Jetzt ist Feierabend.“
+2. „Ein, zwei, drei, vier. Aus, zwei, drei, vier, fünf, sechs.“
+3. „Ganz langsam.“
+4. „Nichts zu tun.“
+5. „Morgen wieder.“
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 

@@ -58,6 +58,33 @@ Im kostenlosen VIP-Bereich für Leser findest du Werkzeuge, die dich dabei begle
 
 **WHY NOT? BE THE CHANGE.**
 
+<!-- icon: users -->
+## Drei Wege, das Protokoll zu nutzen
+
+_Fiktive Beispiele zur Veranschaulichung._
+
+**Jonas, Führungskraft.** Sein Problem ist der Abend: Nach zehn Stunden Meetings läuft der Kopf weiter. Er nutzt das Sock-Anchor-Protokoll direkt nach dem Heimkommen und vor wichtigen Gesprächen seinen Unterwegs-Anker, Daumen und Zeigefinger. Nach zwei Monaten sagt er: Der Feierabend beginnt jetzt, wenn ich ihn beginne, nicht wenn der Kopf irgendwann aufgibt.
+
+**Aylin, Läuferin.** Sie trainiert für einen Halbmarathon und ist am Start oft zu nervös. Sie baut einen Fokus-Anker auf: zwei Runden 4-6-Atmung, dann einmal die Schnürsenkel nachziehen, langsam. Nach dem Training macht sie den Recovery-Anker mit der Socke. Am Wettkampftag nutzt sie den Fokus-Anker in der Startaufstellung.
+
+**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Der gleiche Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens, gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
+
+<!-- icon: calendar-check -->
+## Dein 90-Tage-Plan
+
+Wenn du alles aus diesem Buch zusammennimmst, ergibt sich ein Plan für etwa drei Monate:
+
+| Zeitraum | Fokus | Kapitel |
+|---|---|---|
+| Woche 0 | Ausgangswert messen | 4 |
+| Woche 1–3 | Sock-Anchor-Protokoll, 21 Tage | 5–7 |
+| Woche 4 | Vergleich, Unterwegs-Anker beginnen | 5, 7 |
+| Woche 5–11 | Stack aufbauen, ein Protokoll pro Woche | 8–10 |
+| ab Woche 6 | Anker in einen Alltags- oder Sportmoment übertragen | 12 |
+| Woche 12 | Bilanz: Ausgangswert gegen heute | 4, 8 |
+
+Am Ende der zwölf Wochen hast du einen Anker, einen Stack, der zu dir passt, und vier Messreihen, die dir zeigen, was sich verändert hat. Vor allem aber hast du eine Fähigkeit, die dir niemand mehr nehmen kann.
+
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
