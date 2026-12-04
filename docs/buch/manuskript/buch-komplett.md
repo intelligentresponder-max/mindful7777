@@ -269,7 +269,7 @@ Du musst nicht alle bemerken. Schon eines davon zeigt dir, dass der Wechsel bego
 <!-- icon: target -->
 ## Alpha ist kein Umweg, sondern eine Station
 
-Viele Leser fragen: Muss ich bis Theta kommen, damit es wirkt? Die Antwort ist nein. Schon der Wechsel in einen entspannten Alpha-Zustand ist für dein Nervensystem ein deutliches Signal. Für die Kopplung zählt vor allem, dass der Unterschied zwischen vorher und nachher spürbar ist.
+Eine häufige Frage lautet: Muss ich bis Theta kommen, damit es wirkt? Die Antwort ist nein. Schon der Wechsel in einen entspannten Alpha-Zustand ist für dein Nervensystem ein deutliches Signal. Für die Kopplung zählt vor allem, dass der Unterschied zwischen vorher und nachher spürbar ist.
 
 Theta ist eher die Tiefe, die sich mit Übung einstellt, nicht das Ziel jeder einzelnen Sitzung. An Abenden, an denen du sehr aufgedreht bist, ist schon Alpha ein großer Schritt. An ruhigen Abenden geht es tiefer. Beides ist Training.
 
@@ -434,7 +434,7 @@ Der **Ruhepuls** ist die Zahl deiner Herzschläge pro Minute, wenn du völlig ru
 
 So misst du ihn ohne Gerät: zwei Finger an die Innenseite des Handgelenks, 30 Sekunden zählen, mal 2. Mit Smartwatch oder Brustgurt geht es automatisch.
 
-Wichtig: Der Ruhepuls ist sehr individuell. Trainierte Ausdauersportler haben oft deutlich niedrigere Werte als untrainierte Menschen. Vergleiche dich deshalb nicht mit anderen, sondern nur mit dir selbst. Ein Ruhepuls, der über Wochen leicht sinkt, ist meist ein gutes Zeichen. Ein plötzlich erhöhter Ruhepuls am Morgen kann auf schlechten Schlaf, Alkohol am Vorabend, eine beginnende Erkältung oder hohe Belastung hinweisen.
+Wichtig: Der Ruhepuls ist sehr individuell. Wer viel Ausdauersport treibt, hat oft deutlich niedrigere Werte als untrainierte Menschen. Vergleiche dich deshalb nicht mit anderen, sondern nur mit dir selbst. Ein Ruhepuls, der über Wochen leicht sinkt, ist meist ein gutes Zeichen. Ein plötzlich erhöhter Ruhepuls am Morgen kann auf schlechten Schlaf, Alkohol am Vorabend, eine beginnende Erkältung oder hohe Belastung hinweisen.
 
 <!-- icon: heart-pulse -->
 ## Messwert 3: Herzratenvariabilität (HRV)
@@ -586,7 +586,7 @@ Wichtig: Entscheide dich für **einen** Anker und bleib 21 Tage dabei. Wer nach 
 <!-- icon: layers-3 -->
 ## Unterwegs-Anker und Zuhause-Anker
 
-Viele Leser fragen: Was mache ich im Büro, wenn ich keine Socke ausziehen kann? Die Antwort ist ein zweiter, kleiner Anker, den du **nach** dem Hauptanker aufbaust.
+Eine häufige Frage lautet: Was mache ich im Büro, wenn ich keine Socke ausziehen kann? Die Antwort ist ein zweiter, kleiner Anker, den du **nach** dem Hauptanker aufbaust.
 
 So geht es: Wenn dein Hauptanker nach drei Wochen sitzt, ergänzt du ihn am Ende des Protokolls um eine kleine Geste, zum Beispiel Daumen und Zeigefinger. Du führst beides gemeinsam aus, wieder für zwei bis drei Wochen. Danach kann die kleine Geste allein einen Teil des Resets auslösen. Das ist die Grundlage für den Einsatz in Meetings, vor Gesprächen oder im Sport (Kapitel 12).
 
@@ -954,7 +954,7 @@ Die meisten Menschen scheitern nicht an zu wenig Wissen, sondern an zu viel Vorh
 
 Deshalb gilt im Stack: **Ein Protokoll, sieben Tage, dann das nächste.** Erst wenn ein Protokoll eine Woche lang ohne große Anstrengung läuft, kommt das nächste dazu. So wächst dein Stack in etwa zwei Monaten auf alle sieben, und jedes Protokoll hat Zeit, sich zu setzen.
 
-Eine sinnvolle Reihenfolge für die meisten Leser:
+Eine sinnvolle Reihenfolge für die meisten Menschen:
 
 1. Atem-Protokoll (du kennst die 4-6-Atmung schon)
 2. Schlaf-Anker (baut direkt auf deinem Sock-Anchor auf)
@@ -995,7 +995,7 @@ Nach einigen Wochen hast du Zahlen. So liest du sie, ohne dich zu verrennen:
 <!-- icon: target -->
 ## Dein persönlicher Stack
 
-Am Ende geht es nicht darum, alle sieben Protokolle für immer durchzuziehen. Es geht darum, herauszufinden, welche Kombination für dich den größten Unterschied macht. Manche Leser bleiben bei drei Protokollen, die ihnen sehr viel bringen. Das ist ein voller Erfolg.
+Am Ende geht es nicht darum, alle sieben Protokolle für immer durchzuziehen. Es geht darum, herauszufinden, welche Kombination für dich den größten Unterschied macht. Manche bleiben bei drei Protokollen, die ihnen sehr viel bringen. Das ist ein voller Erfolg.
 
 Die nächsten beiden Kapitel beschreiben die Protokolle 1 bis 6 im Detail.
 
@@ -1433,7 +1433,7 @@ Ein Anker, der nur auf dem Sofa funktioniert, ist ein guter Anfang. Ein Anker, d
 Sport ist ein ideales Trainingsfeld für Anker, weil er klare Abläufe hat: Aufwärmen, Start, Belastung, Erholung. An zwei Stellen lohnt sich ein Anker besonders.
 
 **Vor dem Start: der Fokus-Anker.**
-Viele Athleten kennen das: Kurz vor dem Start ist die Aktivierung zu hoch. Der Puls rast, die Gedanken springen. Hier hilft dein Unterwegs-Anker aus Kapitel 5, kombiniert mit zwei Runden 4-6-Atmung. Ziel ist nicht völlige Ruhe, sondern die richtige Mischung aus Wachheit und Klarheit. Übe diese Kombination zuerst im Training, nicht erst im Wettkampf.
+Viele, die Wettkämpfe bestreiten, kennen das: Kurz vor dem Start ist die Aktivierung zu hoch. Der Puls rast, die Gedanken springen. Hier hilft dein Unterwegs-Anker aus Kapitel 5, kombiniert mit zwei Runden 4-6-Atmung. Ziel ist nicht völlige Ruhe, sondern die richtige Mischung aus Wachheit und Klarheit. Übe diese Kombination zuerst im Training, nicht erst im Wettkampf.
 
 **Nach der Belastung: der Recovery-Anker.**
 Nach dem Training bleibt das Nervensystem oft noch lange im Leistungsmodus. Ein bewusster Reset beschleunigt den Wechsel in die Erholung. Ideal: nach dem Duschen, Socken ausziehen, Sock-Anchor-Protokoll. Gerade hier passt die Socke besonders gut, weil sie ohnehin zum Ende des Trainings gehört.
@@ -1463,7 +1463,7 @@ Was du in diesem Buch aufgebaut hast, ist kein Programm mit Enddatum. Es ist ein
 
 **Rückschläge.** Es wird Wochen geben, in denen nichts klappt. Stress, Krankheit, Reisen. Das ist normal. Der wichtigste Schritt ist der nächste Abend, an dem du dich wieder hinsetzt. Nicht perfekt, nur wieder.
 
-**Weitergeben.** Viele Leser merken irgendwann, dass Familie, Freunde oder Teamkollegen fragen, was sie anders machen. Du kannst das Prinzip in einer Minute erklären: ein fester Reiz, wiederholt mit Ruhe gekoppelt, wird zum Schalter. Den Rest kann jeder selbst ausprobieren.
+**Weitergeben.** Viele merken irgendwann, dass Familie, Freundeskreis oder Team fragen, was sie anders machen. Du kannst das Prinzip in einer Minute erklären: ein fester Reiz, wiederholt mit Ruhe gekoppelt, wird zum Schalter. Den Rest können alle selbst ausprobieren.
 
 <!-- icon: circle-arrow-right -->
 ## Dein nächster Schritt
@@ -1472,7 +1472,7 @@ Du hast in diesem Buch gelernt, warum Ruhe trainierbar ist (Teil I), wie du dein
 
 Was jetzt zählt, ist nicht das nächste Buch, sondern der nächste Abend. Setz dich hin. Atme 4-6. Setz deinen Anker. Bleib einen Moment. Und morgen wieder.
 
-Im kostenlosen VIP-Bereich für Leser findest du Werkzeuge, die dich dabei begleiten: einen Atem-Timer, den Stack zum Nachlesen und neue Protokolle. Den Zugang findest du über den QR-Code im Anhang.
+Im kostenlosen VIP-Bereich zum Buch findest du Werkzeuge, die dich dabei begleiten: einen Atem-Timer, den Stack zum Nachlesen und neue Protokolle. Den Zugang findest du über den QR-Code im Anhang.
 
 **WHY NOT? BE THE CHANGE.**
 

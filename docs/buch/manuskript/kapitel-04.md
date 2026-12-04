@@ -24,7 +24,7 @@ Der **Ruhepuls** ist die Zahl deiner Herzschläge pro Minute, wenn du völlig ru
 
 So misst du ihn ohne Gerät: zwei Finger an die Innenseite des Handgelenks, 30 Sekunden zählen, mal 2. Mit Smartwatch oder Brustgurt geht es automatisch.
 
-Wichtig: Der Ruhepuls ist sehr individuell. Trainierte Ausdauersportler haben oft deutlich niedrigere Werte als untrainierte Menschen. Vergleiche dich deshalb nicht mit anderen, sondern nur mit dir selbst. Ein Ruhepuls, der über Wochen leicht sinkt, ist meist ein gutes Zeichen. Ein plötzlich erhöhter Ruhepuls am Morgen kann auf schlechten Schlaf, Alkohol am Vorabend, eine beginnende Erkältung oder hohe Belastung hinweisen.
+Wichtig: Der Ruhepuls ist sehr individuell. Wer viel Ausdauersport treibt, hat oft deutlich niedrigere Werte als untrainierte Menschen. Vergleiche dich deshalb nicht mit anderen, sondern nur mit dir selbst. Ein Ruhepuls, der über Wochen leicht sinkt, ist meist ein gutes Zeichen. Ein plötzlich erhöhter Ruhepuls am Morgen kann auf schlechten Schlaf, Alkohol am Vorabend, eine beginnende Erkältung oder hohe Belastung hinweisen.
 
 <!-- icon: heart-pulse -->
 ## Messwert 3: Herzratenvariabilität (HRV)

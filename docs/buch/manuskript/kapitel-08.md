@@ -32,7 +32,7 @@ Die meisten Menschen scheitern nicht an zu wenig Wissen, sondern an zu viel Vorh
 
 Deshalb gilt im Stack: **Ein Protokoll, sieben Tage, dann das nächste.** Erst wenn ein Protokoll eine Woche lang ohne große Anstrengung läuft, kommt das nächste dazu. So wächst dein Stack in etwa zwei Monaten auf alle sieben, und jedes Protokoll hat Zeit, sich zu setzen.
 
-Eine sinnvolle Reihenfolge für die meisten Leser:
+Eine sinnvolle Reihenfolge für die meisten Menschen:
 
 1. Atem-Protokoll (du kennst die 4-6-Atmung schon)
 2. Schlaf-Anker (baut direkt auf deinem Sock-Anchor auf)
@@ -73,7 +73,7 @@ Nach einigen Wochen hast du Zahlen. So liest du sie, ohne dich zu verrennen:
 <!-- icon: target -->
 ## Dein persönlicher Stack
 
-Am Ende geht es nicht darum, alle sieben Protokolle für immer durchzuziehen. Es geht darum, herauszufinden, welche Kombination für dich den größten Unterschied macht. Manche Leser bleiben bei drei Protokollen, die ihnen sehr viel bringen. Das ist ein voller Erfolg.
+Am Ende geht es nicht darum, alle sieben Protokolle für immer durchzuziehen. Es geht darum, herauszufinden, welche Kombination für dich den größten Unterschied macht. Manche bleiben bei drei Protokollen, die ihnen sehr viel bringen. Das ist ein voller Erfolg.
 
 Die nächsten beiden Kapitel beschreiben die Protokolle 1 bis 6 im Detail.
 

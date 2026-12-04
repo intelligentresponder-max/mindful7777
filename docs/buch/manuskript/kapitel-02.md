@@ -91,7 +91,7 @@ Du musst nicht alle bemerken. Schon eines davon zeigt dir, dass der Wechsel bego
 <!-- icon: target -->
 ## Alpha ist kein Umweg, sondern eine Station
 
-Viele Leser fragen: Muss ich bis Theta kommen, damit es wirkt? Die Antwort ist nein. Schon der Wechsel in einen entspannten Alpha-Zustand ist für dein Nervensystem ein deutliches Signal. Für die Kopplung zählt vor allem, dass der Unterschied zwischen vorher und nachher spürbar ist.
+Eine häufige Frage lautet: Muss ich bis Theta kommen, damit es wirkt? Die Antwort ist nein. Schon der Wechsel in einen entspannten Alpha-Zustand ist für dein Nervensystem ein deutliches Signal. Für die Kopplung zählt vor allem, dass der Unterschied zwischen vorher und nachher spürbar ist.
 
 Theta ist eher die Tiefe, die sich mit Übung einstellt, nicht das Ziel jeder einzelnen Sitzung. An Abenden, an denen du sehr aufgedreht bist, ist schon Alpha ein großer Schritt. An ruhigen Abenden geht es tiefer. Beides ist Training.
 
