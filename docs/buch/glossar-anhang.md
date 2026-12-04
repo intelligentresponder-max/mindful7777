@@ -212,7 +212,7 @@ _EN – **Resting heart rate**: The number of heartbeats per minute at rest. Eas
 
 ## S
 
-**Schnellinduktion** ✚ – Eine Induktion, die in Sekunden statt Minuten in den fokussierten Zustand führt. Setzt einen sicheren Rahmen aus Pre-Talk und Set-Up voraus.  
+**Schnellinduktion** ✚ – Eine Induktion, die in Sekunden bis wenigen Minuten in den fokussierten Zustand führt. Setzt einen sicheren Rahmen aus Pre-Talk und Set-Up voraus.  
 _EN – **Rapid induction**: An induction that leads into the focused state in seconds rather than minutes. Requires a safe frame built through pre-talk and set-up._
 
 **Selbsthypnose** – Dasselbe Vorgehen ohne zweite Person: Du gibst dir Induktion und Suggestionen selbst, meist über ein festes Skript oder eine Aufnahme.  
