@@ -5,7 +5,7 @@
 
 <!-- bild: buch-k05 -->
 
-In Kapitel 1 hast du gesehen, was Pawlow entdeckt hat. In diesem Kapitel wird daraus ein Bauplan. Du lernst, wie Konditionierung im Detail funktioniert, welche Fehler einen Anker schwächen und wie du deinen eigenen Anker auswählst.
+In Kapitel 1 hast du gesehen, was Pawlow entdeckt hat. In diesem Kapitel wird daraus ein Bauplan. Du lernst, wie Konditionierung im Detail funktioniert, welche Fehler einen Anker schwächen und wie du deinen eigenen Anker auswählst. Zur Erinnerung vorab noch einmal das Grundprinzip aus Kapitel 1:
 
 <!-- bild: buch-d-reiz-reset -->
 
