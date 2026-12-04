@@ -88,7 +88,7 @@ Die einfachste Messung kostet nichts: Wie angespannt fühlst du dich gerade, auf
 <!-- icon: shield-alert -->
 ## Was dieses Buch ist und was nicht
 
-Dieses Buch ist ein Trainingsbuch für mehr Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Behandlung. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest oder akut belastet bist, sprich bitte zuerst mit einer Fachperson. In Deutschland erreichst du die Telefonseelsorge kostenlos und rund um die Uhr unter 0800 111 0 111.
+Dieses Buch ist ein Trainingsbuch für mehr Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Behandlung. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest oder akut belastet bist, sprich bitte zuerst mit einer Fachperson. Kostenlos und rund um die Uhr erreichst du die Telefonseelsorge in Deutschland unter 0800 111 0 111, in Österreich unter 142 und in der Schweiz die Dargebotene Hand unter 143.
 
 Jede Übung in diesem Buch ist ein Angebot. Du entscheidest, was du ausprobierst, und du kannst jede Übung jederzeit beenden: Augen öffnen, normal weiteratmen, fertig.
 
@@ -114,6 +114,6 @@ Mehr nicht. Du brauchst für dieses Kapitel weder Socke noch Smartwatch. Nur ein
 <!-- icon: ruler -->
 ### Messpunkt
 
-- **Anspannung von 1 bis 10**, heute Abend vor dem Schlafengehen. Trag den Wert in die erste Zeile der HRV-Tabelle im Anhang ein (Spalte „Notiz“). Das ist dein erster Ausgangspunkt. In Kapitel 4 kommen Ruhepuls und HRV dazu.
+- **Anspannung von 1 bis 10**, heute Abend vor dem Schlafengehen. Trag den Wert in die erste Zeile der HRV-Tabelle im Anhang ein (Spalte „Anspannung“). Das ist dein erster Ausgangspunkt. In Kapitel 4 kommen Ruhepuls und HRV dazu.
 
 <!-- Ende Kapitel 1 · Überleitung zu Kapitel 2: „Was passiert in deinem Kopf, wenn der Reset einsetzt? Dein Gehirn schaltet um, und dieses Umschalten lässt sich messen.“ -->

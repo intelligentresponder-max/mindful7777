@@ -3637,7 +3637,7 @@
    "status": "fertig",
    "typ": "Diagramm (SVG aus Code)",
    "style": "buch-sw",
-   "alt_de": "Leere Tabelle für 7 Tage mit Spalten für Datum, Ruhepuls, HRV, Durchgänge und Notiz",
+   "alt_de": "Leere Tabelle für 7 Tage mit Spalten für Datum, Ruhepuls, HRV, Anspannung, Durchgänge und Notiz",
    "alt_en": "Empty 7-day table with columns for date, resting pulse, HRV, sessions and notes",
    "bildunterschrift_de": "Trag sieben Tage lang morgens Ruhepuls und HRV ein. So siehst du deinen Ausgangswert und den Verlauf.",
    "bildunterschrift_en": "Note your resting pulse and HRV every morning for seven days. That shows your baseline and your progress.",

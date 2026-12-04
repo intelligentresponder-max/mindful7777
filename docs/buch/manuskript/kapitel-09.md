@@ -22,7 +22,7 @@ Wir beginnen mit dem Protokoll, das du schon kennst, denn es ist die Basis für 
 **Tipp für unterwegs:** Das Atem-Protokoll ist unsichtbar. Niemand im Meeting merkt, dass du gerade 4-6 atmest.
 
 <!-- icon: target -->
-## Protokoll 1: Präsenz-Reset
+## Protokoll 2: Präsenz-Reset
 
 **Auslöser:** beim Wechsel zwischen zwei Aufgaben, zum Beispiel von Meeting zu Meeting oder vom Handy zurück zur Arbeit.
 **Dauer:** 60 Sekunden.
@@ -34,7 +34,7 @@ Wir beginnen mit dem Protokoll, das du schon kennst, denn es ist die Basis für 
 **Kombination:** Wenn dein Unterwegs-Anker sitzt (Kapitel 5), setz ihn am Ende des Präsenz-Resets ein.
 
 <!-- icon: sunrise -->
-## Protokoll 2: Morgen-Stack
+## Protokoll 1: Morgen-Stack
 
 **Auslöser:** direkt nach dem Aufstehen, vor dem ersten Blick aufs Handy.
 **Dauer:** 10–15 Minuten.

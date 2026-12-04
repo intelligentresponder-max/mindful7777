@@ -32,8 +32,6 @@ Im Alltag gibt es viele kleine Übergänge, die sich für einen Reset eignen:
 
 Ein Tipp: Wähle für den Anfang **einen** Alltagsmoment und übe dort zwei Wochen lang. Erst dann den nächsten.
 
-<!-- bild: blog07-tracker -->
-
 <!-- icon: chart-line -->
 ## Fürs Leben
 
@@ -67,7 +65,7 @@ _Fiktive Beispiele zur Veranschaulichung._
 
 **Aylin, Läuferin.** Sie trainiert für einen Halbmarathon und ist am Start oft zu nervös. Sie baut einen Fokus-Anker auf: zwei Runden 4-6-Atmung, dann einmal die Schnürsenkel nachziehen, langsam. Nach dem Training macht sie den Recovery-Anker mit der Socke. Am Wettkampftag nutzt sie den Fokus-Anker in der Startaufstellung.
 
-**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Der gleiche Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens, gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
+**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Derselbe Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens, gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
 
 <!-- icon: calendar-check -->
 ## Dein 90-Tage-Plan

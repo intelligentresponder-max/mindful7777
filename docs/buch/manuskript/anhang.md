@@ -43,7 +43,7 @@ _Vor dem Druck Angaben (Auflage, Seiten) am Original prüfen._
 <!-- icon: shield-alert -->
 ## Disclaimer
 
-Dieses Buch dient der Entspannung, dem persönlichen Wohlbefinden und dem Training von Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Diagnose oder Behandlung. Bitte führe die Übungen nicht beim Autofahren oder beim Bedienen von Maschinen durch. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest, Epilepsie hast oder hattest oder akut belastet bist, sprich vor dem Training mit einer Fachperson. Bei akuten psychischen Beschwerden: Telefonseelsorge 0800 111 0 111 (kostenlos, rund um die Uhr). Individuelle Ergebnisse variieren.
+Dieses Buch dient der Entspannung, dem persönlichen Wohlbefinden und dem Training von Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Diagnose oder Behandlung. Bitte führe die Übungen nicht beim Autofahren oder beim Bedienen von Maschinen durch. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest, Epilepsie hast oder hattest oder akut belastet bist, sprich vor dem Training mit einer Fachperson. Bei akuten psychischen Beschwerden: Telefonseelsorge 0800 111 0 111 (Deutschland), 142 (Österreich), Dargebotene Hand 143 (Schweiz); kostenlos, rund um die Uhr. Individuelle Ergebnisse variieren.
 
 <!-- icon: key-round -->
 ## Leser-Bonus

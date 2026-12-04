@@ -67,7 +67,7 @@ _Gerüst für den Satz: Icons, Bilder und wiederkehrende Kästen. Kapiteltitel a
 ## Kapitel 4: Messbar machen: Ruhepuls, HRV und dein Ausgangswert
 
 <!-- bild: buch-k04 --> _Kapitelauftakt · geplant · Brustgurt und Smartwatch mit HRV-Anzeige auf einem Holztisch am Morgen_
-<!-- bild: buch-d-hrv-tabelle --> _Diagramm + Anhang · fertig · Leere Tabelle für 7 Tage mit Spalten für Datum, Ruhepuls, HRV, Durchgänge und Notiz_
+<!-- bild: buch-d-hrv-tabelle --> _Diagramm + Anhang · fertig · Leere Tabelle für 7 Tage mit Spalten für Datum, Ruhepuls, HRV, Anspannung, Durchgänge und Notiz_
 <!-- bild: buch-h-k04 --> _Hochformat · geplant · Person sitzt morgens auf der Bettkante und liest den Ruhepuls am Handgelenk ab_
 
 <!-- icon: list-checks -->

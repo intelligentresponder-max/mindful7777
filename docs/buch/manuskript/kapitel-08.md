@@ -15,8 +15,8 @@ Du hast jetzt einen Anker, der funktioniert. Damit hast du das kürzeste und wic
 
 | # | Protokoll | Wofür | Dauer | Kapitel |
 |---|---|---|---|---|
-| 1 | Präsenz-Reset | Aufmerksamkeit zurückholen beim Aufgabenwechsel | 60 s | 9 |
-| 2 | Morgen-Stack | einen klaren Start in den Tag | 10–15 min | 9 |
+| 1 | Morgen-Stack | einen klaren Start in den Tag | 10–15 min | 9 |
+| 2 | Präsenz-Reset | Aufmerksamkeit zurückholen beim Aufgabenwechsel | 60 s | 9 |
 | 3 | Atem-Protokoll | der schnellste Zugang zum Vagus-Nerv | 3 min | 9 |
 | 4 | Input-Fenster | steuern, was du aufnimmst | dauerhaft | 9 |
 | 5 | Bewegungs-Reset | Körper vor Kopf | 5 min | 10 |
@@ -110,7 +110,7 @@ In allen drei Profilen läuft die Kalibrierung jeden Sonntag mit. Nach vier Woch
 <!-- icon: ban -->
 ## Was ein Stack nicht sein soll
 
-Ein Stack ist kein Pflichtprogramm, das du abarbeitest. Wenn du merkst, dass die Protokolle selbst zu Stress werden, ist das ein Signal zum Reduzieren. Dann gilt: zurück auf ein oder zwei Protokolle, die dir gut tun. Weniger, aber regelmäßig, schlägt mehr, aber selten.
+Ein Stack ist kein Pflichtprogramm, das du abarbeitest. Wenn du merkst, dass die Protokolle selbst zu Stress werden, ist das ein Signal zum Reduzieren. Dann gilt: zurück auf ein oder zwei Protokolle, die dir guttun. Weniger, aber regelmäßig, schlägt mehr, aber selten.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute

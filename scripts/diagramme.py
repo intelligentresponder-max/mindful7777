@@ -175,7 +175,7 @@ def stack_7(mode):
 
 def hrv_tabelle(mode):
     th, (w, h) = THEMES[mode], SIZE[mode]
-    cols = [('Tag', .07), ('Datum', .15), ('Ruhepuls (bpm)', .2), ('HRV · RMSSD (ms)', .22), ('Durchgänge', .18), ('Notiz', .18)]
+    cols = [('Tag', .06), ('Datum', .12), ('Ruhepuls', .15), ('HRV (ms)', .14), ('Anspannung 1–10', .2), ('Durchgänge', .15), ('Notiz', .17)]
     x0, y0, rh = w * .03, h * .06, h * .112
     b, x = [], x0
     tw = sum(c[1] for c in cols) * w * .94 / .99
@@ -196,7 +196,7 @@ def hrv_tabelle(mode):
         b.append(f'<line x1="{xv:.1f}" y1="{y0}" x2="{xv:.1f}" y2="{y0 + rh * 8:.1f}" stroke="{th["light"]}" stroke-width="2"/>')
     b.append(f'<rect x="{x0}" y="{y0}" width="{x - x0:.1f}" height="{rh * 8:.1f}" fill="none" stroke="{th["fg"]}" stroke-width="3"/>')
     return wrap('\n'.join(b), mode, 'HRV-Tabelle zum Ausfüllen', 'Leere Tabelle für 7 Tage: Datum, Ruhepuls, HRV (RMSSD), '
-                'Anker-Durchgänge, Notiz.')
+                'Anspannung 1–10, Anker-Durchgänge, Notiz.')
 
 
 def einundzwanzig(mode):
