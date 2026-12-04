@@ -52,7 +52,7 @@ Wichtig: Entscheide dich für **einen** Anker und bleib 21 Tage dabei. Wer nach 
 <!-- icon: layers-3 -->
 ## Unterwegs-Anker und Zuhause-Anker
 
-Viele Leser fragen: Was mache ich im Büro, wenn ich keine Socke ausziehen kann? Die Antwort ist ein zweiter, kleiner Anker, den du **nach** dem Hauptanker aufbaust.
+Eine häufige Frage lautet: Was mache ich im Büro, wenn ich keine Socke ausziehen kann? Die Antwort ist ein zweiter, kleiner Anker, den du **nach** dem Hauptanker aufbaust.
 
 So geht es: Wenn dein Hauptanker nach drei Wochen sitzt, ergänzt du ihn am Ende des Protokolls um eine kleine Geste, zum Beispiel Daumen und Zeigefinger. Du führst beides gemeinsam aus, wieder für zwei bis drei Wochen. Danach kann die kleine Geste allein einen Teil des Resets auslösen. Das ist die Grundlage für den Einsatz in Meetings, vor Gesprächen oder im Sport (Kapitel 12).
 

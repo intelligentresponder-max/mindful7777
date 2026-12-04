@@ -13,7 +13,7 @@ Ein Anker, der nur auf dem Sofa funktioniert, ist ein guter Anfang. Ein Anker, d
 Sport ist ein ideales Trainingsfeld für Anker, weil er klare Abläufe hat: Aufwärmen, Start, Belastung, Erholung. An zwei Stellen lohnt sich ein Anker besonders.
 
 **Vor dem Start: der Fokus-Anker.**
-Viele Athleten kennen das: Kurz vor dem Start ist die Aktivierung zu hoch. Der Puls rast, die Gedanken springen. Hier hilft dein Unterwegs-Anker aus Kapitel 5, kombiniert mit zwei Runden 4-6-Atmung. Ziel ist nicht völlige Ruhe, sondern die richtige Mischung aus Wachheit und Klarheit. Übe diese Kombination zuerst im Training, nicht erst im Wettkampf.
+Viele, die Wettkämpfe bestreiten, kennen das: Kurz vor dem Start ist die Aktivierung zu hoch. Der Puls rast, die Gedanken springen. Hier hilft dein Unterwegs-Anker aus Kapitel 5, kombiniert mit zwei Runden 4-6-Atmung. Ziel ist nicht völlige Ruhe, sondern die richtige Mischung aus Wachheit und Klarheit. Übe diese Kombination zuerst im Training, nicht erst im Wettkampf.
 
 **Nach der Belastung: der Recovery-Anker.**
 Nach dem Training bleibt das Nervensystem oft noch lange im Leistungsmodus. Ein bewusster Reset beschleunigt den Wechsel in die Erholung. Ideal: nach dem Duschen, Socken ausziehen, Sock-Anchor-Protokoll. Gerade hier passt die Socke besonders gut, weil sie ohnehin zum Ende des Trainings gehört.
@@ -43,7 +43,7 @@ Was du in diesem Buch aufgebaut hast, ist kein Programm mit Enddatum. Es ist ein
 
 **Rückschläge.** Es wird Wochen geben, in denen nichts klappt. Stress, Krankheit, Reisen. Das ist normal. Der wichtigste Schritt ist der nächste Abend, an dem du dich wieder hinsetzt. Nicht perfekt, nur wieder.
 
-**Weitergeben.** Viele Leser merken irgendwann, dass Familie, Freunde oder Teamkollegen fragen, was sie anders machen. Du kannst das Prinzip in einer Minute erklären: ein fester Reiz, wiederholt mit Ruhe gekoppelt, wird zum Schalter. Den Rest kann jeder selbst ausprobieren.
+**Weitergeben.** Viele merken irgendwann, dass Familie, Freundeskreis oder Team fragen, was sie anders machen. Du kannst das Prinzip in einer Minute erklären: ein fester Reiz, wiederholt mit Ruhe gekoppelt, wird zum Schalter. Den Rest können alle selbst ausprobieren.
 
 <!-- icon: circle-arrow-right -->
 ## Dein nächster Schritt
@@ -52,7 +52,7 @@ Du hast in diesem Buch gelernt, warum Ruhe trainierbar ist (Teil I), wie du dein
 
 Was jetzt zählt, ist nicht das nächste Buch, sondern der nächste Abend. Setz dich hin. Atme 4-6. Setz deinen Anker. Bleib einen Moment. Und morgen wieder.
 
-Im kostenlosen VIP-Bereich für Leser findest du Werkzeuge, die dich dabei begleiten: einen Atem-Timer, den Stack zum Nachlesen und neue Protokolle. Den Zugang findest du über den QR-Code im Anhang.
+Im kostenlosen VIP-Bereich zum Buch findest du Werkzeuge, die dich dabei begleiten: einen Atem-Timer, den Stack zum Nachlesen und neue Protokolle. Den Zugang findest du über den QR-Code im Anhang.
 
 **WHY NOT? BE THE CHANGE.**
 
