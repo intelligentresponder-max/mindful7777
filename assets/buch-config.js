@@ -54,7 +54,7 @@ window.MINDFUL_BUCH = {
   rezensionen: [],
 
   // Über den Autor – nur Fakten, die André bestätigt hat. Leer = Abschnitt unsichtbar.
-  autor: { name: 'André Schwarz', bio: { de: '', en: '' } },
+  autor: { name: 'André Schwarz', bio: { de: 'André Schwarz lebt in Frankfurt am Main und arbeitet als Texter und Ghostwriter. Mit mindful7777 entwickelt er Protokolle, die Ruhe messbar und trainierbar machen.', en: 'André Schwarz lives in Frankfurt am Main and works as a copywriter and ghostwriter. With mindful7777 he develops protocols that make calm measurable and trainable.' } },
 
   // Kit-Formular für den Leser-Bonus (Anmeldung → Double-Opt-in → Mail mit VIP-Passwort).
   // 9493952 = bestehendes Kit-Formular „Get my free book now“. Anleitung: docs/kit-vip-einrichtung.md

@@ -1546,7 +1546,7 @@ Eine Zeile pro Tag. Morgens Ruhepuls und HRV (falls vorhanden), abends Anspannun
 <!-- icon: book-a -->
 ## Glossar
 
-Die vollständige Begriffsliste (78 Begriffe, DE/EN) steht in `docs/buch/glossar-anhang.md` und wird beim Satz hier eingefügt. Einträge mit ✚ brauchen vorher Andrés Freigabe.
+Die vollständige Begriffsliste (78 Begriffe, DE/EN) steht in `docs/buch/glossar-anhang.md` und wird beim Satz hier eingefügt.
 
 <!-- icon: book-marked -->
 ## Quellen und Weiterlesen
@@ -1570,6 +1570,11 @@ Dieses Buch dient der Entspannung, dem persönlichen Wohlbefinden und dem Traini
 <!-- bild: qr-leserbonus-de-druck -->
 
 Scanne den QR-Code und melde dich für den kostenlosen VIP-Bereich an: Atem-Timer, der 7-Protokolle-Stack zum Nachlesen, Vorlagen zum Ausdrucken und neue Protokolle. Kein Abo, kein Preis.
+
+<!-- icon: user-round -->
+## Über den Autor
+
+André Schwarz lebt in Frankfurt am Main und arbeitet als Texter und Ghostwriter. Mit mindful7777 entwickelt er Protokolle, die Ruhe messbar und trainierbar machen.
 
 <!-- icon: image -->
 ## Bildnachweis
