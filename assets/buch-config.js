@@ -27,6 +27,11 @@ window.MINDFUL_BUCH = {
   isbn: '',
   asin: '',
 
+  // Studio Stillpunkt (Massage und Hypnose vor Ort, Frankfurt) – eigene Website, eigenes Repo.
+  // Leer = Hinweis „Lieber vor Ort in Frankfurt?“ auf den Fernsitzungs-Seiten bleibt unsichtbar.
+  // Sobald die Studio-Seite online ist: url eintragen (https://…), dann erscheint der Link automatisch.
+  studio: { name: 'Studio Stillpunkt', url: '' },
+
   // Cover-Bild (Pfad relativ zur Website, z. B. 'assets/images/ki/buch-cover.webp', ID buch-cover in assets/bilder.json).
   // Leer = Titelkarte og-buch.jpg. Wird als "image" ins Book-JSON-LD auf buch.html übernommen.
   cover: '',

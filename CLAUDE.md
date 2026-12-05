@@ -54,6 +54,7 @@ docs/uebersetzung-pruefliste.md) — Regeln: docs/mehrsprachigkeit.md
 | Throne | throne.com/mindful7777 | Wishlist / Support |
 | Discord | FFM-777 Server | Community |
 | Telegram | Bot (Cloudflare Worker), Code: tools/telegram-bot/ | /start-Menü mit Links, DE/EN/FR/RU, speichert nichts |
+| Studio Stillpunkt | eigene Website (Repo `studio-stillpunkt`, privat, Adresse folgt) | Massage + Hypnose vor Ort in Frankfurt. Querverlinkung erwünscht (05.12.2026): Studio verlinkt Buch/Blog/Fernsitzungen; mindful7777 zeigt „Lieber vor Ort in Frankfurt?“ auf den Fernsitzungs-Seiten, sobald `studio.url` in `assets/buch-config.js` gesetzt ist (`assets/studio-link.js`). Keine Studio-Preise auf mindful7777. |
 
 Gumroad und Ko-fi sind abgelöst und werden nicht mehr verlinkt (Ko-fi entfernt
 17.11.2026). Ausnahme: `intern/links_0.html` und `intern/links_2.html` verlinken
