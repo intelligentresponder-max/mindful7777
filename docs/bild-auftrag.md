@@ -10,8 +10,8 @@ _Automatisch erzeugt von `scripts/bild_prompts.py` aus `assets/bilder.json` – 
 
 ## Stand
 
-- **105** Bilder fertig, **64** warten auf ein KI-Bild, Foto oder SVG, **12** vorhandene Bilder mit ungeklärter Herkunft.
-- Buch: **21** Bilder geplant oder fertig, davon **8** fertig (Diagramme).
+- **105** Bilder fertig, **69** warten auf ein KI-Bild, Foto oder SVG, **12** vorhandene Bilder mit ungeklärter Herkunft.
+- Buch: **26** Bilder geplant oder fertig, davon **8** fertig (Diagramme).
 
 ## Lizenzen (vor jeder Nutzung live prüfen)
 
@@ -25,11 +25,32 @@ Diese Seiten (und das Cover) sehen Käufer bei Amazon vor dem Kauf. Hier bringen
 
 Schon fertig: `buch-d-reiz-reset` (Kap. 1/5), `buch-d-beta-theta` (Kap. 2), `buch-d-vagus` (Kap. 3), `buch-d-atemkurve` (Kap. 3/9). Noch offen:
 
+### `VORWORT-01` · KI-Illustration · buch
+
+- **Buch:** `buch/bilder/VORWORT-01.png` · Prolog · 1346 × 757 px bei 300 dpi · Graustufen · Umschlag
+- **Alt DE:** Goldene Taschenuhr wird zum Scheibenwischer, der Regentropfen als Gedanken von einer blauen Scheibe wischt
+- **Alt EN:** Golden pocket watch turning into a wiper that clears raindrops, symbolising thoughts, from a blue window
+- **Hinweis:** Langfassung Alt-Text (Doc): Goldene Taschenuhr schwingt vor einer regennassen, mitternachtsblauen Autoscheibe und wird zum Scheibenwischer, der Regentropfen als Symbol für Gedanken wegwischt. ID und Prompt von André (Script-Buch-Doc, 05.12.2026).
+
+KI-Prompt (Buch, Schwarz-Weiß-Druck):
+```text
+Golden pocket watch on a chain swinging in an arc, the arc morphing into a car windscreen wiper sweeping across a rain-covered window; raindrops on the left, clear dry glass on the right; calm.  Style: black-and-white editorial photograph for a printed book, strong light-dark contrast, clear shapes, deep blacks and clean whites, no colour gradients that turn muddy grey in print, plain uncluttered background, no text, no logos. Aspect ratio 3:2.
+Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
+```
+
+Prüfpunkte:
+- [ ] Lizenz notiert (in `assets/bilder.json`: quelle, lizenz, fotograf, abgerufen_am)
+- [ ] Keine erkennbare Person ohne Model-Release (Pflicht fürs Cover)
+- [ ] Keine fremden Logos oder Marken im Bild
+- [ ] Graustufen-Test bestanden (Bild in Graustufen ansehen: Motiv bleibt klar, nichts versumpft)
+- [ ] Alt-Text DE/EN passt zum fertigen Bild
+- [ ] Markenregel: keine Esoterik-Motive (kein Leuchten, keine Aura, kein Kosmos, keine Kerzen/Kristalle)
+
 ### `buch-cover` · Foto-Cover · beides
 
 - **Buch:** `buch/bilder/buch-cover.pdf` · Cover · laut KDP-Cover-Rechner bei 300 dpi · Farbe (Hochglanz) · Umschlag
-- **Alt DE:** Buchcover „Das mindful7777-Protokoll“ von André Schwarz
-- **Alt EN:** Book cover “Das mindful7777-Protokoll” by André Schwarz
+- **Alt DE:** Buchcover „Reset on Demand“ von André Schwarz
+- **Alt EN:** Book cover “Reset on Demand” by André Schwarz
 - **Hinweis:** Foto-Cover laut docs/buch/gliederung.md: Foto im oberen Zwei-Drittel, Navy-Band unten mit Titel. Lieber eigenes Foto oder KI-Bild, kein Stockfoto (Exklusivität). Erkennbare Personen nur mit Model-Release. André wählt das Foto aus. Danach cover in assets/buch-config.js eintragen.
 
 **Motiv wählt André** (eigenes Foto bevorzugt). Danach Datei hochladen und die ID nennen.
@@ -366,6 +387,90 @@ Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lot
 Stock kostenlos – Suchbegriffe: starting block track · window sill evening light · running track morning
 
 [Unsplash](https://unsplash.com/s/photos/starting-block-track) · [Pexels](https://www.pexels.com/search/starting%20block%20track/) · [Pixabay](https://pixabay.com/images/search/starting%20block%20track/) · [Openverse](https://openverse.org/search/image?q=starting+block+track&license_type=commercial)
+
+Prüfpunkte:
+- [ ] Lizenz notiert (in `assets/bilder.json`: quelle, lizenz, fotograf, abgerufen_am)
+- [ ] Keine erkennbare Person ohne Model-Release (Pflicht fürs Cover)
+- [ ] Keine fremden Logos oder Marken im Bild
+- [ ] Graustufen-Test bestanden (Bild in Graustufen ansehen: Motiv bleibt klar, nichts versumpft)
+- [ ] Alt-Text DE/EN passt zum fertigen Bild
+- [ ] Markenregel: keine Esoterik-Motive (kein Leuchten, keine Aura, kein Kosmos, keine Kerzen/Kristalle)
+
+### `KAP01-01` · KI-Illustration · buch
+
+- **Buch:** `buch/bilder/KAP01-01.png` · Kapitelauftakt · 1346 × 757 px bei 300 dpi · Graustufen · Kap. 13 „Sprache in Trance und der sichere Rahmen (Hausregeln)“
+- **Alt DE:** Zwei Sprechblasen: links mit vorgegebenem Raumschiff-Umriss, rechts offen mit goldenem Fragezeichen
+- **Alt EN:** Two speech bubbles: one with a preset spaceship outline, one open with a gold question mark
+- **Hinweis:** Gerichtete gegen ungerichtete Frage in Trance (Kapitel 13). ID und Prompt von André (Script-Buch-Doc, 05.12.2026).
+
+KI-Prompt (Buch, Schwarz-Weiß-Druck):
+```text
+Two speech bubbles side by side on midnight blue: the left one already contains a grey spaceship outline, the right one is empty except for a single gold question mark; minimalist line art.  Style: black-and-white editorial photograph for a printed book, strong light-dark contrast, clear shapes, deep blacks and clean whites, no colour gradients that turn muddy grey in print, plain uncluttered background, no text, no logos. Aspect ratio 3:2.
+Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
+```
+
+Prüfpunkte:
+- [ ] Lizenz notiert (in `assets/bilder.json`: quelle, lizenz, fotograf, abgerufen_am)
+- [ ] Keine erkennbare Person ohne Model-Release (Pflicht fürs Cover)
+- [ ] Keine fremden Logos oder Marken im Bild
+- [ ] Graustufen-Test bestanden (Bild in Graustufen ansehen: Motiv bleibt klar, nichts versumpft)
+- [ ] Alt-Text DE/EN passt zum fertigen Bild
+- [ ] Markenregel: keine Esoterik-Motive (kein Leuchten, keine Aura, kein Kosmos, keine Kerzen/Kristalle)
+
+### `KAP02-01` · KI-Illustration · buch
+
+- **Buch:** `buch/bilder/KAP02-01.png` · Kapitelauftakt · 1346 × 757 px bei 300 dpi · Graustufen · Kap. 14 „Set-Up: Vorübungen und Suggestibilitätstests“
+- **Alt DE:** Drei Vorübungen: magnetische Finger, Hände auf verschiedener Höhe mit Buch und Ballon, verschränkte Hände
+- **Alt EN:** Three pre-exercises: magnetic fingers, hands at different heights with book and balloon, interlocked hands
+- **Hinweis:** Suggestibilitätstests aus Kapitel 14. ID und Prompt von André (Script-Buch-Doc, 05.12.2026).
+
+KI-Prompt (Buch, Schwarz-Weiß-Druck):
+```text
+Triptych of three panels: two index fingers with a thin gold line drawing them together; two outstretched hands at different heights, one holding a heavy book, the other tied to a balloon; two interlocked hands with a soft gold outline; gold line art, minimalist.  Style: black-and-white editorial photograph for a printed book, strong light-dark contrast, clear shapes, deep blacks and clean whites, no colour gradients that turn muddy grey in print, plain uncluttered background, no text, no logos. Aspect ratio 3:2.
+Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
+```
+
+Prüfpunkte:
+- [ ] Lizenz notiert (in `assets/bilder.json`: quelle, lizenz, fotograf, abgerufen_am)
+- [ ] Keine erkennbare Person ohne Model-Release (Pflicht fürs Cover)
+- [ ] Keine fremden Logos oder Marken im Bild
+- [ ] Graustufen-Test bestanden (Bild in Graustufen ansehen: Motiv bleibt klar, nichts versumpft)
+- [ ] Alt-Text DE/EN passt zum fertigen Bild
+- [ ] Markenregel: keine Esoterik-Motive (kein Leuchten, keine Aura, kein Kosmos, keine Kerzen/Kristalle)
+
+### `KAP03-01` · KI-Illustration · buch
+
+- **Buch:** `buch/bilder/KAP03-01.png` · Kapitelauftakt · 1346 × 757 px bei 300 dpi · Graustufen · Kap. 15 „Schnellinduktion: Der Hand-Drop (+ Drei-Atemzüge)“
+- **Alt DE:** Eine Hand liegt auf einer zweiten, eine goldene Linie zeigt das Absinken beim Hand-Drop
+- **Alt EN:** One hand resting on another, a gold line showing the drop of the hand-drop induction
+- **Hinweis:** Hand-Drop-Induktion aus Kapitel 15. ID und Prompt von André (Script-Buch-Doc, 05.12.2026).
+
+KI-Prompt (Buch, Schwarz-Weiß-Druck):
+```text
+One hand resting flat on top of another hand, the lower hand slipping away, a single gold motion line curving downward; gold and beige accents, sense of dropping into calm.  Style: black-and-white editorial photograph for a printed book, strong light-dark contrast, clear shapes, deep blacks and clean whites, no colour gradients that turn muddy grey in print, plain uncluttered background, no text, no logos. Aspect ratio 3:2.
+Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
+```
+
+Prüfpunkte:
+- [ ] Lizenz notiert (in `assets/bilder.json`: quelle, lizenz, fotograf, abgerufen_am)
+- [ ] Keine erkennbare Person ohne Model-Release (Pflicht fürs Cover)
+- [ ] Keine fremden Logos oder Marken im Bild
+- [ ] Graustufen-Test bestanden (Bild in Graustufen ansehen: Motiv bleibt klar, nichts versumpft)
+- [ ] Alt-Text DE/EN passt zum fertigen Bild
+- [ ] Markenregel: keine Esoterik-Motive (kein Leuchten, keine Aura, kein Kosmos, keine Kerzen/Kristalle)
+
+### `KAP04-01` · KI-Illustration · buch
+
+- **Buch:** `buch/bilder/KAP04-01.png` · Kapitelauftakt · 1346 × 757 px bei 300 dpi · Graustufen · Kap. 16 „Vertiefung: Wärmewelle, Countdown, Reset-Raum“
+- **Alt DE:** Kleines Haus mit warm leuchtenden Fenstern am Ende eines regennassen Wegs in der Dämmerung
+- **Alt EN:** Small house with warmly lit windows at the end of a rain-wet path at dusk
+- **Hinweis:** Reset-Raum aus Kapitel 16. ID und Prompt von André (Script-Buch-Doc, 05.12.2026).
+
+KI-Prompt (Buch, Schwarz-Weiß-Druck):
+```text
+Small house with warm golden glowing windows at the end of a rain-wet path at dusk, soft rain, midnight blue sky, gold and beige highlights, calm.  Style: black-and-white editorial photograph for a printed book, strong light-dark contrast, clear shapes, deep blacks and clean whites, no colour gradients that turn muddy grey in print, plain uncluttered background, no text, no logos. Aspect ratio 3:2.
+Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
+```
 
 Prüfpunkte:
 - [ ] Lizenz notiert (in `assets/bilder.json`: quelle, lizenz, fotograf, abgerufen_am)
@@ -1532,7 +1637,7 @@ Herkunft nachtragen (Quelle, Lizenz) oder durch ein eigenes Bild ersetzen. Bis d
 | `og-ares-en` | `assets/images/og-ares-en.jpg` | eigene Grafik | Titelkarte ARES TRANSFORMATION in Weiß und Orange auf Schwarz, Untertitel VIP Program |
 | `og-beta-wellen` | `assets/images/og-beta-wellen.jpg` | eigene Grafik | Titelkarte mindful7777: „Beta-Wellen & Stress“ in Beige auf Mitternachtsblau, links das Wellen-Logo 7777 |
 | `og-blog-index` | `assets/images/og-blog-index.jpg` | eigene Grafik | Titelkarte mindful7777: „Blog“ in Beige auf Mitternachtsblau, links das Wellen-Logo 7777 |
-| `og-buch` | `assets/images/og-buch.jpg` | eigene Grafik | Buchkarte: Titel „Das mindful7777-Protokoll“ mit Untertitel, rechts das Buchcover in Mitternachtsblau |
+| `og-buch` | `assets/images/og-buch.jpg` | eigene Grafik | Buchkarte: Titel „Reset on Demand“ mit Untertitel, rechts das Buchcover in Mitternachtsblau |
 | `og-cortisol` | `assets/images/og-cortisol.jpg` | eigene Grafik | Titelkarte mindful7777: „Cortisol“ in Beige auf Mitternachtsblau, links das Wellen-Logo 7777 |
 | `og-default` | `assets/images/og-default.jpg` | eigene Grafik | Titelkarte mindful7777 mit Wellen-Logo 7777 und dem Satz WHY NOT? BE THE CHANGE. auf Mitternachtsblau |
 | `og-fernsitzungen-blog` | `assets/images/og-fernsitzungen-blog.jpg` | eigene Grafik | Titelkarte mindful7777: „Fernsitzungen“ in Beige auf Schwarz, links das Wellen-Logo 7777 |
@@ -1620,7 +1725,7 @@ Herkunft nachtragen (Quelle, Lizenz) oder durch ein eigenes Bild ersetzen. Bis d
 | `buch-d-beta-theta` | `buch/bilder/buch-d-beta-theta.svg` | eigene Grafik (Icons: Lucide, ISC) | Eine Linie geht von schnellen Beta-Wellen über Alpha in langsame, große Theta-Wellen über |
 | `buch-d-vagus` | `buch/bilder/buch-d-vagus.svg` | eigene Grafik (Icons: Lucide, ISC) | Schema des Oberkörpers: der Vagus-Nerv läuft vom Hirnstamm zu Lunge, Herz, Magen und Darm |
 | `buch-d-atemkurve` | `buch/bilder/buch-d-atemkurve.svg` | eigene Grafik (Icons: Lucide, ISC) | Atemkurve über 30 Sekunden: dreimal 4 Sekunden einatmen und 6 Sekunden ausatmen |
-| `buch-d-hrv-tabelle` | `buch/bilder/buch-d-hrv-tabelle.svg` | eigene Grafik (Icons: Lucide, ISC) | Leere Tabelle für 7 Tage mit Spalten für Datum, Ruhepuls, HRV, Durchgänge und Notiz |
+| `buch-d-hrv-tabelle` | `buch/bilder/buch-d-hrv-tabelle.svg` | eigene Grafik (Icons: Lucide, ISC) | Leere Tabelle für 7 Tage mit Spalten für Datum, Ruhepuls, HRV, Anspannung, Durchgänge und Notiz |
 | `buch-d-5-schritte` | `buch/bilder/buch-d-5-schritte.svg` | eigene Grafik (Icons: Lucide, ISC) | Die 5 Schritte des Sock-Anchor-Protokolls als Zeitleiste mit Symbolen |
 | `buch-d-21-tage` | `buch/bilder/buch-d-21-tage.svg` | eigene Grafik (Icons: Lucide, ISC) | Raster mit 21 leeren Feldern in drei Wochen zum Abhaken |
 | `buch-d-stack-7` | `buch/bilder/buch-d-stack-7.svg` | eigene Grafik (Icons: Lucide, ISC) | Sieben Kreise mit Symbolen, je eines pro Protokoll des Stacks |

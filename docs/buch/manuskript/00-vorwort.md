@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Vorwort (DE · EN · FR) · Entwurf 1 (Claude, 02.12.2026)
+<!-- Reset on Demand · Vorwort (DE · EN · FR) · Entwurf 1 (Claude, 02.12.2026)
 Satz: erste Doppelseite, drei Spalten nebeneinander. Kurzfassung für den Rückumschlag am Ende. -->
 
 <!-- icon: book-open -->

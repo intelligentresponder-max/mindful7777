@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 6 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen · Kernkapitel -->
+<!-- Reset on Demand · Kapitel 6 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen · Kernkapitel -->
 
 <!-- icon: timer -->
 # Kapitel 6: Das Sock-Anchor-Protokoll: 90 Sekunden, Schritt für Schritt

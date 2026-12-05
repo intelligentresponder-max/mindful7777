@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Anhang · Entwurf 1 (Claude, 02.12.2026) -->
+<!-- Reset on Demand · Anhang · Entwurf 1 (Claude, 02.12.2026) -->
 
 <!-- icon: book-marked -->
 # Anhang

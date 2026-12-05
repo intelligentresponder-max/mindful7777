@@ -1,6 +1,6 @@
-<!-- Das mindful7777-Protokoll · Gesamtmanuskript · automatisch erzeugt von scripts/buch_zusammenbauen.py – nicht von Hand ändern, sondern die Einzeldateien in docs/buch/manuskript/ -->
+<!-- Reset on Demand · Gesamtmanuskript · automatisch erzeugt von scripts/buch_zusammenbauen.py – nicht von Hand ändern, sondern die Einzeldateien in docs/buch/manuskript/ -->
 
-<!-- Das mindful7777-Protokoll · Vorwort (DE · EN · FR) · Entwurf 1 (Claude, 02.12.2026)
+<!-- Reset on Demand · Vorwort (DE · EN · FR) · Entwurf 1 (Claude, 02.12.2026)
 Satz: erste Doppelseite, drei Spalten nebeneinander. Kurzfassung für den Rückumschlag am Ende. -->
 
 <!-- icon: book-open -->
@@ -54,8 +54,65 @@ Installe-toi confortablement. Puis commence.
 
 <!-- seitenumbruch -->
 
+<!-- Reset on Demand · Prolog „Der Scheibenwischer-Reset“ · Text von André (Claude Doc „mindful7777 · Reset on demand – Script-Buch“, Stand 05.12.2026, dort „Vorwort“), übernommen am 05.12.2026.
+Englische Fassung: docs/buch/en/reset-on-demand-skripte-en.md -->
+
+<!-- icon: wind -->
+# Prolog: Der Scheibenwischer-Reset
+
+<!-- bild: VORWORT-01 -->
+
+Dieser Prolog ist dein erstes Protokoll: ein Pre-Talk, der dich in 3 Minuten von Beta (13–30 Hz) Richtung Alpha bringt. Lies langsam. Atme mit.
+
+<!-- icon: brain -->
+### Trance ist Alltag
+
+Viele sagen, Hypnose gäbe es nicht. Fokussierte Trance aber kennst du längst: beim Autofahren, vor dem Bildschirm, im Flow bei der Arbeit. Dein Gehirn wechselt ständig den Zustand. Hypnose macht diesen Wechsel nur reproduzierbar – on demand.
+
+Stell dir eine Taschenuhr vor. Sie pendelt hin und her. Mehr musst du nicht tun: Schau auf die Uhr.
+
+Atme tief ein … und aus. Noch einmal ein … und aus.
+
+Je länger du auf die Uhr schaust, desto leichter wird es, nur auf die Uhr zu schauen.
+
+<!-- icon: repeat -->
+### Die Uhr wird zum Scheibenwischer
+
+Jetzt verwandelt sich die pendelnde Uhr in einen Scheibenwischer – wie an einer Autoscheibe. Und Scheibenwischer laufen nur, wenn es regnet.
+
+Die Scheibe ist dein Kopf. Jeder Tropfen ist ein Gedanke: die Mail, der Termin, die offene Aufgabe. Mit jedem Schwung wischt der Wischer Tropfen weg. Ein Schwung – weniger Gedanken. Noch ein Schwung – noch weniger.
+
+Schau auf die Uhr. Schau auf den Wischer. Was sollst du tun? Schau auf die Uhr.
+
+<!-- icon: sunrise -->
+### Der Regen hört auf
+
+Die Scheibe wird trockener. Weniger Regen, weniger Gedanken. Der Wischer wird langsamer, weil kaum noch etwas zu wischen ist. Die letzten Tropfen … werden … weggewischt.
+
+Gedanken.
+
+Alle.
+
+Weg.
+
+<!-- icon: message-square-text -->
+### Meine Worte sind der neue Regen
+
+Jetzt fällt wieder Regen auf die Scheibe – aber ohne Wischer. Dieser Regen sind meine Worte. Meine Worte werden deine Gedanken. Und diese Gedanken sagen dir: Entspann dich. Sink tiefer. Dein Kopf wird angenehm schwer.
+
+Wir nehmen all diese Schwere, all diese Worte, und lassen sie …
+
+***Sinken.***
+
+<!-- icon: compass -->
+### Warum dieses Buch so beginnt
+
+Genau so funktioniert das Impromptu-Protokoll: zuerst Pre-Talk und Rapport, dann kleine Vorübungen, erst dann die Schnellinduktion. Du hast eben den ersten Schritt erlebt – Fokus, Atmung, ein klares Bild. Teil I bis III erklären, warum das funktioniert und wie du es selbst trainierst. Die vollständigen Skripte findest du in Teil V. Messbar. Reproduzierbar. WHY NOT? BE THE CHANGE.
+
+<!-- seitenumbruch -->
+
 <!--
-Das mindful7777-Protokoll · Kapitel 1 · ENTWURF 2 (Claude, 02.12.2026) · zur Korrektur durch André
+Reset on Demand · Kapitel 1 · ENTWURF 2 (Claude, 02.12.2026) · zur Korrektur durch André
 Grundlage: docs/buch/gliederung.md (Teil I „Verstehen“, Kapitel 1–3 = „Blick ins Buch“: kurz, stark),
 knowledge/markenrichtlinie.md, knowledge/verbotene_phrasen.md, blog/05 (Pawlow), blog/07 (Sock-Anchor).
 Einstieg: neu geschrieben am 02.12.2026 (Andrés Vorgabe: fehlender Inhalt → neu beginnen, nicht warten).
@@ -176,7 +233,7 @@ Mehr nicht. Du brauchst für dieses Kapitel weder Socke noch Smartwatch. Nur ein
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 2 · Entwurf 1 (Claude, 02.12.2026) · Teil I Verstehen · Blick ins Buch -->
+<!-- Reset on Demand · Kapitel 2 · Entwurf 1 (Claude, 02.12.2026) · Teil I Verstehen · Blick ins Buch -->
 
 <!-- icon: audio-waveform -->
 # Kapitel 2: Beta, Alpha, Theta: Was dein Gehirn beim Umschalten tut
@@ -287,7 +344,7 @@ Theta ist eher die Tiefe, die sich mit Übung einstellt, nicht das Ziel jeder ei
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 3 · Entwurf 1 (Claude, 02.12.2026) · Teil I Verstehen · Blick ins Buch · endet mit dem 60-Sekunden-Test -->
+<!-- Reset on Demand · Kapitel 3 · Entwurf 1 (Claude, 02.12.2026) · Teil I Verstehen · Blick ins Buch · endet mit dem 60-Sekunden-Test -->
 
 <!-- icon: activity -->
 # Kapitel 3: Der Vagus-Nerv: dein eingebauter Ruhe-Schalter
@@ -408,7 +465,7 @@ Langsames Atmen ist für die allermeisten Menschen unbedenklich. Trotzdem gilt: 
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 4 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
+<!-- Reset on Demand · Kapitel 4 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
 
 <!-- icon: footprints -->
 # Teil II · Aufbauen
@@ -532,7 +589,7 @@ Manche Menschen merken, dass Messen sie unter Druck setzt. Das ist ein guter Gru
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 5 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
+<!-- Reset on Demand · Kapitel 5 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
 
 <!-- icon: bell-ring -->
 # Kapitel 5: Vom Reiz zum Reset: Konditionierung für dich
@@ -654,7 +711,7 @@ Ein trainierter Anker bleibt nur stark, wenn er gepflegt wird. Drei Regeln helfe
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 6 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen · Kernkapitel -->
+<!-- Reset on Demand · Kapitel 6 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen · Kernkapitel -->
 
 <!-- icon: timer -->
 # Kapitel 6: Das Sock-Anchor-Protokoll: 90 Sekunden, Schritt für Schritt
@@ -787,7 +844,7 @@ Für die ersten Tage kannst du dir diese Sätze innerlich vorsagen, einen pro Sc
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 7 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
+<!-- Reset on Demand · Kapitel 7 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
 
 <!-- icon: notebook-pen -->
 # Kapitel 7: 21 Tage Konditionierung – und was tun, wenn es hakt
@@ -920,7 +977,7 @@ Egal welcher Weg: Das Sock-Anchor-Protokoll bleibt dein Basistraining, drei- bis
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 8 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern -->
+<!-- Reset on Demand · Kapitel 8 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern -->
 
 <!-- icon: layers-3 -->
 # Teil III · Erweitern
@@ -1048,7 +1105,7 @@ Ein Stack ist kein Pflichtprogramm, das du abarbeitest. Wenn du merkst, dass die
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 9 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern · Protokolle 1–4 -->
+<!-- Reset on Demand · Kapitel 9 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern · Protokolle 1–4 -->
 
 <!-- icon: target -->
 # Kapitel 9: Fokus und Stress: Morgen-Stack, Präsenz-Reset, Atem-Protokoll, Input-Fenster
@@ -1178,7 +1235,7 @@ Input-Fenster gelingen leichter, wenn das Handy dich nicht ständig ruft. Fünf 
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 10 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern · Protokolle 5–6 -->
+<!-- Reset on Demand · Kapitel 10 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern · Protokolle 5–6 -->
 
 <!-- icon: moon -->
 # Kapitel 10: Erholung: Bewegungs-Reset und Schlaf-Anker
@@ -1279,7 +1336,7 @@ Nach einem harten Training, einem langen Flug oder einem besonders anstrengenden
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 11 · Entwurf 1 (Claude, 02.12.2026) · Teil IV Anwenden
+<!-- Reset on Demand · Kapitel 11 · Entwurf 1 (Claude, 02.12.2026) · Teil IV Anwenden
 Grundsatz (André): Rapport bildet das Fundament von Pre-Talk und Set-Up mit Suggestibilitätstests.
 Erst wenn durch kleine Vorübungen und Aufklärung ein sicherer Rahmen geschaffen wurde, folgt die Schnellinduktion. -->
 
@@ -1406,6 +1463,11 @@ Viele Sitzungen finden heute per Video statt. Der Rahmen bleibt derselbe, ein pa
 - **Kamera so einstellen**, dass du Gesicht und Oberkörper siehst. So kannst du Atmung und Reaktionen verfolgen.
 
 <!-- icon: list-checks -->
+## Die vollständigen Skripte
+
+Dieses Kapitel zeigt den Rahmen. Die ausformulierten Skripte zum Vorlesen stehen in **Teil V**: Sprache in Trance und Hausregeln (Kapitel 13), die Vorübungen magnetische Finger, Buch und Ballon und klebende Hände (Kapitel 14), der Hand-Drop und die Drei-Atemzüge-Induktion (Kapitel 15), Vertiefung (Kapitel 16), der Klopf-Anker (Kapitel 17) und die Ausleitung (Kapitel 18).
+
+<!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
 - [ ] Probiere die Zitronen-Übung an dir selbst aus und beobachte, was dein Körper tut.
@@ -1418,7 +1480,7 @@ Viele Sitzungen finden heute per Video statt. Der Rahmen bleibt derselbe, ein pa
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Kapitel 12 · Entwurf 1 (Claude, 02.12.2026) · Teil IV Anwenden -->
+<!-- Reset on Demand · Kapitel 12 · Entwurf 1 (Claude, 02.12.2026) · Teil IV Anwenden -->
 
 <!-- icon: dumbbell -->
 # Kapitel 12: Im Sport, im Alltag, fürs Leben
@@ -1517,7 +1579,256 @@ Am Ende der zwölf Wochen hast du einen Anker, einen Stack, der zu dir passt, un
 
 <!-- seitenumbruch -->
 
-<!-- Das mindful7777-Protokoll · Anhang · Entwurf 1 (Claude, 02.12.2026) -->
+<!-- Reset on Demand · Teil V · Kapitel 13 · Text von André (Claude Doc „Reset on demand – Script-Buch“, dort Kapitel 1 + Hausregeln), übernommen am 05.12.2026 -->
+
+<!-- icon: list-checks -->
+# Teil V · Die Skripte
+
+Teil V enthält die Skripte für angeleitete Sessions, in der Reihenfolge des Impromptu-Ablaufs aus Kapitel 11: Pre-Talk und Rapport, Set-Up, Schnellinduktion, Vertiefung, Anker, Ausleitung. Jedes Skript ist zum Vorlesen geschrieben. Regieanweisungen stehen kursiv in Klammern, danach folgt die Kalibrierung: woran du erkennst, ob es wirkt.
+
+<!-- icon: shield-alert -->
+# Kapitel 13: Sprache in Trance und der sichere Rahmen
+
+<!-- bild: KAP01-01 -->
+
+In Trance wird jede Frage zur Anweisung. Wer gerichtet fragt, erzeugt Bilder – echt oder nicht. Deshalb gilt in diesem Buch: Erinnerungsarbeit gehört nur in die Hände ausgebildeter Fachleute. mindful7777-Protokolle arbeiten mit Reset und Ankern, nicht mit Erinnerungs-Rückholung.
+
+<!-- icon: book-marked -->
+## Ein Fall aus der Praxis
+
+In einer Austauschrunde ausgebildeter Hypnotiseure (8–15 Teilnehmende pro Treffen) stellte ein zertifizierter Kollege seine Arbeit mit Menschen vor, die glaubten, von Außerirdischen entführt worden zu sein. Seine erste Frage in Trance: „Wie sah das Raumschiff aus?“
+
+Diese Frage setzt das Raumschiff voraus. Das Gehirn in Trance liefert dann ein Bild – ob es je existiert hat, bleibt offen. Für die erfahrenen Zuhörer war damit klar: Alles, was in solchen Sitzungen auftaucht, ist fragwürdig.
+
+<!-- icon: message-square-text -->
+## Die Regel für deine Skripte
+
+| Gerichtet (vermeiden) | Ungerichtet (verwenden) |
+|---|---|
+| „Wie sah das Raumschiff aus?“ | „Was nimmst du jetzt wahr?“ |
+| „Wer hat dich verletzt?“ | „Was taucht als Nächstes auf?“ |
+| „Du spürst die Angst, oder?“ | „Wie fühlt sich dein Körper gerade an?“ |
+
+Auch Laien können sehr gute Hypnotiseure sein – und manchmal besser als Zertifizierte. Bei möglichen Erinnerungen entscheidet aber nicht das Talent, sondern die Technik: neutral, ungerichtet, ohne Vorannahmen.
+
+<!-- icon: shield-alert -->
+## Hausregeln: der sichere Rahmen
+
+Jede Session mit mindful7777-Protokollen setzt diesen Rahmen voraus. Er wird im Pre-Talk ausgesprochen, nicht nur gedacht.
+
+1. **Nur ab 18:** Sessions, Community und Live-Demos sind ausschließlich für Erwachsene. Bei Zweifel am Alter findet keine Session statt.
+2. **Zustimmung vorab:** Ablauf, Dauer und Ziel werden vorher erklärt. Ohne klares Ja keine Induktion.
+3. **Stopp-Signal:** Ein vereinbartes Wort oder Handzeichen beendet die Session sofort – jederzeit, ohne Begründung.
+4. **Ausschluss:** Bei Epilepsie, Psychose oder akuter psychischer Krise keine Session; Verweis an ärztliche Fachleute.
+5. **Keine Erinnerungsarbeit:** siehe oben.
+6. **Sicher sitzen:** Induktionen nur sitzend in einem Stuhl mit Lehne, nie stehend.
+7. **Vollständige Ausleitung:** Jede Session endet mit Kapitel 18. Keine Suggestion bleibt offen.
+
+<!-- seitenumbruch -->
+
+<!-- Reset on Demand · Teil V · Kapitel 14 · Text von André (Script-Buch, dort Kapitel 2), übernommen am 05.12.2026 -->
+
+<!-- icon: clipboard-list -->
+# Kapitel 14: Set-Up: Vorübungen und Suggestibilitätstests
+
+<!-- bild: KAP02-01 -->
+
+Drei kurze Skripte kalibrieren, wie stark jemand auf Suggestionen reagiert. Jedes dauert unter 2 Minuten und baut auf dem Scheibenwischer-Reset aus dem Prolog auf. Reihenfolge: leicht → deutlich spürbar.
+
+<!-- icon: target -->
+## Skript 14.1: Magnetische Finger
+
+*Ziel: erster Körperbeweis, dass Vorstellung wirkt.*
+
+„Falte deine Hände und strecke beide Zeigefinger aus, etwa zwei Zentimeter auseinander. Schau auf die Lücke zwischen den Fingerspitzen. Nur auf die Lücke.
+
+Stell dir vor, zwischen den Fingern sitzt ein kleiner Magnet. Mit jedem Ausatmen wird er stärker. Die Finger wollen zueinander. Du musst nichts tun – nur beobachten.
+
+Näher … noch näher … genau so. Und wenn sie sich berühren, atmest du einmal tief aus und lässt die Hände locker in den Schoß sinken.“
+
+**Kalibrierung:** Finger berühren sich in unter 30 Sekunden = gute Reaktion. Kaum Bewegung = mehr Zeit im Pre-Talk.
+
+<!-- icon: sliders-horizontal -->
+## Skript 14.2: Buch und Ballon
+
+*Ziel: Unterschied zwischen zwei Suggestionen sichtbar machen.*
+
+„Strecke beide Arme nach vorn, auf Schulterhöhe. Schließ die Augen. Drehe die linke Handfläche nach oben.
+
+Auf deine linke Hand lege ich jetzt ein schweres Buch. Ein dickes Lexikon. Spür das Gewicht. Und jetzt ein zweites Buch obendrauf. Schwerer … und schwerer.
+
+Um dein rechtes Handgelenk binde ich einen Heliumballon. Er zieht nach oben. Leicht … immer leichter. Noch ein Ballon. Er zieht weiter nach oben.
+
+Links schwer. Rechts leicht. Schwer … leicht.
+
+Und jetzt öffne die Augen und schau, wo deine Hände sind.“
+
+**Kalibrierung:** Abstand zwischen den Händen in Handbreiten notieren. Ab einer Handbreite: bereit für Skript 14.3.
+
+<!-- icon: hand -->
+## Skript 14.3: Klebende Hände
+
+*Ziel: erste Suggestion, die eine bewusste Handlung blockiert – die Brücke zur Schnellinduktion.*
+
+„Lege die Handflächen fest aneinander, Finger verschränkt. Drücke sie zusammen, als wären sie verschweißt. Fester.
+
+Stell dir vor, zwischen deinen Händen liegt Sekundenkleber. Er zieht an. Mit jedem Atemzug wird die Verbindung fester. Die Hände sind eins.
+
+Gleich zähle ich bis drei. Bei drei versuchst du, die Hände zu trennen – und je mehr du es versuchst, desto fester kleben sie. Eins … zwei … drei – versuch es.
+
+Gut. Jetzt hör auf zu versuchen. Ich zähle von drei runter, und bei eins löst sich der Kleber vollständig. Drei … zwei … eins – die Hände sind frei. Schüttle sie kurz aus.“
+
+**Kalibrierung:** Hände kleben spürbar = sicherer Rahmen steht, weiter zu Kapitel 15. Immer die Auflösung sprechen – nie eine Suggestion offen lassen.
+
+<!-- seitenumbruch -->
+
+<!-- Reset on Demand · Teil V · Kapitel 15 · Text von André (Script-Buch, dort Kapitel 3), übernommen am 05.12.2026 -->
+
+<!-- icon: armchair -->
+# Kapitel 15: Schnellinduktion: Der Hand-Drop
+
+<!-- bild: KAP03-01 -->
+
+Die Schnellinduktion bringt in unter 10 Sekunden in Trance – aber nur, wenn Pre-Talk, Hausregeln und mindestens Skript 14.3 (Klebende Hände) erfolgreich waren. Danach geht es ohne Pause in Kapitel 16 (Vertiefung).
+
+<!-- icon: clipboard-list -->
+## Checkliste vor der Induktion
+
+- [ ] Person ist volljährig und hat zugestimmt
+- [ ] Stopp-Signal ist vereinbart
+- [ ] Person sitzt sicher in einem Stuhl mit Lehne – nie stehend
+- [ ] Klebende Hände hat sichtbar gewirkt
+- [ ] Ankündigung: „Gleich bitte ich dich, die Augen zu schließen und zu sinken. Okay?“
+
+<!-- icon: hand -->
+## Skript 15.1: Hand-Drop (mit Hypnotiseur)
+
+„Leg deine rechte Hand flach auf meine Hand. Drück nach unten – fest, als wolltest du meine Hand auf den Tisch drücken. Gut. Schau mir in die Augen. Nur in die Augen.
+
+Atme ein … und aus. Spür den Druck. Spür, wie deine Aufmerksamkeit ganz bei deiner Hand und bei meiner Stimme ist.
+
+Gleich ziehe ich meine Hand weg. In dem Moment, in dem deine Hand fällt, schließen sich deine Augen und du sinkst – zehnmal tiefer als beim Scheibenwischer.
+
+Drück weiter … weiter …“
+
+*(Hand zügig wegziehen, mit der anderen Hand die Schulter sanft nach hinten an die Lehne führen.)*
+
+„**Sink.**
+
+Genau so. Die Augen bleiben geschlossen. Jeder Atemzug bringt dich tiefer. Deine Hand liegt schwer und locker im Schoß. Und während ich gleich von zehn bis eins zähle, gehst du noch tiefer …“
+
+*(Direkt weiter mit Skript 16.2, Countdown.)*
+
+**Kalibrierung:** Kopf sinkt, Schultern fallen, Atem wird langsamer = Trance. Keine Reaktion: ruhig weitersprechen, Augen schließen lassen, mit Skript 16.1 (Wärmewelle) vertiefen. Nie wiederholt erzwingen.
+
+<!-- icon: wind -->
+## Skript 15.2: Drei-Atemzüge-Induktion (Selbsthypnose für Leser)
+
+*Für dich allein, sitzend oder liegend, an einem sicheren Ort.*
+
+„Ich setze mich bequem hin und schaue auf einen Punkt knapp über Augenhöhe.
+
+Erster Atemzug: Ich atme tief ein, halte kurz – und beim Ausatmen werden meine Augen schwer.
+
+Zweiter Atemzug: Ich atme ein, halte – und beim Ausatmen schließen sich die Augen. Der Scheibenwischer läuft, die Gedanken werden weniger.
+
+Dritter Atemzug: Ich atme ein, halte – und beim Ausatmen sage ich innerlich: **Sink.** Mein Körper wird schwer, mein Kopf wird still.
+
+Jetzt klopfe ich meinen Anker – drei schnell, zwei langsam – und zähle innerlich von zehn bis eins.“
+
+**Ausleitung:** immer mit Skript 18.1 (Count-up 1 bis 10). Für eine Selbsthypnose von 10 Minuten einen Wecker als Sicherheitsnetz stellen.
+
+<!-- seitenumbruch -->
+
+<!-- Reset on Demand · Teil V · Kapitel 16 · Text von André (Script-Buch, dort Kapitel 4), übernommen am 05.12.2026 -->
+
+<!-- icon: audio-waveform -->
+# Kapitel 16: Vertiefung: Wärmewelle und Countdown
+
+<!-- bild: KAP04-01 -->
+
+Nach der Induktion führen zwei Bausteine von Alpha Richtung Theta (4–8 Hz): eine Körperwelle von oben nach unten und ein Countdown von 10 bis 1. Zusammen etwa 4 Minuten. Der Reset-Raum (16.3) ist eine Ergänzung für längere Sessions.
+
+<!-- icon: sunset -->
+## Skript 16.1: Die Wärmewelle
+
+„Spür eine angenehme Wärme am Scheitel – wie warmes Wasser, das langsam über den Kopf läuft. Sie fließt über die Stirn, die Augenlider werden schwer. Über den Nacken, die Schultern sinken eine Etage tiefer. Durch die Arme bis in die Fingerspitzen. Durch den Brustkorb – der Herzschlag wird ruhiger. Durch den Bauch, das Becken, die Beine, bis in die Zehen.
+
+Wenn ein Gedanke auftaucht, darf er vorbeiziehen wie Wetter. Er kommt, er geht. Du bleibst.“
+
+<!-- icon: timer -->
+## Skript 16.2: Countdown 10 bis 1
+
+„Ich zähle jetzt von zehn bis eins. Mit jeder Zahl gehst du eine Stufe tiefer – doppelt so entspannt wie davor.
+
+Zehn – das Licht hinter den Lidern wird weich. Neun – schwerer. Acht – die Geräusche draußen werden unwichtig. Sieben – schwer wie ein Stein und leicht wie ein Blatt zugleich. Sechs – Termine und To-dos gleiten ab wie Wasser. Fünf – auf halbem Weg. Vier – die Hände ruhen. Drei – meine Stimme begleitet deinen Atem. Zwei – die letzte Stufe. Eins – angekommen.“
+
+<!-- icon: house -->
+## Skript 16.3: Dein Reset-Raum
+
+„Vor dir liegt ein Weg in der Abenddämmerung. Leichter Regen. Am Ende steht ein Haus mit warmem Licht in den Fenstern. Die Tür ist offen. Drinnen knistert ein Ofen, auf einem Sessel liegt eine schwere Decke.
+
+Das ist dein Raum. Du hast ihn eingerichtet – jedes Detail so, wie es dich zur Ruhe bringt. Keine Uhr, keine Aufgaben. Leg dich hin, die Decke liegt schwer und warm auf dir. Hier kannst du jederzeit zurückkehren. Du entscheidest, wann.“
+
+<!-- seitenumbruch -->
+
+<!-- Reset on Demand · Teil V · Kapitel 17 · Text von André (Script-Buch, dort Kapitel 5), übernommen am 05.12.2026; Brücke zu Kapitel 5 ergänzt -->
+
+<!-- icon: anchor -->
+# Kapitel 17: Der Klopf-Anker (Konditionierung nach Pavlov)
+
+Ein Rhythmus wird mit dem entspannten Zustand gekoppelt und später zum Reset on demand. Wichtig: Der Anker gehört dir. Du löst ihn selbst aus – nur in sicherer Umgebung.
+
+Der Klopf-Anker folgt denselben vier Regeln der Kopplung wie der Sock-Anchor (Kapitel 5): Er wird gesetzt, wenn der ruhige Zustand da ist, er ist immer gleich, er wird wiederholt, und er kommt im Alltag nicht nebenbei vor. In angeleiteten Sessions ist er besonders praktisch, weil er ohne Hilfsmittel funktioniert.
+
+<!-- icon: bell-ring -->
+## Skript 17.1: Den Anker setzen
+
+„Hör auf diesen Rhythmus: drei schnelle, zwei langsame Schläge. Tap-tap-tap … tap … tap.
+
+Dein Atem findet den Rhythmus. Dein Puls wird ruhig. Und jedes Mal, wenn du selbst diesen Rhythmus klopfst – mit dem Finger auf dem Oberschenkel – und dich dazu entscheidest, kommt dieses Gefühl zurück: ruhig, klar, geerdet.
+
+Der Anker wirkt nur, wenn du ihn bewusst einsetzt und gerade sicher sitzt oder liegst. Nie beim Autofahren, nie an Maschinen.“
+
+**Kalibrierung:** Anker in drei Sessions wiederholen. Danach im Alltag testen: HRV oder Ruhepuls vor und 2 Minuten nach dem Klopfen messen.
+
+<!-- icon: ruler -->
+### Messpunkt
+
+- **Ruhepuls oder HRV** vor und 2 Minuten nach dem Klopfen, dazu Anspannung 1–10. Eintragen in die HRV-Tabelle im Anhang.
+
+<!-- seitenumbruch -->
+
+<!-- Reset on Demand · Teil V · Kapitel 18 · Text von André (Script-Buch, dort Kapitel 6), übernommen am 05.12.2026 -->
+
+<!-- icon: sunrise -->
+# Kapitel 18: Ausleitung: zurück in Beta
+
+Jede Session endet mit vollständiger Ausleitung. Alle Suggestionen aus der Session, außer dem bewusst gesetzten Anker, werden aufgelöst.
+
+<!-- icon: circle-arrow-right -->
+## Skript 18.1: Count-up 1 bis 10
+
+„Ich zähle jetzt von eins bis zehn. Bei zehn bist du wach, klar und voll da.
+
+Eins – die Wärme bleibt als angenehme Erinnerung. Zwei – der Atem wird tiefer und kräftiger. Drei – Finger und Zehen bewegen sich. Vier – das Gewicht kehrt in den Körper zurück, der Kopf bleibt leicht. Fünf – alle Vorstellungen dieser Session lösen sich, nur dein Anker bleibt – unter deiner Kontrolle. Sechs – die Geräusche des Raums kommen zurück. Sieben – Kraft in den Muskeln. Acht – die Augen werden klar. Neun – tief einatmen. Zehn – Augen auf. Wach, erfrischt, voll da.“
+
+**Kalibrierung:** Augen offen, Blick klar, normale Sprache. Kurz nachfragen: „Wie geht es dir jetzt?“ Wirkt jemand noch benommen, den Count-up von fünf bis zehn wiederholen, aufstehen und ein Glas Wasser trinken lassen. Erst danach Auto fahren.
+
+<!-- icon: list-checks -->
+### Protokoll-Box: Heute
+
+- [ ] Lies den Ablauf aus Teil V einmal laut, von Kapitel 13 bis 18, ohne Person: nur, um Tempo und Pausen zu üben.
+- [ ] Probiere Skript 15.2 (Drei-Atemzüge) als Selbsthypnose und leite mit 18.1 aus.
+
+<!-- icon: ruler -->
+### Messpunkt
+
+- **Anspannung 1–10** vor der Selbsthypnose und nach dem Count-up.
+
+<!-- seitenumbruch -->
+
+<!-- Reset on Demand · Anhang · Entwurf 1 (Claude, 02.12.2026) -->
 
 <!-- icon: book-marked -->
 # Anhang

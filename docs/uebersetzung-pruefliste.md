@@ -110,3 +110,7 @@ Korrektur:
 
 **Telegram-Befehlsmenü** (tools/telegram-bot/README.md, Schritt 6): RU „Открыть меню“, „Выбрать язык“ · FR „Ouvrir le menu“, „Choisir la langue“  
 Korrektur: 
+
+**Buch-Untertitel NEU (05.12.2026)** (`assets/buch-config.js`, Titel „Reset on Demand“): RU „Протокол гипноза для высокоэффективных людей – от бета к тета за 10 минут“ · FR „Le protocole d’hypnose pour les high performers – de bêta à thêta en 10 minutes“  
+Deutsch: Das Hypnose-Protokoll für High-Performer – von Beta zu Theta in 10 Minuten  
+Korrektur: 

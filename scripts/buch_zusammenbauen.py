@@ -23,7 +23,7 @@ from medien_check import VERBOTEN  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MS = os.path.join(ROOT, 'docs', 'buch', 'manuskript')
-ORDNUNG = ['00-vorwort.md'] + [f'kapitel-{i:02d}.md' for i in range(1, 13)] + ['anhang.md']
+ORDNUNG = ['00-vorwort.md', '00b-prolog.md'] + [f'kapitel-{i:02d}.md' for i in range(1, 19)] + ['anhang.md']
 VOK = json.load(open(os.path.join(ROOT, 'assets', 'icons', 'vokabular.json'), encoding='utf-8'))
 IDS = {b['id'] for b in json.load(open(os.path.join(ROOT, 'assets', 'bilder.json'), encoding='utf-8'))['bilder']}
 
@@ -77,7 +77,7 @@ def main():
     for x in fehler:
         print('!!', x)
     if not check and not fehler:
-        kopf = ('<!-- Das mindful7777-Protokoll · Gesamtmanuskript · automatisch erzeugt von scripts/buch_zusammenbauen.py '
+        kopf = ('<!-- Reset on Demand · Gesamtmanuskript · automatisch erzeugt von scripts/buch_zusammenbauen.py '
                 '– nicht von Hand ändern, sondern die Einzeldateien in docs/buch/manuskript/ -->\n\n')
         open(os.path.join(MS, 'buch-komplett.md'), 'w', encoding='utf-8').write(
             kopf + '\n\n<!-- seitenumbruch -->\n\n'.join(teile) + '\n')

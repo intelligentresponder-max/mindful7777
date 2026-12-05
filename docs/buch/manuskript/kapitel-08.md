@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 8 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern -->
+<!-- Reset on Demand · Kapitel 8 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern -->
 
 <!-- icon: layers-3 -->
 # Teil III · Erweitern

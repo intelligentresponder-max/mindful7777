@@ -62,6 +62,9 @@ Verwaltung/Historie, nicht für Kunden. Keine Preise und keine Zahlungslinks auf
 den Seiten (Entscheidung 17.11.2026).
 
 ### Buch (Amazon) + VIP für Leser — Stand 01.12.2026
+- **Titel seit 05.12.2026: „Reset on Demand“** – Das Hypnose-Protokoll für High-Performer (vorher Arbeitstitel
+  „Das mindful7777-Protokoll“). Manuskript: `docs/buch/manuskript/` (Vorwort, Prolog, Kapitel 1–18, Anhang),
+  Teil V = Andrés Skripte; EN-Fassung entsteht in `docs/buch/en/`. Bauen/prüfen: `python3 scripts/buch_zusammenbauen.py`
 - Rolle der Website: Infoseite zum Buch (Amazon), Blog, VIP-Bereich für Leser
 - buch.html: Buchseite, Amazon-Button + Kit-Anmeldung (Leser-Bonus)
 - assets/buch-config.js: EINZIGE Stelle für Titel, Amazon-Links (noch leer), ISBN/ASIN,
@@ -236,6 +239,13 @@ if (!sessionStorage.getItem('vip-access')) {
   (Buch: `buch/bilder/`, Icons fürs Buch/Kindle: `buch/icons/`).
 - Bild fertig: `assets/images/ki/ID.webp` (1600 px) + `ID-800.webp` ablegen, ID in `assets/bild-slots.js` bei
   `FERTIG` eintragen, in `assets/bilder.json` status `fertig` + Lizenz setzen.
+
+## Skills (Claude Code, im Repo)
+- `.claude/skills/hypnose-script-buch/` – Skripte und Buchkapitel (Sicherheits- und Markenregeln, Format)
+- `.claude/skills/website-update/` – Website-Ablauf, PNG → WebP (`scripts/png_zu_webp.py`), Meta/OG, Sitemap, Prüfskripte
+- `.claude/skills/marken-stimme/` – Ton und Wortlisten mindful7777
+- Repo ist öffentlich: andere Marken, Kunden- oder Gesundheitsdaten, Adressen und Zugangsdaten gehören nicht in
+  Skills, Doku oder Code dieses Repos. Die App-Fassungen der Skills (mit allen Marken) pflegt André in der Claude-App.
 
 ## Wichtige Einzeldateien
 

@@ -9,12 +9,12 @@
    Leere Felder/Listen = der zugehörige Abschnitt bleibt unsichtbar.
    ============================================================ */
 window.MINDFUL_BUCH = {
-  // Arbeitstitel – durch den endgültigen Titel ersetzen
-  titel:      'Das mindful7777-Protokoll',
-  untertitel: { de: 'Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv',
-                en: 'Make yourself comfortable – calm in 90 seconds with breathing, an anchor and the vagus nerve',
-                fr: 'Installe-toi confortablement – le calme en 90 secondes grâce à la respiration, une ancre et le nerf vague',
-                ru: 'Устройся поудобнее — спокойствие за 90 секунд с помощью дыхания, якоря и блуждающего нерва' },
+  // Titel gewählt von André am 05.12.2026 (Script-Buch-Doc „Reset on Demand“)
+  titel:      'Reset on Demand',
+  untertitel: { de: 'Das Hypnose-Protokoll für High-Performer – von Beta zu Theta in 10 Minuten',
+                en: 'The hypnosis protocol for high performers – from beta to theta in 10 minutes',
+                fr: 'Le protocole d’hypnose pour les high performers – de bêta à thêta en 10 minutes',
+                ru: 'Протокол гипноза для высокоэффективных людей – от бета к тета за 10 минут' },
 
   // Amazon-Produktlinks (z. B. https://www.amazon.de/dp/XXXXXXXXXX) – noch leer
   amazonDe:  '',
@@ -46,7 +46,13 @@ window.MINDFUL_BUCH = {
     { icon: 'target',             de: 'Fokus und Stress: Morgen-Stack, Präsenz-Reset, Atem-Protokoll, Input-Fenster', en: 'Focus and stress: morning stack, presence reset, breath protocol, input windows' },
     { icon: 'moon',               de: 'Erholung: Bewegungs-Reset und Schlaf-Anker', en: 'Recovery: movement reset and sleep anchor' },
     { icon: 'clipboard-list',     de: 'Rahmen vor Technik: Pre-Talk, Set-Up, Induktion', en: 'Frame before technique: pre-talk, set-up, induction' },
-    { icon: 'dumbbell',           de: 'Im Sport, im Alltag, fürs Leben', en: 'In sport, in everyday life, for life' }
+    { icon: 'dumbbell',           de: 'Im Sport, im Alltag, fürs Leben', en: 'In sport, in everyday life, for life' },
+    { icon: 'shield-alert',       de: 'Skripte: Sprache in Trance und der sichere Rahmen', en: 'Scripts: language in trance and the safe frame' },
+    { icon: 'clipboard-list',     de: 'Skripte: Set-Up mit Vorübungen und Suggestibilitätstests', en: 'Scripts: set-up with pre-exercises and suggestibility tests' },
+    { icon: 'armchair',           de: 'Skripte: Schnellinduktion – der Hand-Drop', en: 'Scripts: rapid induction – the hand drop' },
+    { icon: 'audio-waveform',     de: 'Skripte: Vertiefung mit Wärmewelle und Countdown', en: 'Scripts: deepening with warm wave and countdown' },
+    { icon: 'anchor',             de: 'Skripte: Der Klopf-Anker', en: 'Scripts: the tap anchor' },
+    { icon: 'sunrise',            de: 'Skripte: Ausleitung – zurück in Beta', en: 'Scripts: emergence – back to beta' }
   ],
 
   // NUR echte Amazon-Rezensionen mit Quelle, z. B.

@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 7 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
+<!-- Reset on Demand · Kapitel 7 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
 
 <!-- icon: notebook-pen -->
 # Kapitel 7: 21 Tage Konditionierung – und was tun, wenn es hakt
