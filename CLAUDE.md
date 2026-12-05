@@ -241,6 +241,17 @@ if (!sessionStorage.getItem('vip-access')) {
 - Bild fertig: `assets/images/ki/ID.webp` (1600 px) + `ID-800.webp` ablegen, ID in `assets/bild-slots.js` bei
   `FERTIG` eintragen, in `assets/bilder.json` status `fertig` + Lizenz setzen.
 
+## Arbeitsweise Inhalte (André, 05.12.2026)
+- Die Texte im Repo (Buch-Manuskript, viele Seiten- und Blogtexte) sind **überwiegend KI-Entwürfe** (Claude).
+  André überarbeitet sie später und fügt **sehr viel eigenen Content** hinzu.
+- André legt sein eigenes Material derzeit im Archiv ab (`archiv/`). Archiv-Inhalte nie löschen oder
+  überschreiben; sie sind Quelle für spätere Überarbeitungen.
+- Andrés eigene Texte haben Vorrang vor KI-Entwürfen. Herkunft im Dateikopf kennzeichnen
+  („KI-Entwurf (Claude, Datum)“ bzw. „Text von André“), damit später klar ist, was zu überarbeiten ist.
+- Ersetzte Fassungen kommen nach `archiv/` (z. B. `archiv/buch/`), nicht löschen.
+- Fremdtexte nie 1:1 übernehmen, auch nicht übersetzt: nur Technik in eigenen Worten (Beispiel: Prolog
+  „Scheibenwischer“ → ersetzt durch „Der Lautstärkeregler“, alte Fassung in `archiv/buch/`).
+
 ## Skills (Claude Code, im Repo)
 - `.claude/skills/hypnose-script-buch/` – Skripte und Buchkapitel (Sicherheits- und Markenregeln, Format)
 - `.claude/skills/website-update/` – Website-Ablauf, PNG → WebP (`scripts/png_zu_webp.py`), Meta/OG, Sitemap, Prüfskripte

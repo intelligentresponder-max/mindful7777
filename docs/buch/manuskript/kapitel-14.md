@@ -5,7 +5,7 @@
 
 <!-- bild: KAP02-01 -->
 
-Drei kurze Skripte kalibrieren, wie stark jemand auf Suggestionen reagiert. Jedes dauert unter 2 Minuten und baut auf dem Scheibenwischer-Reset aus dem Prolog auf. Reihenfolge: leicht → deutlich spürbar.
+Drei kurze Skripte kalibrieren, wie stark jemand auf Suggestionen reagiert. Jedes dauert unter 2 Minuten und baut auf dem Lautstärkeregler aus dem Prolog auf. Reihenfolge: leicht → deutlich spürbar.
 
 <!-- icon: target -->
 ## Skript 14.1: Magnetische Finger
