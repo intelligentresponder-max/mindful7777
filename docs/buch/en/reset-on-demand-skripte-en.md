@@ -1,8 +1,8 @@
 <!-- Reset on Demand · English edition, script part · text by André (Claude Doc „mindful7777 · Reset on demand – Script-Buch“, EN sections, 05.12.2026), imported 05.12.2026.
 Numbering follows the German manuscript: prologue, chapters 13–18. Start of the EN edition; chapters 1–12 in English are still to be written. -->
 
-<!-- icon: wind -->
-# Prologue: The Wiper Reset
+<!-- icon: sliders-horizontal -->
+# Prologue: The Volume Dial
 
 <!-- bild: VORWORT-01 -->
 
@@ -11,47 +11,43 @@ This prologue is your first protocol: a pre-talk that moves you from Beta (13–
 <!-- icon: brain -->
 ### Trance is everyday
 
-People like to say hypnosis isn't real. Yet you know focused trance already: when you drive, watch a screen, or work in flow. Your brain shifts states all the time. Hypnosis simply makes that shift reproducible – on demand.
+You already know focused trance: on a long drive, in front of a screen, in flow at work. Your brain shifts states all the time. Hypnosis simply makes that shift reproducible – on demand.
 
-Picture a pocket watch. It sways back and forth. That's all you need to do: watch the watch.
+<!-- icon: sliders-horizontal -->
+### The dial is at 10
 
-Breathe in deeply … and out. Once more in … and out.
+Picture a dial, like on an old radio. It is set to 10. That is the volume of your day: voices, screens, notifications, all at once.
 
-The longer you watch the watch, the easier it becomes to just watch the watch.
+In your mind, rest your hand on the dial. Feel the cool metal, the small ridges along the edge.
 
-<!-- icon: repeat -->
-### The watch becomes a wiper
+<!-- icon: timer -->
+### One step with every out-breath
 
-Now the swaying watch turns into a windscreen wiper – like on a car. And wipers only run when it rains.
+Breathe in … and as you breathe out, turn it down one step. Nine.
 
-The window is your mind. Every drop is a thought: the email, the meeting, the open task. With every swing the wiper clears drops away. One swing – fewer thoughts. Another swing – fewer still.
+Another breath. Eight. The voices grow quieter, as if they came from the next room.
 
-Watch the watch. Watch the wiper. What did I tell you to do? Watch the watch.
+Seven. Six. The notifications fall silent.
 
-<!-- icon: sunrise -->
-### The rain stops
+Five. Four. You can hear your own breath again.
 
-The glass gets drier. Less rain, fewer thoughts. The wiper slows down because there's hardly anything left to clear. The last drops … are being … wiped away.
+Three. Two. Almost still.
 
-Thoughts.
+One.
 
-All.
+<!-- icon: audio-waveform -->
+### Zero
 
-Gone.
+Zero. No noise. Just space.
 
-<!-- icon: message-square-text -->
-### My words are the new rain
+And in that space there is room for exactly one voice: the one you are reading right now. It tells you: you may stay here. Grow heavy. Sink deeper. The quieter it gets, the easier it is to stay quiet.
 
-Now rain falls on the window again – but there are no wipers. This rain is my words. My words become your thoughts. And those thoughts tell you: relax. Sink deeper. Your head feels pleasantly heavy.
-
-We take all that heaviness, all those words, and let them …
-
-***Drop.***
+***Zero.***
 
 <!-- icon: compass -->
 ### Why this book starts here
 
-This is exactly how the impromptu protocol works: pre-talk and rapport first, then small pre-exercises, and only then the rapid induction. You've just experienced step one – focus, breathing, one clear image. Every script in this book builds on it. Measurable. Reproducible. WHY NOT? BE THE CHANGE.
+This is exactly how the impromptu protocol works: pre-talk and rapport first, then small pre-exercises, and only then the rapid induction. You've just experienced step one – focus, breathing, one clear image. You will meet the dial again in part V. Measurable. Reproducible. WHY NOT? BE THE CHANGE.
 
 <!-- icon: shield-alert -->
 # Chapter 13: Language in trance and the safe frame
@@ -87,9 +83,9 @@ At a meeting of trained hypnotists (8–15 attendees each time), a certified col
 
 **Before you start:** adult, consent given, stop signal agreed, seated in a chair with a backrest – never standing, sticky hands has worked, induction announced.
 
-**15.1 Hand drop:** “Place your right hand flat on mine. Press down – firmly. Look into my eyes. Just my eyes. Breathe in … and out. In a moment I'll pull my hand away. The instant your hand drops, your eyes close and you sink – ten times deeper than with the wiper. Keep pressing … pressing …” *(pull the hand away, guide the shoulder gently back to the backrest)* “**Sink.** That's it. Eyes stay closed. Every breath takes you deeper. As I count from ten to one, you go deeper still …” *(continue with 16.2)*
+**15.1 Hand drop:** “Place your right hand flat on mine. Press down – firmly. Look into my eyes. Just my eyes. Breathe in … and out. In a moment I'll pull my hand away. The instant your hand drops, your eyes close and you sink – ten times deeper than with the volume dial. Keep pressing … pressing …” *(pull the hand away, guide the shoulder gently back to the backrest)* “**Sink.** That's it. Eyes stay closed. Every breath takes you deeper. As I count from ten to one, you go deeper still …” *(continue with 16.2)*
 
-**15.2 Three-breath self-hypnosis:** “I sit comfortably and fix my eyes on a point just above eye level. First breath: in, hold, and as I breathe out my eyes grow heavy. Second breath: in, hold, out – my eyes close, the wiper runs, thoughts thin out. Third breath: in, hold, out – inside I say: **Sink.** Then I tap my anchor, three quick, two slow, and count down from ten to one.” Always emerge with 18.1. Set an alarm as a safety net.
+**15.2 Three-breath self-hypnosis:** “I sit comfortably and fix my eyes on a point just above eye level. First breath: in, hold, and as I breathe out my eyes grow heavy. Second breath: in, hold, out – my eyes close, the dial turns down, everything grows quieter. Third breath: in, hold, out – inside I say: **Sink.** Then I tap my anchor, three quick, two slow, and count down from ten to one.” Always emerge with 18.1. Set an alarm as a safety net.
 
 <!-- icon: audio-waveform -->
 # Chapter 16: Deepening

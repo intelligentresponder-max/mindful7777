@@ -54,60 +54,58 @@ Installe-toi confortablement. Puis commence.
 
 <!-- seitenumbruch -->
 
-<!-- Reset on Demand · Prolog „Der Scheibenwischer-Reset“ · Text von André (Claude Doc „mindful7777 · Reset on demand – Script-Buch“, Stand 05.12.2026, dort „Vorwort“), übernommen am 05.12.2026.
+<!-- Reset on Demand · Prolog „Der Lautstärkeregler“ · KI-Entwurf (Claude, 05.12.2026), Variante B von André gewählt; André überarbeitet.
+Ersetzt den Prolog „Scheibenwischer-Reset“ (archiviert: archiv/buch/prolog-scheibenwischer-2026-12-05.md).
+Technik: Pre-Talk mit Fixierung, Bild für den Zustand, Countdown 10 → 0 im Atemrhythmus, Vertiefung, Schlusswort.
 Englische Fassung: docs/buch/en/reset-on-demand-skripte-en.md -->
 
-<!-- icon: wind -->
-# Prolog: Der Scheibenwischer-Reset
+<!-- icon: sliders-horizontal -->
+# Prolog: Der Lautstärkeregler
 
 <!-- bild: VORWORT-01 -->
 
-Dieser Prolog ist dein erstes Protokoll: ein Pre-Talk, der dich in 3 Minuten von Beta (13–30 Hz) Richtung Alpha bringt. Lies langsam. Atme mit.
+Dieser Prolog ist dein erstes Protokoll: ein Pre-Talk, der dich in etwa 3 Minuten von Beta (13–30 Hz) Richtung Alpha bringt. Lies langsam. Atme mit.
 
 <!-- icon: brain -->
 ### Trance ist Alltag
 
-Viele sagen, Hypnose gäbe es nicht. Fokussierte Trance aber kennst du längst: beim Autofahren, vor dem Bildschirm, im Flow bei der Arbeit. Dein Gehirn wechselt ständig den Zustand. Hypnose macht diesen Wechsel nur reproduzierbar – on demand.
+Fokussierte Trance kennst du längst: beim Autofahren auf einer langen Strecke, vor dem Bildschirm, im Flow bei der Arbeit. Dein Gehirn wechselt ständig den Zustand. Hypnose macht diesen Wechsel nur reproduzierbar – on demand.
 
-Stell dir eine Taschenuhr vor. Sie pendelt hin und her. Mehr musst du nicht tun: Schau auf die Uhr.
+<!-- icon: sliders-horizontal -->
+### Der Regler steht auf 10
 
-Atme tief ein … und aus. Noch einmal ein … und aus.
+Stell dir einen Drehregler vor, wie an einem alten Radio. Er steht auf 10. Das ist die Lautstärke deines Tages: Stimmen, Bildschirme, Benachrichtigungen, alles gleichzeitig.
 
-Je länger du auf die Uhr schaust, desto leichter wird es, nur auf die Uhr zu schauen.
+Leg in Gedanken die Hand auf den Regler. Spür das kühle Metall, die kleinen Rillen am Rand.
 
-<!-- icon: repeat -->
-### Die Uhr wird zum Scheibenwischer
+<!-- icon: timer -->
+### Eine Stufe pro Ausatmung
 
-Jetzt verwandelt sich die pendelnde Uhr in einen Scheibenwischer – wie an einer Autoscheibe. Und Scheibenwischer laufen nur, wenn es regnet.
+Atme ein … und beim Ausatmen drehst du eine Stufe zurück. Neun.
 
-Die Scheibe ist dein Kopf. Jeder Tropfen ist ein Gedanke: die Mail, der Termin, die offene Aufgabe. Mit jedem Schwung wischt der Wischer Tropfen weg. Ein Schwung – weniger Gedanken. Noch ein Schwung – noch weniger.
+Noch ein Atemzug. Acht. Die Stimmen werden leiser, als kämen sie aus einem Nebenzimmer.
 
-Schau auf die Uhr. Schau auf den Wischer. Was sollst du tun? Schau auf die Uhr.
+Sieben. Sechs. Die Benachrichtigungen verstummen.
 
-<!-- icon: sunrise -->
-### Der Regen hört auf
+Fünf. Vier. Du hörst deinen eigenen Atem wieder.
 
-Die Scheibe wird trockener. Weniger Regen, weniger Gedanken. Der Wischer wird langsamer, weil kaum noch etwas zu wischen ist. Die letzten Tropfen … werden … weggewischt.
+Drei. Zwei. Fast still.
 
-Gedanken.
+Eins.
 
-Alle.
+<!-- icon: audio-waveform -->
+### Null
 
-Weg.
+Null. Kein Rauschen. Nur Raum.
 
-<!-- icon: message-square-text -->
-### Meine Worte sind der neue Regen
+Und in diesem Raum ist Platz für genau eine Stimme: die, die du gerade liest. Sie sagt dir: Du darfst hier bleiben. Schwer werden. Tiefer sinken. Je stiller es wird, desto leichter fällt es, still zu bleiben.
 
-Jetzt fällt wieder Regen auf die Scheibe – aber ohne Wischer. Dieser Regen sind meine Worte. Meine Worte werden deine Gedanken. Und diese Gedanken sagen dir: Entspann dich. Sink tiefer. Dein Kopf wird angenehm schwer.
-
-Wir nehmen all diese Schwere, all diese Worte, und lassen sie …
-
-***Sinken.***
+***Null.***
 
 <!-- icon: compass -->
 ### Warum dieses Buch so beginnt
 
-Genau so funktioniert das Impromptu-Protokoll: zuerst Pre-Talk und Rapport, dann kleine Vorübungen, erst dann die Schnellinduktion. Du hast eben den ersten Schritt erlebt – Fokus, Atmung, ein klares Bild. Teil I bis III erklären, warum das funktioniert und wie du es selbst trainierst. Die vollständigen Skripte findest du in Teil V. Messbar. Reproduzierbar. WHY NOT? BE THE CHANGE.
+Genau so funktioniert das Impromptu-Protokoll: zuerst Pre-Talk und Rapport, dann kleine Vorübungen, erst dann die Schnellinduktion. Du hast eben den ersten Schritt erlebt – Fokus, Atmung, ein klares Bild. Teil I bis III erklären, warum das funktioniert und wie du es selbst trainierst. Die vollständigen Skripte findest du in Teil V. Den Regler wirst du dort wiedertreffen. Messbar. Reproduzierbar. WHY NOT? BE THE CHANGE.
 
 <!-- seitenumbruch -->
 
@@ -1633,7 +1631,7 @@ Jede Session mit mindful7777-Protokollen setzt diesen Rahmen voraus. Er wird im 
 
 <!-- bild: KAP02-01 -->
 
-Drei kurze Skripte kalibrieren, wie stark jemand auf Suggestionen reagiert. Jedes dauert unter 2 Minuten und baut auf dem Scheibenwischer-Reset aus dem Prolog auf. Reihenfolge: leicht → deutlich spürbar.
+Drei kurze Skripte kalibrieren, wie stark jemand auf Suggestionen reagiert. Jedes dauert unter 2 Minuten und baut auf dem Lautstärkeregler aus dem Prolog auf. Reihenfolge: leicht → deutlich spürbar.
 
 <!-- icon: target -->
 ## Skript 14.1: Magnetische Finger
@@ -1707,7 +1705,7 @@ Die Schnellinduktion bringt in unter 10 Sekunden in Trance – aber nur, wenn Pr
 
 Atme ein … und aus. Spür den Druck. Spür, wie deine Aufmerksamkeit ganz bei deiner Hand und bei meiner Stimme ist.
 
-Gleich ziehe ich meine Hand weg. In dem Moment, in dem deine Hand fällt, schließen sich deine Augen und du sinkst – zehnmal tiefer als beim Scheibenwischer.
+Gleich ziehe ich meine Hand weg. In dem Moment, in dem deine Hand fällt, schließen sich deine Augen und du sinkst – zehnmal tiefer als beim Lautstärkeregler.
 
 Drück weiter … weiter …“
 
@@ -1730,7 +1728,7 @@ Genau so. Die Augen bleiben geschlossen. Jeder Atemzug bringt dich tiefer. Deine
 
 Erster Atemzug: Ich atme tief ein, halte kurz – und beim Ausatmen werden meine Augen schwer.
 
-Zweiter Atemzug: Ich atme ein, halte – und beim Ausatmen schließen sich die Augen. Der Scheibenwischer läuft, die Gedanken werden weniger.
+Zweiter Atemzug: Ich atme ein, halte – und beim Ausatmen schließen sich die Augen. Der Regler dreht herunter, alles wird leiser.
 
 Dritter Atemzug: Ich atme ein, halte – und beim Ausatmen sage ich innerlich: **Sink.** Mein Körper wird schwer, mein Kopf wird still.
 

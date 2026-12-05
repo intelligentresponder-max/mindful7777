@@ -6,13 +6,13 @@ _Arbeitsstand 01.12.2026 · freigegeben: Gliederung (12 Kapitel), Untertitel, Ei
 **Untertitel DE:** Das Hypnose-Protokoll für High-Performer – von Beta zu Theta in 10 Minuten
 **Untertitel EN:** The hypnosis protocol for high performers – from beta to theta in 10 minutes
 
-> **Entscheidung 05.12.2026 (Andrés Script-Buch-Doc + Übergabe-Bericht):** Titel „Reset on Demand“ mit obigem Untertitel (vorher Arbeitstitel „Das mindful7777-Protokoll“, Untertitel „Mach es dir ganz bequem …“; der Satz bleibt als Leitmotiv im Text). Andrés Skripte aus dem Doc sind als **Prolog** (Scheibenwischer-Reset) und **Teil V · Die Skripte** (Kapitel 13–18) übernommen; englische Fassung in `docs/buch/en/`. Bild-IDs von André: VORWORT-01, KAP01-01 … KAP04-01.
+> **Entscheidung 05.12.2026 (Andrés Script-Buch-Doc + Übergabe-Bericht):** Titel „Reset on Demand“ mit obigem Untertitel (vorher Arbeitstitel „Das mindful7777-Protokoll“, Untertitel „Mach es dir ganz bequem …“; der Satz bleibt als Leitmotiv im Text). Andrés Skripte aus dem Doc sind als **Prolog** (heute: „Der Lautstärkeregler“, Variante B; die erste Fassung lag zu nah an einem fremden Text und ist archiviert) und **Teil V · Die Skripte** (Kapitel 13–18) übernommen; englische Fassung in `docs/buch/en/`. Bild-IDs von André: VORWORT-01, KAP01-01 … KAP04-01.
 **Autor:** André Schwarz (entschieden 01.12.2026; Platzierung siehe „Cover“)
 
 ## Aufbau
 
 | Teil | # | Kapitel | Kapitelbild |
-| **Prolog** | – | Der Scheibenwischer-Reset | VORWORT-01 Taschenuhr/Scheibenwischer |
+| **Prolog** | – | Der Lautstärkeregler (05.12.2026, ersetzt „Scheibenwischer-Reset“) | VORWORT-01 Drehregler auf Null |
 |---|---|---|---|
 | **I Verstehen** | 1 | Kein Zufall: Ruhe als Reflex | Messingglocke auf Dunkelblau |
 | | 2 | Beta, Alpha, Theta: Was dein Gehirn beim Umschalten tut | Linie von Beta zu Theta (Diagramm) |
@@ -73,6 +73,7 @@ Kapitel 1–3 = „Blick ins Buch“ bei Amazon (~10 %): kurz, stark, Mini-Übun
 - Name in KDP-Metadaten, auf dem Cover und auf `buch.html` (JSON-LD `author`) muss übereinstimmen.
 
 ## Offene To-dos (Priorität)
+- **Hinweis André (05.12.2026):** Das Manuskript ist überwiegend KI-Entwurf. André überarbeitet es und fügt viel eigenen Content hinzu (liegt derzeit im Archiv). Andrés Fassungen haben Vorrang.
 0. **Manuskript Entwurf 1 komplett** (02.12.2026): Vorwort DE/EN/FR, Kapitel 1–12, Anhang in `docs/buch/manuskript/`, zusammengebaut mit `python3 scripts/buch_zusammenbauen.py` → `buch-komplett.md` (Entwurf 2 mit ausgebauten Kapiteln 2–12: ca. 13.700 Wörter). André korrigiert; danach Satz.
 1. Inspirationsbilder hochladen → Cover-Entwurf
 2. ~~Dritte Sprache fürs Vorwort~~ → Französisch (entschieden)

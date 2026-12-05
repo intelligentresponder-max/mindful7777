@@ -23,7 +23,7 @@ Die Schnellinduktion bringt in unter 10 Sekunden in Trance – aber nur, wenn Pr
 
 Atme ein … und aus. Spür den Druck. Spür, wie deine Aufmerksamkeit ganz bei deiner Hand und bei meiner Stimme ist.
 
-Gleich ziehe ich meine Hand weg. In dem Moment, in dem deine Hand fällt, schließen sich deine Augen und du sinkst – zehnmal tiefer als beim Scheibenwischer.
+Gleich ziehe ich meine Hand weg. In dem Moment, in dem deine Hand fällt, schließen sich deine Augen und du sinkst – zehnmal tiefer als beim Lautstärkeregler.
 
 Drück weiter … weiter …“
 
@@ -46,7 +46,7 @@ Genau so. Die Augen bleiben geschlossen. Jeder Atemzug bringt dich tiefer. Deine
 
 Erster Atemzug: Ich atme tief ein, halte kurz – und beim Ausatmen werden meine Augen schwer.
 
-Zweiter Atemzug: Ich atme ein, halte – und beim Ausatmen schließen sich die Augen. Der Scheibenwischer läuft, die Gedanken werden weniger.
+Zweiter Atemzug: Ich atme ein, halte – und beim Ausatmen schließen sich die Augen. Der Regler dreht herunter, alles wird leiser.
 
 Dritter Atemzug: Ich atme ein, halte – und beim Ausatmen sage ich innerlich: **Sink.** Mein Körper wird schwer, mein Kopf wird still.
 

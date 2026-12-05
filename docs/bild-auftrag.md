@@ -28,13 +28,13 @@ Schon fertig: `buch-d-reiz-reset` (Kap. 1/5), `buch-d-beta-theta` (Kap. 2), `buc
 ### `VORWORT-01` · KI-Illustration · buch
 
 - **Buch:** `buch/bilder/VORWORT-01.png` · Prolog · 1346 × 757 px bei 300 dpi · Graustufen · Umschlag
-- **Alt DE:** Goldene Taschenuhr wird zum Scheibenwischer, der Regentropfen als Gedanken von einer blauen Scheibe wischt
-- **Alt EN:** Golden pocket watch turning into a wiper that clears raindrops, symbolising thoughts, from a blue window
-- **Hinweis:** Langfassung Alt-Text (Doc): Goldene Taschenuhr schwingt vor einer regennassen, mitternachtsblauen Autoscheibe und wird zum Scheibenwischer, der Regentropfen als Symbol für Gedanken wegwischt. ID und Prompt von André (Script-Buch-Doc, 05.12.2026).
+- **Alt DE:** Goldener Drehregler auf Mitternachtsblau, die Skala läuft von 10 bis 0, der Zeiger steht auf Null
+- **Alt EN:** Gold dial on midnight blue, the scale runs from 10 to 0, the pointer rests on zero
+- **Hinweis:** Prolog „Der Lautstärkeregler“ (05.12.2026). ID von André. Ziffern 10 und 0 ggf. nachträglich setzen (KI kann Zahlen schlecht).
 
 KI-Prompt (Buch, Schwarz-Weiß-Druck):
 ```text
-Golden pocket watch on a chain swinging in an arc, the arc morphing into a car windscreen wiper sweeping across a rain-covered window; raindrops on the left, clear dry glass on the right; calm.  Style: black-and-white editorial photograph for a printed book, strong light-dark contrast, clear shapes, deep blacks and clean whites, no colour gradients that turn muddy grey in print, plain uncluttered background, no text, no logos. Aspect ratio 3:2.
+A single vintage radio volume dial in gold, seen from the front, a fine scale of ticks from 10 down to 0, the pointer resting on 0; around it soft concentric sound lines that fade out towards the edge; calm, minimalist. Style: black-and-white editorial photograph for a printed book, strong light-dark contrast, clear shapes, deep blacks and clean whites, no colour gradients that turn muddy grey in print, plain uncluttered background, no text, no logos. Aspect ratio 3:2.
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
