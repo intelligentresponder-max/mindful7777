@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 2 · Entwurf 1 (Claude, 02.12.2026) · Teil I Verstehen · Blick ins Buch -->
+<!-- Reset on Demand · Kapitel 2 · Entwurf 1 (Claude, 02.12.2026) · Teil I Verstehen · Blick ins Buch -->
 
 <!-- icon: audio-waveform -->
 # Kapitel 2: Beta, Alpha, Theta: Was dein Gehirn beim Umschalten tut

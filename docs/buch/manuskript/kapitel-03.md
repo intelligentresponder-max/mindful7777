@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 3 · Entwurf 1 (Claude, 02.12.2026) · Teil I Verstehen · Blick ins Buch · endet mit dem 60-Sekunden-Test -->
+<!-- Reset on Demand · Kapitel 3 · Entwurf 1 (Claude, 02.12.2026) · Teil I Verstehen · Blick ins Buch · endet mit dem 60-Sekunden-Test -->
 
 <!-- icon: activity -->
 # Kapitel 3: Der Vagus-Nerv: dein eingebauter Ruhe-Schalter

@@ -1,5 +1,5 @@
 <!--
-Das mindful7777-Protokoll · Kapitel 1 · ENTWURF 2 (Claude, 02.12.2026) · zur Korrektur durch André
+Reset on Demand · Kapitel 1 · ENTWURF 2 (Claude, 02.12.2026) · zur Korrektur durch André
 Grundlage: docs/buch/gliederung.md (Teil I „Verstehen“, Kapitel 1–3 = „Blick ins Buch“: kurz, stark),
 knowledge/markenrichtlinie.md, knowledge/verbotene_phrasen.md, blog/05 (Pawlow), blog/07 (Sock-Anchor).
 Einstieg: neu geschrieben am 02.12.2026 (Andrés Vorgabe: fehlender Inhalt → neu beginnen, nicht warten).

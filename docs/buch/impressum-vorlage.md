@@ -1,10 +1,10 @@
-# Impressum – Vorlage für „Das mindful7777-Protokoll“
+# Impressum – Vorlage für „Reset on Demand“
 
 _Vorlage zur Vorbereitung, keine Rechtsberatung. Angaben vor Veröffentlichung mit dem gewählten Impressum-Service bzw. einer Fachperson abgleichen. Platzhalter in [eckigen Klammern]._
 
 ---
 
-**Das mindful7777-Protokoll**
+**Reset on Demand**
 Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv
 
 © 2026 André Schwarz

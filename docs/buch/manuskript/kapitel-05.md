@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 5 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
+<!-- Reset on Demand · Kapitel 5 · Entwurf 1 (Claude, 02.12.2026) · Teil II Aufbauen -->
 
 <!-- icon: bell-ring -->
 # Kapitel 5: Vom Reiz zum Reset: Konditionierung für dich

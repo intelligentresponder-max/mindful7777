@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 11 · Entwurf 1 (Claude, 02.12.2026) · Teil IV Anwenden
+<!-- Reset on Demand · Kapitel 11 · Entwurf 1 (Claude, 02.12.2026) · Teil IV Anwenden
 Grundsatz (André): Rapport bildet das Fundament von Pre-Talk und Set-Up mit Suggestibilitätstests.
 Erst wenn durch kleine Vorübungen und Aufklärung ein sicherer Rahmen geschaffen wurde, folgt die Schnellinduktion. -->
 
@@ -123,6 +123,11 @@ Viele Sitzungen finden heute per Video statt. Der Rahmen bleibt derselbe, ein pa
 - **Sicherer Ort:** Die Person sitzt bequem, ungestört, nicht im Auto, nicht beim Gehen.
 - **Plan für Abbrüche:** Wenn die Verbindung abreißt, öffnet die Person die Augen und ruft zurück. Das wird im Pre-Talk vereinbart.
 - **Kamera so einstellen**, dass du Gesicht und Oberkörper siehst. So kannst du Atmung und Reaktionen verfolgen.
+
+<!-- icon: list-checks -->
+## Die vollständigen Skripte
+
+Dieses Kapitel zeigt den Rahmen. Die ausformulierten Skripte zum Vorlesen stehen in **Teil V**: Sprache in Trance und Hausregeln (Kapitel 13), die Vorübungen magnetische Finger, Buch und Ballon und klebende Hände (Kapitel 14), der Hand-Drop und die Drei-Atemzüge-Induktion (Kapitel 15), Vertiefung (Kapitel 16), der Klopf-Anker (Kapitel 17) und die Ausleitung (Kapitel 18).
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute

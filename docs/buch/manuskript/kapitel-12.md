@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 12 · Entwurf 1 (Claude, 02.12.2026) · Teil IV Anwenden -->
+<!-- Reset on Demand · Kapitel 12 · Entwurf 1 (Claude, 02.12.2026) · Teil IV Anwenden -->
 
 <!-- icon: dumbbell -->
 # Kapitel 12: Im Sport, im Alltag, fürs Leben

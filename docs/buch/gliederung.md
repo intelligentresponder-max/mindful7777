@@ -1,15 +1,18 @@
-# „Das mindful7777-Protokoll“ – Gliederung & Produktionsplan
+# „Reset on Demand“ – Gliederung & Produktionsplan
 
 _Arbeitsstand 01.12.2026 · freigegeben: Gliederung (12 Kapitel), Untertitel, Einstieg A für Kapitel 1, Inklusions-Anpassungen, neutrale Ansprache._
 
-**Titel:** Das mindful7777-Protokoll
-**Untertitel DE:** Mach es dir ganz bequem – Ruhe in 90 Sekunden mit Atmung, Anker und Vagus-Nerv
-**Untertitel EN:** Make yourself comfortable – calm in 90 seconds with breathing, an anchor and the vagus nerve
+**Titel:** Reset on Demand
+**Untertitel DE:** Das Hypnose-Protokoll für High-Performer – von Beta zu Theta in 10 Minuten
+**Untertitel EN:** The hypnosis protocol for high performers – from beta to theta in 10 minutes
+
+> **Entscheidung 05.12.2026 (Andrés Script-Buch-Doc + Übergabe-Bericht):** Titel „Reset on Demand“ mit obigem Untertitel (vorher Arbeitstitel „Das mindful7777-Protokoll“, Untertitel „Mach es dir ganz bequem …“; der Satz bleibt als Leitmotiv im Text). Andrés Skripte aus dem Doc sind als **Prolog** (Scheibenwischer-Reset) und **Teil V · Die Skripte** (Kapitel 13–18) übernommen; englische Fassung in `docs/buch/en/`. Bild-IDs von André: VORWORT-01, KAP01-01 … KAP04-01.
 **Autor:** André Schwarz (entschieden 01.12.2026; Platzierung siehe „Cover“)
 
 ## Aufbau
 
 | Teil | # | Kapitel | Kapitelbild |
+| **Prolog** | – | Der Scheibenwischer-Reset | VORWORT-01 Taschenuhr/Scheibenwischer |
 |---|---|---|---|
 | **I Verstehen** | 1 | Kein Zufall: Ruhe als Reflex | Messingglocke auf Dunkelblau |
 | | 2 | Beta, Alpha, Theta: Was dein Gehirn beim Umschalten tut | Linie von Beta zu Theta (Diagramm) |
@@ -23,6 +26,12 @@ _Arbeitsstand 01.12.2026 · freigegeben: Gliederung (12 Kapitel), Untertitel, Ei
 | | 10 | Erholung: Bewegungs-Reset und Schlaf-Anker | Abendliches Schlafzimmer |
 | **IV Anwenden** | 11 | Rahmen vor Technik: Pre-Talk, Set-Up, Induktion | Checkliste neben Laptop |
 | | 12 | Im Sport, im Alltag, fürs Leben | Startblock · Fensterbank im Abendlicht |
+| **V Die Skripte** | 13 | Sprache in Trance und der sichere Rahmen (Hausregeln) | KAP01-01 Sprechblasen |
+| | 14 | Set-Up: Vorübungen und Suggestibilitätstests | KAP02-01 Triptychon |
+| | 15 | Schnellinduktion: Der Hand-Drop (+ Drei-Atemzüge) | KAP03-01 Hände |
+| | 16 | Vertiefung: Wärmewelle, Countdown, Reset-Raum | KAP04-01 Haus im Regen |
+| | 17 | Der Klopf-Anker | – |
+| | 18 | Ausleitung: zurück in Beta | – |
 
 **Anhang:** 21-Tage-Plan · HRV-Tabelle · Glossar (`docs/buch/glossar-anhang.md`, 78 Begriffe) · Quellen · Disclaimer · QR-Code zum Leser-Bonus (`docs/buch/qr-code.md`, Kurzlink `/bonus/`)
 

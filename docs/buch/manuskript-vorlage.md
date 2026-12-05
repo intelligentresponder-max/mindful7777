@@ -1,4 +1,4 @@
-# Manuskript-Vorlage „Das mindful7777-Protokoll“
+# Manuskript-Vorlage „Reset on Demand“
 
 _Gerüst für den Satz: Icons, Bilder und wiederkehrende Kästen. Kapiteltitel aus `docs/buch/gliederung.md`, Icons aus `assets/icons/vokabular.json`, Bilder aus `assets/bilder.json`. Der Fließtext entsteht separat._
 

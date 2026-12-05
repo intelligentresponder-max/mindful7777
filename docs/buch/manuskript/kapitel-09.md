@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 9 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern · Protokolle 1–4 -->
+<!-- Reset on Demand · Kapitel 9 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern · Protokolle 1–4 -->
 
 <!-- icon: target -->
 # Kapitel 9: Fokus und Stress: Morgen-Stack, Präsenz-Reset, Atem-Protokoll, Input-Fenster

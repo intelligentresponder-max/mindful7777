@@ -1,4 +1,4 @@
-# Glossar – Anhang „Das mindful7777-Protokoll“
+# Glossar – Anhang „Reset on Demand“
 
 _Entwurf · Stand 01.12.2026 · aus der Website zusammengeführt (Glossar, Blog-Glossare, Erklär-Tooltips, `knowledge/glossar.md`) und für das Buch ergänzt. Alle Einträge von André freigegeben am 04.12.2026. Englische Fassung in Kursiv, sofern vorhanden – Grundlage für die EN-Ausgabe._
 

@@ -1,4 +1,4 @@
-<!-- Das mindful7777-Protokoll · Kapitel 10 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern · Protokolle 5–6 -->
+<!-- Reset on Demand · Kapitel 10 · Entwurf 1 (Claude, 02.12.2026) · Teil III Erweitern · Protokolle 5–6 -->
 
 <!-- icon: moon -->
 # Kapitel 10: Erholung: Bewegungs-Reset und Schlaf-Anker

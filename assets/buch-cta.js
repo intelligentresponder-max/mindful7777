@@ -118,7 +118,7 @@
     var B = window.MINDFUL_BUCH || {};
     var L = lang(), t = T[L], buch = base + 'buch.html', bonus = buch + '#bonus';
     var amazon = L === 'en' ? (B.amazonCom || B.amazonDe) : (B.amazonDe || B.amazonCom);
-    var titel = B.titel || 'Das mindful7777-Protokoll';
+    var titel = B.titel || 'Reset on Demand';
     var leise = !!LEISE[file], probe = opt.variante === 'leseprobe';
     var ares = !!getComputedStyle(document.documentElement).getPropertyValue('--orange').trim();
 
