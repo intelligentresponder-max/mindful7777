@@ -10,8 +10,8 @@ _Automatisch erzeugt von `scripts/bild_prompts.py` aus `assets/bilder.json` – 
 
 ## Stand
 
-- **105** Bilder fertig, **69** warten auf ein KI-Bild, Foto oder SVG, **12** vorhandene Bilder mit ungeklärter Herkunft.
-- Buch: **26** Bilder geplant oder fertig, davon **8** fertig (Diagramme).
+- **106** Bilder fertig, **68** warten auf ein KI-Bild, Foto oder SVG, **12** vorhandene Bilder mit ungeklärter Herkunft.
+- Buch: **26** Bilder geplant oder fertig, davon **9** fertig (Diagramme).
 
 ## Lizenzen (vor jeder Nutzung live prüfen)
 
@@ -23,28 +23,7 @@ Unsplash, Pexels und Pixabay erlauben in der Regel kommerzielle Nutzung ohne Nam
 
 Diese Seiten (und das Cover) sehen Käufer bei Amazon vor dem Kauf. Hier bringen Bilder die meisten Verkäufe.
 
-Schon fertig: `buch-d-reiz-reset` (Kap. 1/5), `buch-d-beta-theta` (Kap. 2), `buch-d-vagus` (Kap. 3), `buch-d-atemkurve` (Kap. 3/9). Noch offen:
-
-### `VORWORT-01` · KI-Illustration · buch
-
-- **Buch:** `buch/bilder/VORWORT-01.png` · Prolog · 1346 × 757 px bei 300 dpi · Graustufen · Umschlag
-- **Alt DE:** Goldener Drehregler auf Mitternachtsblau, die Skala läuft von 10 bis 0, der Zeiger steht auf Null
-- **Alt EN:** Gold dial on midnight blue, the scale runs from 10 to 0, the pointer rests on zero
-- **Hinweis:** Prolog „Der Lautstärkeregler“ (05.12.2026). ID von André. Ziffern 10 und 0 ggf. nachträglich setzen (KI kann Zahlen schlecht).
-
-KI-Prompt (Buch, Schwarz-Weiß-Druck):
-```text
-A single vintage radio volume dial in gold, seen from the front, a fine scale of ticks from 10 down to 0, the pointer resting on 0; around it soft concentric sound lines that fade out towards the edge; calm, minimalist. Style: black-and-white editorial photograph for a printed book, strong light-dark contrast, clear shapes, deep blacks and clean whites, no colour gradients that turn muddy grey in print, plain uncluttered background, no text, no logos. Aspect ratio 3:2.
-Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
-```
-
-Prüfpunkte:
-- [ ] Lizenz notiert (in `assets/bilder.json`: quelle, lizenz, fotograf, abgerufen_am)
-- [ ] Keine erkennbare Person ohne Model-Release (Pflicht fürs Cover)
-- [ ] Keine fremden Logos oder Marken im Bild
-- [ ] Graustufen-Test bestanden (Bild in Graustufen ansehen: Motiv bleibt klar, nichts versumpft)
-- [ ] Alt-Text DE/EN passt zum fertigen Bild
-- [ ] Markenregel: keine Esoterik-Motive (kein Leuchten, keine Aura, kein Kosmos, keine Kerzen/Kristalle)
+Schon fertig: `buch-d-reiz-reset` (Kap. 1/5), `buch-d-beta-theta` (Kap. 2), `buch-d-vagus` (Kap. 3), `buch-d-atemkurve` (Kap. 3/9), `VORWORT-01` (Kap. 0). Noch offen:
 
 ### `buch-cover` · Foto-Cover · beides
 
@@ -1729,3 +1708,4 @@ Herkunft nachtragen (Quelle, Lizenz) oder durch ein eigenes Bild ersetzen. Bis d
 | `buch-d-5-schritte` | `buch/bilder/buch-d-5-schritte.svg` | eigene Grafik (Icons: Lucide, ISC) | Die 5 Schritte des Sock-Anchor-Protokolls als Zeitleiste mit Symbolen |
 | `buch-d-21-tage` | `buch/bilder/buch-d-21-tage.svg` | eigene Grafik (Icons: Lucide, ISC) | Raster mit 21 leeren Feldern in drei Wochen zum Abhaken |
 | `buch-d-stack-7` | `buch/bilder/buch-d-stack-7.svg` | eigene Grafik (Icons: Lucide, ISC) | Sieben Kreise mit Symbolen, je eines pro Protokoll des Stacks |
+| `VORWORT-01` | `assets/images/ki/VORWORT-01.webp` | eigene Grafik, keine Fremdrechte | Goldener Drehregler auf Mitternachtsblau, die Skala läuft von 10 bis 0, der Zeiger steht auf Null |
