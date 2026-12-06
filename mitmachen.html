@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<!-- KI-Entwurf (Claude, 06.12.2026): Leser-Werkzeug zum Buch „Reset on Demand“ (Ausgangswoche, 21-Tage-Raster, Vergleich). -->
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.title">Mitmachen: dein Protokoll-Logbuch · mindful7777</title>
+<meta name="description" data-i18n="meta.desc" content="Zum Buch „Reset on Demand“: Ausgangswoche, 21-Tage-Raster und Vergleich am Tag 21 – direkt im Browser ausfüllen. Deine Werte bleiben auf deinem Gerät.">
+<link rel="canonical" href="https://intelligentresponder-max.github.io/mindful7777/mitmachen.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mitmachen: dein Protokoll-Logbuch · mindful7777">
+<meta property="og:description" content="Ausgangswoche, 21-Tage-Raster und Vergleich am Tag 21 zum Buch „Reset on Demand“ – im Browser ausfüllen, nichts wird gesendet.">
+<meta property="og:image" content="https://intelligentresponder-max.github.io/mindful7777/assets/images/og-buch.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mitmachen: dein Protokoll-Logbuch · mindful7777">
+<meta name="twitter:description" content="Ausgangswoche, 21-Tage-Raster und Vergleich am Tag 21 zum Buch „Reset on Demand“ – im Browser ausfüllen, nichts wird gesendet.">
+<meta name="twitter:image:alt" content="Buchkarte: Titel „Reset on Demand“ mit Untertitel, rechts das Buchcover in Mitternachtsblau">
+<meta property="og:image:alt" content="Buchkarte: Titel „Reset on Demand“ mit Untertitel, rechts das Buchcover in Mitternachtsblau">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="mindful7777">
+<meta property="og:url" content="https://intelligentresponder-max.github.io/mindful7777/mitmachen.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.bar a.brand{color:inherit;text-decoration:none}
+.bar-nav{display:flex;gap:20px;margin-left:auto;margin-right:18px}
+.bar-nav a{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:inherit;text-decoration:none;opacity:.8;display:inline-block;padding:12px 0;margin:-12px 0}
+.bar-nav a:hover,.bar-nav a[aria-current]{opacity:1;color:var(--gold)}
+@media(max-width:520px){.bar-nav{gap:12px;margin-right:10px}.bar-nav a{font-size:.7rem}}
+.mm{max-width:960px;margin:0 auto;padding:0 clamp(16px,4vw,32px) 48px}
+.mm section{margin-top:44px}
+.note{font-size:.92rem;color:var(--ink-soft);border-left:3px solid var(--gold);padding:8px 14px;background:rgba(212,165,116,.08);border-radius:0 8px 8px 0}
+.tbl-wrap{overflow-x:auto;margin-top:14px;-webkit-overflow-scrolling:touch}
+table.log{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;background:#fff}
+table.log th,table.log td{border:1px solid #e3d9c8;padding:6px 8px;text-align:left;vertical-align:middle}
+table.log th{background:#efe7d9;font-weight:600;font-size:.82rem}
+table.log input{width:100%;min-width:3.5em;border:1px solid #d9cdb8;border-radius:6px;padding:8px 6px;font:inherit;background:#fffdf8;min-height:40px}
+table.log input[type=text]{min-width:9em}
+table.log tfoot td{font-weight:700;background:#f7f0e3}
+.grid21{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+.day{border:1px solid #e3d9c8;border-radius:10px;padding:10px;background:#fff}
+.day.done{border-color:var(--gold);background:#fbf5ea}
+.day .h{display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:.78rem;letter-spacing:.06em}
+.day label.chk{display:flex;align-items:center;gap:6px;min-height:44px;cursor:pointer}
+.day input[type=checkbox]{width:22px;height:22px;accent-color:#8a5d2c}
+.day .f{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:4px}
+.day .f label{font-size:.68rem;color:var(--ink-soft);display:flex;flex-direction:column;gap:2px}
+.day .f input{border:1px solid #d9cdb8;border-radius:6px;padding:7px 4px;font:inherit;font-size:.9rem;width:100%;min-height:38px;background:#fffdf8}
+.wk{grid-column:1/-1;font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep);margin-top:8px}
+.bar-p{height:10px;border-radius:99px;background:#eee4d3;overflow:hidden;margin-top:10px}
+.bar-p span{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btns button{font:inherit;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.btns button.warn{border-color:#a33;color:#a33}
+.btns button:hover{background:var(--gold);border-color:var(--gold)}
+#saved{font-size:.82rem;color:var(--ink-soft);min-height:1.2em}
+.cta-box{margin-top:48px;border:1px solid var(--gold);border-radius:14px;padding:20px;background:#fbf5ea}
+@media print{.bar,.btns,.cta-box,.watermark-spiral,.site-footer{display:none!important}table.log{min-width:0}}
+</style>
+<style id="m7-icon-css">.m7-icon{display:inline-block;width:1em;height:1em;vertical-align:-.125em;margin-right:.4em;flex:none;stroke:var(--m7-icon,#D4A574);fill:none;overflow:visible}:where(img[width][height]){height:auto}</style>
+</head>
+<body>
+<div class="watermark-spiral" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50,50 m0,-4 a4,4 0 1,1 -4,4 a8,8 0 1,1 8,8 a12,12 0 1,1 -12,-12 a16,16 0 1,1 16,16 a20,20 0 1,1 -20,-20" fill="none" stroke="#D4A574" stroke-width="2"/></svg></div>
+
+<div class="bar">
+  <a class="brand" href="index.html">mindful<b>7777</b></a>
+  <nav class="bar-nav">
+    <a href="00-blog-index.html">Blog</a>
+    <a href="buch.html" data-i18n="nav.book">Buch</a>
+    <a href="mitmachen.html" aria-current="page" data-i18n="nav.do">Mitmachen</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Sprache / Language">
+    <button aria-label="Deutsch" lang="de" data-lang="de" aria-pressed="true">DE</button>
+    <button aria-label="English" lang="en" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</div>
+
+<main class="mm">
+<header class="hero" style="padding-left:0;padding-right:0">
+  <h1 class="serif"><svg class="m7-icon" data-icon="book-open" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span data-i18n="h1">Mitmachen: dein Protokoll-Logbuch</span></h1>
+  <p class="sub" data-i18n="lead">Die Tabellen aus dem Buch „Reset on Demand“ zum Ausfüllen: Ausgangswoche, 21 Tage Konditionierung und dein Vergleich am Tag 21. Die Durchschnitte rechnet die Seite für dich aus.</p>
+  <p class="note" data-i18n="privacy">Deine Werte bleiben nur in diesem Browser auf diesem Gerät. Nichts wird gesendet oder gespeichert, was andere sehen könnten. Sichere sie ab und zu als Datei.</p>
+</header>
+
+<section id="ausgang" aria-labelledby="h-ausgang">
+  <h2 id="h-ausgang"><svg class="m7-icon" data-icon="ruler" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg><span data-i18n="s1.h">Ausgangswoche: deine 7 Tage vor dem Start</span></h2>
+  <p data-i18n="s1.p">Eine Woche messen, ohne Protokoll (Kapitel 4). Morgens im Liegen Ruhepuls und, falls du ein Gerät hast, HRV. Abends deine Anspannung von 1 bis 10. Einmal täglich den 60-Sekunden-Test: Puls vor und nach einer Minute 4-6-Atmung.</p>
+  <div class="tbl-wrap"><table class="log" id="tBase">
+    <thead><tr><th data-i18n="c.day">Tag</th><th data-i18n="c.rhr">Ruhepuls</th><th data-i18n="c.hrv">HRV (ms)</th><th data-i18n="c.tens">Anspannung 1–10</th><th data-i18n="c.pre">Test: Puls vor</th><th data-i18n="c.post">Test: Puls nach</th><th data-i18n="c.note">Notiz</th></tr></thead>
+    <tbody></tbody>
+    <tfoot><tr><td>Ø</td><td id="b-rhr">–</td><td id="b-hrv">–</td><td id="b-tens">–</td><td id="b-pre">–</td><td id="b-post">–</td><td></td></tr></tfoot>
+  </table></div>
+</section>
+
+<section id="tage21" aria-labelledby="h-21">
+  <h2 id="h-21"><svg class="m7-icon" data-icon="calendar-check" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/></svg><span data-i18n="s2.h">21 Tage: ein Feld pro Durchgang</span></h2>
+  <p data-i18n="s2.p">Hak jeden Tag ab, an dem du das Sock-Anchor-Protokoll gemacht hast (Kapitel 6 und 7). Trag deine Anspannung vor und nach dem Protokoll ein, wenn du magst auch den Ruhepuls vom Morgen. Ausgelassene Tage hängst du hinten an.</p>
+  <p id="prog" aria-live="polite"></p>
+  <div class="bar-p" aria-hidden="true"><span id="progBar"></span></div>
+  <div class="grid21" id="grid21"></div>
+</section>
+
+<section id="vergleich" aria-labelledby="h-vgl">
+  <h2 id="h-vgl"><svg class="m7-icon" data-icon="chart-line" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg><span data-i18n="s3.h">Tag 21: dein Vergleich</span></h2>
+  <p data-i18n="s3.p">Ausgangswoche gegen Woche 3. Entscheidend ist nicht eine einzelne Zahl, sondern die Richtung.</p>
+  <div class="tbl-wrap"><table class="log" id="tCmp" style="min-width:480px">
+    <thead><tr><th data-i18n="v.k">Messwert</th><th data-i18n="v.a">Ausgangswoche</th><th data-i18n="v.w1">Woche 1</th><th data-i18n="v.w3">Woche 3</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="note" data-i18n="s3.n">Kleine Unterschiede sind normal. Schlaf, Alkohol und Stress verändern die Werte von Tag zu Tag. Schreib dein Ergebnis in drei Sätzen auf – es ist die Grundlage für deine Kalibrierung (Kapitel 8).</p>
+</section>
+
+<section id="sichern" aria-labelledby="h-save">
+  <h2 id="h-save"><svg class="m7-icon" data-icon="hard-drive-download" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18h.01"/><path d="M12 2v8"/><path d="m15 7-3 3-3-3"/><path d="M6 18h.01"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg><span data-i18n="s4.h">Daten sichern, drucken oder löschen</span></h2>
+  <div class="btns">
+    <button type="button" id="bCsv" data-i18n="b.csv">Als Tabelle sichern (CSV)</button>
+    <button type="button" id="bPrint" data-i18n="b.print">Drucken</button>
+    <button type="button" id="bDel" class="warn" data-i18n="b.del">Alle Werte löschen</button>
+  </div>
+  <p id="saved" aria-live="polite"></p>
+</section>
+
+<section id="hinweis" aria-labelledby="h-disc">
+  <h2 id="h-disc"><svg class="m7-icon" data-icon="shield-alert" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span data-i18n="s5.h">Wichtiger Hinweis</span></h2>
+  <p data-i18n="disc">Dieses Logbuch dient dem Training von Ruhe im Alltag. Es ersetzt keine ärztliche, psychologische oder psychotherapeutische Diagnose oder Behandlung. Auffällige Werte – etwa ein dauerhaft ungewöhnlich hoher Ruhepuls oder Herzstolpern – gehören zu einer Ärztin oder einem Arzt. Bei akuten psychischen Beschwerden: Telefonseelsorge 0800 111 0 111 (Deutschland), 142 (Österreich), Dargebotene Hand 143 (Schweiz); kostenlos, rund um die Uhr.</p>
+</section>
+
+<aside class="cta-box">
+  <h2 style="margin-top:0"><svg class="m7-icon" data-icon="book-open" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg><span data-i18n="cta.h">Was hinter jedem Feld steckt</span></h2>
+  <p data-i18n="cta.p">Warum Ausatmen beruhigt, wie ein Anker entsteht und wie du deine Zahlen liest, steht im Buch „Reset on Demand“. Leserinnen und Leser bekommen den VIP-Bereich mit Atem-Timer kostenlos dazu.</p>
+  <a class="cta-btn" href="buch.html" data-buch-cta data-i18n="cta.b">Zum Buch</a>
+</aside>
+</main>
+
+<footer class="site-footer">
+  <a href="index.html" data-i18n="f.home">Startseite</a> ·
+  <a href="buch.html" data-i18n="nav.book">Buch</a> ·
+  <a href="impressum.html" id="imp" data-i18n="f.imp">Impressum</a> ·
+  <a href="datenschutz.html" id="ds" data-i18n="f.ds">Datenschutz</a>
+  <p style="margin-top:10px">WHY NOT? BE THE CHANGE.</p>
+</footer>
+
+<script src="assets/buch-config.js"></script>
+<script src="assets/buch-cta.js" data-box="off"></script>
+<script>
+const i18n={en:{
+ "meta.title":"Join in: your protocol log · mindful7777",
+ "meta.desc":"For the book “Reset on Demand”: baseline week, 21-day grid and your day-21 comparison – fill them in right in your browser. Your values stay on your device.",
+ "nav.book":"Book","nav.do":"Join in",
+ "h1":"Join in: your protocol log",
+ "lead":"The tables from the book “Reset on Demand” to fill in: baseline week, 21 days of conditioning and your comparison on day 21. The page works out the averages for you.",
+ "privacy":"Your values stay only in this browser on this device. Nothing is sent or stored where others could see it. Save them as a file now and then.",
+ "s1.h":"Baseline week: your 7 days before you start",
+ "s1.p":"Measure for one week without the protocol (chapter 4). In the morning, lying down: resting heart rate and, if you have a device, HRV. In the evening: your tension from 1 to 10. Once a day the 60-second test: pulse before and after one minute of 4-6 breathing.",
+ "c.day":"Day","c.rhr":"Resting HR","c.hrv":"HRV (ms)","c.tens":"Tension 1–10","c.pre":"Test: pulse before","c.post":"Test: pulse after","c.note":"Note",
+ "s2.h":"21 days: one box per session",
+ "s2.p":"Tick every day you did the Sock Anchor protocol (chapters 6 and 7). Note your tension before and after, and your morning resting heart rate if you like. Add skipped days at the end.",
+ "s3.h":"Day 21: your comparison",
+ "s3.p":"Baseline week against week 3. What counts is not a single number but the direction.",
+ "v.k":"Measure","v.a":"Baseline week","v.w1":"Week 1","v.w3":"Week 3",
+ "s3.n":"Small differences are normal. Sleep, alcohol and stress change the values from day to day. Write your result down in three sentences – it is the basis for your calibration (chapter 8).",
+ "s4.h":"Save, print or delete your data",
+ "b.csv":"Save as table (CSV)","b.print":"Print","b.del":"Delete all values",
+ "s5.h":"Important note",
+ "disc":"This log is for training calm in everyday life. It does not replace medical, psychological or psychotherapeutic diagnosis or treatment. Unusual values – such as a resting heart rate that stays unusually high, or palpitations – belong with a doctor. In an acute mental health crisis, contact your local emergency or crisis line.",
+ "cta.h":"What is behind each field",
+ "cta.p":"Why breathing out calms you, how an anchor forms and how to read your numbers is explained in the book “Reset on Demand”. Readers get the VIP area with a breathing timer for free.",
+ "cta.b":"To the book",
+ "f.home":"Home","f.imp":"Legal notice","f.ds":"Privacy"
+}};
+const T={de:{done:"erledigt",pre:"vor",post:"nach",rhr:"Puls",week:"Woche",of:"von 21 Durchgängen",saved:"Gespeichert in diesem Browser.",nosave:"Speichern im Browser ist hier nicht möglich – sichere deine Werte als CSV.",confirm:"Wirklich alles löschen? Zum Bestätigen noch einmal klicken.",deleted:"Alle Werte gelöscht.",
+ r1:"Ruhepuls morgens (Ø)",r2:"Anspannung vor dem Protokoll (Ø)",r3:"Anspannung nach dem Protokoll (Ø)",r4:"Wirkung pro Durchgang (vor − nach)",r5:"Anspannung abends (Ø)",day:"Tag"},
+ en:{done:"done",pre:"before",post:"after",rhr:"HR",week:"Week",of:"of 21 sessions",saved:"Saved in this browser.",nosave:"Saving in the browser is not possible here – save your values as CSV.",confirm:"Really delete everything? Click again to confirm.",deleted:"All values deleted.",
+ r1:"Morning resting HR (avg)",r2:"Tension before the protocol (avg)",r3:"Tension after the protocol (avg)",r4:"Effect per session (before − after)",r5:"Evening tension (avg)",day:"Day"}};
+const KEY='m7_mitmachen_v1';
+let lang='de',data={base:[],days:[]},canStore=true;
+for(let i=0;i<7;i++)data.base.push({rhr:'',hrv:'',tens:'',pre:'',post:'',note:''});
+for(let i=0;i<21;i++)data.days.push({done:false,pre:'',post:'',rhr:''});
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.base&&s.days){data=s;}}catch(e){canStore=false;}
+const t=k=>T[lang][k];
+const num=v=>{const n=parseFloat(String(v).replace(',','.'));return isFinite(n)?n:null;};
+const avg=a=>{const v=a.map(num).filter(x=>x!==null);return v.length?v.reduce((x,y)=>x+y,0)/v.length:null;};
+const fmt=x=>x===null?'–':(Math.round(x*10)/10).toLocaleString(lang==='de'?'de-DE':'en-GB');
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data));msg(t('saved'));}catch(e){msg(t('nosave'));}}
+let msgTimer;function msg(s){const el=document.getElementById('saved');el.textContent=s;clearTimeout(msgTimer);msgTimer=setTimeout(()=>el.textContent='',2500);}
+function inp(type,val,label,attrs){return `<input type="${type}" ${type==='number'?'inputmode="decimal" step="any"':''} value="${String(val).replace(/"/g,'&quot;')}" aria-label="${label}" ${attrs||''}>`;}
+function renderBase(){
+ const tb=document.querySelector('#tBase tbody');const h=[...document.querySelectorAll('#tBase thead th')].map(x=>x.textContent);
+ tb.innerHTML=data.base.map((r,i)=>`<tr><td>${i+1}</td>${['rhr','hrv','tens','pre','post'].map((k,j)=>`<td>${inp('number',r[k],h[j+1]+', '+t('day')+' '+(i+1),`data-b="${i}" data-k="${k}" ${k==='tens'?'min="1" max="10"':'min="0"'}`)}</td>`).join('')}<td>${inp('text',r.note,h[6]+', '+t('day')+' '+(i+1),`data-b="${i}" data-k="note"`)}</td></tr>`).join('');
+ calc();
+}
+function renderDays(){
+ const g=document.getElementById('grid21');let out='';
+ data.days.forEach((d,i)=>{
+  if(i%7===0)out+=`<div class="wk">${t('week')} ${i/7+1}</div>`;
+  out+=`<div class="day${d.done?' done':''}" id="d${i}"><div class="h"><span>${t('day')} ${i+1}</span><label class="chk"><input type="checkbox" data-d="${i}" data-k="done" ${d.done?'checked':''}><span>${t('done')}</span></label></div>
+  <div class="f"><label>${t('pre')}${inp('number',d.pre,t('day')+' '+(i+1)+', '+t('pre'),`data-d="${i}" data-k="pre" min="1" max="10"`)}</label><label>${t('post')}${inp('number',d.post,t('day')+' '+(i+1)+', '+t('post'),`data-d="${i}" data-k="post" min="1" max="10"`)}</label><label>${t('rhr')}${inp('number',d.rhr,t('day')+' '+(i+1)+', '+t('rhr'),`data-d="${i}" data-k="rhr" min="0"`)}</label></div></div>`;
+ });
+ g.innerHTML=out;calc();
+}
+function calc(){
+ const B=data.base;
+ [['rhr','b-rhr'],['hrv','b-hrv'],['tens','b-tens'],['pre','b-pre'],['post','b-post']].forEach(([k,id])=>document.getElementById(id).textContent=fmt(avg(B.map(r=>r[k]))));
+ const n=data.days.filter(d=>d.done).length;
+ document.getElementById('prog').textContent=n+' '+t('of');
+ document.getElementById('progBar').style.width=(n/21*100)+'%';
+ const wk=w=>data.days.slice(w*7,w*7+7);
+ const eff=w=>avg(wk(w).filter(d=>num(d.pre)!==null&&num(d.post)!==null).map(d=>num(d.pre)-num(d.post)));
+ const rows=[
+  [t('r1'),avg(B.map(r=>r.rhr)),avg(wk(0).map(d=>d.rhr)),avg(wk(2).map(d=>d.rhr))],
+  [t('r5')+' / '+t('r2'),avg(B.map(r=>r.tens)),avg(wk(0).map(d=>d.pre)),avg(wk(2).map(d=>d.pre))],
+  [t('r3'),null,avg(wk(0).map(d=>d.post)),avg(wk(2).map(d=>d.post))],
+  [t('r4'),null,eff(0),eff(2)]];
+ document.querySelector('#tCmp tbody').innerHTML=rows.map(r=>`<tr><th scope="row" style="background:#fff;font-weight:500">${r[0]}</th><td>${fmt(r[1])}</td><td>${fmt(r[2])}</td><td>${fmt(r[3])}</td></tr>`).join('');
+}
+document.addEventListener('input',e=>{
+ const el=e.target;if(!el.dataset.k)return;
+ if(el.dataset.b!==undefined)data.base[+el.dataset.b][el.dataset.k]=el.value;
+ if(el.dataset.d!==undefined){const d=data.days[+el.dataset.d];d[el.dataset.k]=el.type==='checkbox'?el.checked:el.value;if(el.type==='checkbox')document.getElementById('d'+el.dataset.d).classList.toggle('done',el.checked);}
+ calc();save();
+});
+document.getElementById('bPrint').onclick=()=>window.print();
+document.getElementById('bCsv').onclick=()=>{
+ const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const L=[];
+ L.push(['Ausgangswoche','Tag','Ruhepuls','HRV','Anspannung','Test vor','Test nach','Notiz'].map(q).join(';'));
+ data.base.forEach((r,i)=>L.push(['',i+1,r.rhr,r.hrv,r.tens,r.pre,r.post,r.note].map(q).join(';')));
+ L.push('');L.push(['21 Tage','Tag','erledigt','vor','nach','Ruhepuls'].map(q).join(';'));
+ data.days.forEach((d,i)=>L.push(['',i+1,d.done?'ja':'',d.pre,d.post,d.rhr].map(q).join(';')));
+ const blob=new Blob(['﻿'+L.join('\r\n')],{type:'text/csv;charset=utf-8'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='reset-on-demand-logbuch.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+let delArmed=false;
+document.getElementById('bDel').onclick=()=>{
+ if(!delArmed){delArmed=true;msg(t('confirm'));setTimeout(()=>delArmed=false,4000);return;}
+ delArmed=false;data.base=data.base.map(()=>({rhr:'',hrv:'',tens:'',pre:'',post:'',note:''}));data.days=data.days.map(()=>({done:false,pre:'',post:'',rhr:''}));
+ try{localStorage.removeItem(KEY);}catch(e){}renderBase();renderDays();msg(t('deleted'));
+};
+const nodes=[...document.querySelectorAll('[data-i18n]')];const defaults={};
+nodes.forEach(n=>{defaults[n.dataset.i18n]=n.tagName==='META'?n.content:n.innerHTML;});
+function setLang(l){
+ if(l!=='de'&&!i18n[l])l='de';lang=l;const d=i18n[l]||{};
+ nodes.forEach(n=>{const k=n.dataset.i18n,v=d[k]??defaults[k];if(n.tagName==='META')n.content=v;else n.innerHTML=v;});
+ document.documentElement.lang=l;
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false'));
+ document.getElementById('imp').href=l==='de'?'impressum.html':'impressum-en.html';
+ document.getElementById('ds').href=l==='de'?'datenschutz.html':'datenschutz-en.html';
+ try{localStorage.setItem('m7_lang',l);}catch(e){}
+ renderBase();renderDays();
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+let start='de';try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('m7_lang')||'de';}catch(e){}
+setLang(start);
+</script>
+</body>
+</html>

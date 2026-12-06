@@ -67,6 +67,8 @@
    "de": "Disclaimer / Sicherheit",
    "en": "Disclaimer / safety",
    "stichworte": [
+    "wichtiger hinweis",
+    "important note",
     "wichtig vorab",
     "sicherheit",
     "safety",
@@ -147,6 +149,8 @@
    "de": "Buch",
    "en": "Book",
    "stichworte": [
+    "hinter jedem feld",
+    "behind each field",
     "buch",
     "\\bbook\\b(?! a )",
     "mindful7777-protokoll",
@@ -227,6 +231,16 @@
     "extraktor",
     "builder",
     "pdf"
+   ]
+  },
+  "daten": {
+   "icon": "hard-drive-download",
+   "de": "Daten sichern / Export",
+   "en": "Save data / export",
+   "stichworte": [
+    "daten sichern",
+    "save, print",
+    "save your data"
    ]
   },
   "audio": {
@@ -313,6 +327,8 @@
    "de": "Verlauf / Ergebnis",
    "en": "Progress / results",
    "stichworte": [
+    "dein vergleich",
+    "your comparison",
     "zahlen",
     "verlauf",
     "ergebnis",
@@ -331,6 +347,8 @@
    "de": "Messen / Messpunkt",
    "en": "Measuring",
    "stichworte": [
+    "ausgangswoche",
+    "baseline week",
     "messung",
     "messen",
     "messpunkt",
@@ -395,6 +413,8 @@
    "de": "21-Tage-Plan / Notizen",
    "en": "21-day plan / notes",
    "stichworte": [
+    "protokoll-logbuch",
+    "protocol log",
     "21",
     "konditionierungsphase",
     "conditioning phase",
@@ -816,6 +836,8 @@
    "de": "Tagesplan",
    "en": "Day plan",
    "stichworte": [
+    "ein feld pro durchgang",
+    "one box per session",
     "heute",
     "today"
    ]

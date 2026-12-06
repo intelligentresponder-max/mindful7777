@@ -11,7 +11,7 @@ _Automatisch erzeugt von `scripts/bild_slots.py` – Änderungen dort vornehmen,
 | Davon im eBook (`sock-anchor-ebook.html`) | 5 (vorher 0) |
 | Verschiedene neue Motive | 60 |
 | Bilder gesamt, wenn alle Slots gefüllt sind | 154 (**+157 %**) |
-| Geprüfte Seiten | 90 |
+| Geprüfte Seiten | 91 |
 
 ## So kommt ein Bild online
 
