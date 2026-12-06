@@ -5,7 +5,7 @@
 
 <!-- bild: schlaf-ritual -->
 
-Erholung ist kein Zustand, der sich von selbst einstellt, wenn die Arbeit vorbei ist. Sie ist eine Fähigkeit. Die beiden Protokolle in diesem Kapitel trainieren sie von zwei Seiten: über den Körper tagsüber und über den Anker in der Nacht.
+Erholung ist kein Zustand, der sich von selbst einstellt, wenn die Arbeit vorbei ist. Sie ist eine Fähigkeit. Die beiden Protokolle in diesem Kapitel trainieren sie von zwei Seiten. Tagsüber über den Körper. Nachts über den Anker.
 
 <!-- icon: dumbbell -->
 ## Protokoll 5: Bewegungs-Reset
@@ -15,7 +15,7 @@ Erholung ist kein Zustand, der sich von selbst einstellt, wenn die Arbeit vorbei
 **Ablauf:** Aufstehen. 20 Kniebeugen oder zügiges Gehen. Danach fünf tiefe Atemzüge nach dem Atem-Protokoll (4-6).
 **Messung:** Schritte oder Minuten Bewegung; Anspannung 1–10 vorher und nachher.
 
-**Warum es wirkt:** Gedankenkreisen ist oft ein Zeichen, dass der Körper aktiviert ist, aber keine Verwendung für diese Aktivierung hat. Bewegung gibt ihm eine. Danach fällt der Wechsel in die Ruhe leichter. Das Prinzip heißt in diesem Buch: **Körper vor Kopf.**
+**Warum es wirkt:** Gedankenkreisen zeigt oft: Der Körper ist aktiviert. Aber er hat keine Verwendung dafür. Bewegung gibt ihm eine. Danach fällt der Wechsel in die Ruhe leichter. Das Prinzip heißt in diesem Buch: **Körper vor Kopf.**
 
 **Doppelt wirksam:** Ein Spaziergang im Freien zählt doppelt. Tageslicht hilft deinem inneren Rhythmus, abends müde und morgens wach zu werden.
 
@@ -42,7 +42,7 @@ Der Schlaf-Anker ist dein Sock-Anchor, übertragen auf das Einschlafen.
 ## Wenn du nicht einschlafen kannst
 
 - **Nicht kämpfen.** Wer versucht einzuschlafen, bleibt wach. Das Ziel des Schlaf-Ankers ist Ruhe, nicht Schlaf. Schlaf kommt dann oft von selbst.
-- **Nach etwa 20 Minuten aufstehen.** Wenn du lange wach liegst, steh kurz auf, geh in einen anderen Raum mit gedämpftem Licht, lies ein paar Seiten auf Papier und geh zurück, wenn du müde wirst. So bleibt das Bett mit Schlaf verknüpft statt mit Wachliegen.
+- **Nach etwa 20 Minuten aufstehen.** Liegst du lange wach? Steh kurz auf. Geh in einen Raum mit gedämpftem Licht. Lies ein paar Seiten auf Papier. Geh zurück, wenn du müde wirst. So bleibt das Bett mit Schlaf verknüpft statt mit Wachliegen.
 - **Gleiche Zeiten.** Ungefähr gleiche Aufsteh- und Zubettgehzeiten, auch am Wochenende, unterstützen den Anker.
 
 Anhaltende Schlafprobleme über mehrere Wochen gehören zu einer Ärztin oder einem Arzt. Der Schlaf-Anker ist ein Training, keine Behandlung.
@@ -78,12 +78,12 @@ Diese Routine ist selbst ein Anker. Nach einigen Wochen beginnt dein Körper sch
 <!-- icon: timer -->
 ## Kurze Pause am Tag
 
-Auch tagsüber kann ein kurzer Reset helfen, etwa im Mittagstief. Wenn du die Möglichkeit hast, ist eine kurze Pause von 10 bis 20 Minuten im Liegen oder Sitzen eine gute Gelegenheit für dein Protokoll: drei Runden 4-6-Atmung, Anker, dann einfach ruhen. Stell dir einen Wecker. Längere Pausen am Nachmittag können bei manchen Menschen den Nachtschlaf stören. Probier aus, was bei dir passt, und notiere es in der Kalibrierung.
+Auch tagsüber kann ein kurzer Reset helfen, etwa im Mittagstief. Hast du die Möglichkeit, mach eine kurze Pause von 10 bis 20 Minuten. Im Liegen oder Sitzen. Ideal für dein Protokoll: drei Runden 4-6-Atmung, Anker, dann ruhen. Stell dir einen Wecker. Längere Pausen am Nachmittag können bei manchen Menschen den Nachtschlaf stören. Probier aus, was bei dir passt, und notiere es in der Kalibrierung.
 
 <!-- icon: dumbbell -->
 ## Erholung nach Belastung
 
-Nach einem harten Training, einem langen Flug oder einem besonders anstrengenden Tag ist dein System stärker aktiviert als sonst. Hier lohnt es sich, das Protokoll bewusst zu verlängern: fünf statt drei Runden Atmung, eine Minute statt dreißig Sekunden im Theta-Moment. Der Anker bleibt gleich. So nutzt du ihn genau dann, wenn du ihn am meisten brauchst, und stärkst die Kopplung zugleich.
+Nach hartem Training, einem langen Flug oder einem anstrengenden Tag ist dein System stärker aktiviert als sonst. Dann lohnt es sich, das Protokoll zu verlängern. Fünf statt drei Runden Atmung. Eine Minute statt dreißig Sekunden im Theta-Moment. Der Anker bleibt gleich. So nutzt du ihn genau dann, wenn du ihn am meisten brauchst, und stärkst die Kopplung zugleich.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute

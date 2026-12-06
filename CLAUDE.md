@@ -53,6 +53,7 @@ docs/uebersetzung-pruefliste.md) — Regeln: docs/mehrsprachigkeit.md
 | Kit | Formular-ID in assets/buch-config.js | Leser-Bonus: Double-Opt-in → Mail mit VIP-Passwort |
 | Throne | throne.com/mindful7777 | Wishlist / Support |
 | Discord | FFM-777 Server | Community |
+| Stripe + Cal.com | Konto „mindful7777“ (Stripe); Buchungslink in `assets/buch-config.js` → `buchung.fernsitzung` | Fernsitzungen online buchen und bezahlen (06.12.2026). Knopf „Fernsitzung buchen“ (`assets/termin-link.js`, `data-termin`) bleibt unsichtbar, bis der Link gesetzt ist. Preise nur auf der Buchungsseite, nicht auf mindful7777. Vor dem Freischalten: Datenschutz um Stripe/Cal.com ergänzen, Widerrufsbelehrung + Storno-Regel auf der Buchungsseite. Studio-Termine laufen über die Studio-Website. |
 | Telegram | Bot (Cloudflare Worker), Code: tools/telegram-bot/ | /start-Menü mit Links, DE/EN/FR/RU, speichert nichts |
 | Studio Stillpunkt | eigene Website (Repo `studio-stillpunkt`, privat, Adresse folgt) | Massage + Hypnose vor Ort in Frankfurt. Querverlinkung erwünscht (05.12.2026): Studio verlinkt Buch/Blog/Fernsitzungen; mindful7777 zeigt „Lieber vor Ort in Frankfurt?“ auf den Fernsitzungs-Seiten, sobald `studio.url` in `assets/buch-config.js` gesetzt ist (`assets/studio-link.js`). Keine Studio-Preise auf mindful7777. |
 
@@ -236,6 +237,7 @@ if (!sessionStorage.getItem('vip-access')) {
 - Platzierung: `scripts/bild_slots.py` (PLATZ); Angaben je Bild: `assets/bilder.json`. Das Script schreibt
   `docs/bild-prompts.md` und die Bild-Einträge in `sitemap.xml` (nicht von Hand ändern).
 - Prompts + kostenlose Stock-Suche für Web und Buch: `python3 scripts/bild_prompts.py` → `docs/bild-auftrag.md`.
+- Linien-Illustrationen statt KI-Fotos (einheitlicher Stil, Lucide-Icons): `python3 scripts/illustrationen.py` (Buch-PNG + Web-WebP, setzt bilder.json auf fertig; braucht rsvg-convert).
 - Diagramme als SVG aus Code: `python3 scripts/diagramme.py` + `node scripts/buch-export.mjs`
   (Buch: `buch/bilder/`, Icons fürs Buch/Kindle: `buch/icons/`).
 - Bild fertig: `assets/images/ki/ID.webp` (1600 px) + `ID-800.webp` ablegen, ID in `assets/bild-slots.js` bei
@@ -251,6 +253,12 @@ if (!sessionStorage.getItem('vip-access')) {
 - Ersetzte Fassungen kommen nach `archiv/` (z. B. `archiv/buch/`), nicht löschen.
 - Fremdtexte nie 1:1 übernehmen, auch nicht übersetzt: nur Technik in eigenen Worten (Beispiel: Prolog
   „Scheibenwischer“ → ersetzt durch „Der Lautstärkeregler“, alte Fassung in `archiv/buch/`).
+
+## Marketing (seit 06.12.2026)
+- Ordner `marketing/`: Kernbotschaften, Kanäle, Flyer/Karten, Social-Posts, Launch-Plan, E-Mail-Vorlagen. Kurze Sätze (≤ 15 Wörter).
+- Alle Kurzlinks und QR-Codes: `marketing/qr-register.json` → `python3 scripts/qr_codes.py` (SVG, PNG, Druckkarte, bilder.json).
+- Feste Kurzlinks für Druck: `/bonus/`, `/termin/` (Fernsitzung), `/start/` (Startseite). Adressen nie ändern, nur das Ziel.
+- Design-System (Farben, Schrift, Logo, QR, Bildstil): Artifact „mindful7777 Design System“.
 
 ## Skills (Claude Code, im Repo)
 - `.claude/skills/hypnose-script-buch/` – Skripte und Buchkapitel (Sicherheits- und Markenregeln, Format)

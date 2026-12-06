@@ -5,7 +5,7 @@
 
 <!-- bild: buch-k12 -->
 
-Ein Anker, der nur auf dem Sofa funktioniert, ist ein guter Anfang. Ein Anker, der dich vor dem Start, im Meeting und nach einem langen Tag zuverlässig zurückholt, ist ein Werkzeug fürs Leben. Dieses letzte Kapitel zeigt dir, wie du dein Protokoll in drei Bereiche überträgst.
+Ein Anker, der nur auf dem Sofa funktioniert, ist ein guter Anfang. Ein Anker, der dich zuverlässig zurückholt, ist ein Werkzeug fürs Leben. Vor dem Start. Im Meeting. Nach einem langen Tag. Dieses letzte Kapitel zeigt dir, wie du dein Protokoll in drei Bereiche überträgst.
 
 <!-- icon: dumbbell -->
 ## Im Sport
@@ -48,11 +48,11 @@ Was du in diesem Buch aufgebaut hast, ist kein Programm mit Enddatum. Es ist ein
 <!-- icon: circle-arrow-right -->
 ## Dein nächster Schritt
 
-Du hast in diesem Buch gelernt, warum Ruhe trainierbar ist (Teil I), wie du deinen Anker aufbaust (Teil II), wie du ihn zu einem Stack erweiterst (Teil III) und wie du ihn im Leben anwendest (Teil IV).
+Du hast in diesem Buch vier Dinge gelernt. Warum Ruhe trainierbar ist (Teil I). Wie du deinen Anker aufbaust (Teil II). Wie du ihn zum Stack erweiterst (Teil III). Und wie du ihn im Leben anwendest (Teil IV).
 
 Was jetzt zählt, ist nicht das nächste Buch, sondern der nächste Abend. Setz dich hin. Atme 4-6. Setz deinen Anker. Bleib einen Moment. Und morgen wieder.
 
-Im kostenlosen VIP-Bereich zum Buch findest du Werkzeuge, die dich dabei begleiten: einen Atem-Timer, den Stack zum Nachlesen und neue Protokolle. Den Zugang findest du über den QR-Code im Anhang.
+Im kostenlosen VIP-Bereich zum Buch warten Werkzeuge auf dich: ein Atem-Timer, der Stack zum Nachlesen und neue Protokolle. Den Zugang findest du über den QR-Code im Anhang.
 
 **WHY NOT? BE THE CHANGE.**
 
@@ -61,11 +61,11 @@ Im kostenlosen VIP-Bereich zum Buch findest du Werkzeuge, die dich dabei begleit
 
 _Fiktive Beispiele zur Veranschaulichung._
 
-**Jonas, Führungskraft.** Sein Problem ist der Abend: Nach zehn Stunden Meetings läuft der Kopf weiter. Er nutzt das Sock-Anchor-Protokoll direkt nach dem Heimkommen und vor wichtigen Gesprächen seinen Unterwegs-Anker, Daumen und Zeigefinger. Nach zwei Monaten sagt er: Der Feierabend beginnt jetzt, wenn ich ihn beginne, nicht wenn der Kopf irgendwann aufgibt.
+**Jonas, Führungskraft.** Sein Problem ist der Abend: Nach zehn Stunden Meetings läuft der Kopf weiter. Er nutzt das Sock-Anchor-Protokoll direkt nach dem Heimkommen und vor wichtigen Gesprächen seinen Unterwegs-Anker, Daumen und Zeigefinger. Nach zwei Monaten sagt er: Der Feierabend beginnt, wenn ich ihn beginne. Nicht, wenn der Kopf irgendwann aufgibt.
 
 **Aylin, Läuferin.** Sie trainiert für einen Halbmarathon und ist am Start oft zu nervös. Sie baut einen Fokus-Anker auf: zwei Runden 4-6-Atmung, dann einmal die Schnürsenkel nachziehen, langsam. Nach dem Training macht sie den Recovery-Anker mit der Socke. Am Wettkampftag nutzt sie den Fokus-Anker in der Startaufstellung.
 
-**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Derselbe Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens, gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
+**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Derselbe Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens. Das gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
 
 <!-- icon: calendar-check -->
 ## Dein 90-Tage-Plan
@@ -81,7 +81,7 @@ Wenn du alles aus diesem Buch zusammennimmst, ergibt sich ein Plan für etwa dre
 | ab Woche 6 | Anker in einen Alltags- oder Sportmoment übertragen | 12 |
 | Woche 12 | Bilanz: Ausgangswert gegen heute | 4, 8 |
 
-Am Ende der zwölf Wochen hast du einen Anker, einen Stack, der zu dir passt, und vier Messreihen, die dir zeigen, was sich verändert hat. Vor allem aber hast du eine Fähigkeit, die dir niemand mehr nehmen kann.
+Nach zwölf Wochen hast du drei Dinge. Einen Anker. Einen Stack, der zu dir passt. Und vier Messreihen, die zeigen, was sich verändert hat. Vor allem aber hast du eine Fähigkeit, die dir niemand mehr nehmen kann.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute

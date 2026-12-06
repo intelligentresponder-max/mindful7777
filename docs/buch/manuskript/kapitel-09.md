@@ -5,7 +5,7 @@
 
 <!-- bild: blog02-ausweg -->
 
-Dein Sock-Anchor sorgt für den Reset am Abend. Die vier Protokolle in diesem Kapitel wirken tagsüber: Sie helfen dir, konzentriert zu bleiben, Stress früher abzufangen und dein Nervensystem gar nicht erst in den Dauerlauf zu schicken. Jedes Protokoll ist gleich aufgebaut: Auslöser, Dauer, Ablauf, Messung.
+Dein Sock-Anchor sorgt für den Reset am Abend. Die vier Protokolle in diesem Kapitel wirken tagsüber. Sie helfen dir, konzentriert zu bleiben. Sie fangen Stress früher ab. Und sie halten dein Nervensystem aus dem Dauerlauf heraus. Jedes Protokoll ist gleich aufgebaut: Auslöser, Dauer, Ablauf, Messung.
 
 <!-- icon: wind -->
 ## Protokoll 3: Atem-Protokoll
@@ -26,7 +26,7 @@ Wir beginnen mit dem Protokoll, das du schon kennst, denn es ist die Basis für 
 
 **Auslöser:** beim Wechsel zwischen zwei Aufgaben, zum Beispiel von Meeting zu Meeting oder vom Handy zurück zur Arbeit.
 **Dauer:** 60 Sekunden.
-**Ablauf:** Benenne innerlich drei Dinge, die du siehst, drei, die du hörst, und drei Körperkontakte (Füße auf dem Boden, Sitzfläche, Hände). Dann: eine Aufgabe, ein Bildschirm.
+**Ablauf:** Benenne innerlich drei Dinge, die du siehst. Drei, die du hörst. Und drei Körperkontakte: Füße, Sitzfläche, Hände. Dann: eine Aufgabe, ein Bildschirm.
 **Messung:** Fokus-Selbstbewertung von 1 bis 10 vor und nach dem Wechsel.
 
 **Warum es wirkt:** Nach einem Aufgabenwechsel hängt ein Teil deiner Aufmerksamkeit noch an der vorherigen Aufgabe. Der Präsenz-Reset holt sie über die Sinne ins Hier und Jetzt zurück. Er ist eine Art Trennstrich zwischen zwei Kapiteln deines Tages.
@@ -117,7 +117,7 @@ Input-Fenster gelingen leichter, wenn das Handy dich nicht ständig ruft. Fünf 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
-- [ ] Wähle eines der vier Protokolle aus diesem Kapitel, das in dieser Woche dein neues Protokoll wird (Empfehlung: Atem-Protokoll).
+- [ ] Wähle eines der vier Protokolle als neues Protokoll dieser Woche. Empfehlung: Atem-Protokoll.
 - [ ] Leg den Auslöser konkret fest: wann genau, wo genau?
 - [ ] Führe es heute einmal durch.
 

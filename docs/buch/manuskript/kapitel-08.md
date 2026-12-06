@@ -30,7 +30,7 @@ Das Sock-Anchor-Protokoll ist dabei keine achte Nummer, sondern der Kern. Es ste
 
 Die meisten Menschen scheitern nicht an zu wenig Wissen, sondern an zu viel Vorhaben. Wer am Montag fünf neue Routinen startet, hat am Donnerstag meist keine mehr.
 
-Deshalb gilt im Stack: **Ein Protokoll, sieben Tage, dann das nächste.** Erst wenn ein Protokoll eine Woche lang ohne große Anstrengung läuft, kommt das nächste dazu. So wächst dein Stack in etwa zwei Monaten auf alle sieben, und jedes Protokoll hat Zeit, sich zu setzen.
+Deshalb gilt im Stack: **Ein Protokoll, sieben Tage, dann das nächste.** Läuft ein Protokoll eine Woche lang ohne große Mühe? Erst dann kommt das nächste dazu. So wächst dein Stack in etwa zwei Monaten auf alle sieben. Jedes Protokoll hat Zeit, sich zu setzen.
 
 Eine sinnvolle Reihenfolge für die meisten Menschen:
 
@@ -47,7 +47,7 @@ Wenn dein größtes Problem tagsüber liegt, etwa fehlender Fokus im Büro, darf
 <!-- icon: sliders-horizontal -->
 ## Protokoll 7: Kalibrierung
 
-Die Kalibrierung ist das Protokoll, das alle anderen steuert. Sie dauert zehn Minuten pro Woche und macht aus einer Sammlung von Übungen ein System, das zu dir passt.
+Die Kalibrierung ist das Protokoll, das alle anderen steuert. Sie dauert zehn Minuten pro Woche. Sie macht aus einer Sammlung von Übungen ein System, das zu dir passt.
 
 **Auslöser:** Sonntagabend, fester Termin.
 **Dauer:** 10 Minuten.

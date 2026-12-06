@@ -10,7 +10,7 @@ Erst wenn durch kleine Vorübungen und Aufklärung ein sicherer Rahmen geschaffe
 
 <!-- bild: buch-k11 -->
 
-Bis hierher hast du allein trainiert. In diesem Kapitel geht es um die Frage, wie ein Reset gelingt, wenn eine zweite Person dabei ist: wenn du jemanden anleitest oder selbst angeleitet wirst, etwa in einer Sitzung. Die wichtigste Erkenntnis vorweg: **Der Rahmen entscheidet mehr als die Technik.** Eine schnelle Induktion ohne Vertrauen bleibt wirkungslos. Ein sicherer Rahmen macht selbst eine einfache Anleitung kraftvoll.
+Bis hierher hast du allein trainiert. Dieses Kapitel fragt: Wie gelingt ein Reset mit einer zweiten Person? Wenn du jemanden anleitest. Oder wenn du selbst angeleitet wirst, etwa in einer Sitzung. Die wichtigste Erkenntnis vorweg: **Der Rahmen entscheidet mehr als die Technik.** Eine schnelle Induktion ohne Vertrauen bleibt wirkungslos. Ein sicherer Rahmen macht selbst eine einfache Anleitung kraftvoll.
 
 <!-- bild: buch-h-k11 -->
 
@@ -23,7 +23,7 @@ Jede angeleitete Sitzung folgt einer klaren Reihenfolge:
 2. **Set-Up:** kleine Vorübungen, die zeigen, wie die Person reagiert.
 3. **Induktion:** der eigentliche Übergang in den ruhigen, fokussierten Zustand.
 
-Das Fundament der ersten beiden Phasen ist **Rapport**: eine Verbindung, in der sich die Person verstanden und sicher fühlt. Erst wenn durch Aufklärung und kleine Vorübungen ein sicherer Rahmen entstanden ist, folgt die Induktion. Wer diese Reihenfolge abkürzt, verliert genau das, was die Induktion erst möglich macht.
+Das Fundament der ersten beiden Phasen ist **Rapport**. Die Person fühlt sich verstanden und sicher. Erst wenn durch Aufklärung und kleine Vorübungen ein sicherer Rahmen entstanden ist, folgt die Induktion. Wer diese Reihenfolge abkürzt, verliert genau das, was die Induktion erst möglich macht.
 
 <!-- icon: message-square-text -->
 ## Phase 1: Pre-Talk
@@ -55,7 +55,7 @@ Wichtig für das Set-Up:
 
 - **Jede Reaktion ist richtig.** Wenn die Finger sich nicht bewegen, ist das eine Information, kein Misserfolg. Manche Menschen reagieren stärker auf Bilder, andere auf Körpergefühl oder Sprache.
 - **Erfolge benennen.** „Du hast gemerkt, wie deine Vorstellung deinen Körper verändert. Genau das nutzen wir gleich.“ So entsteht Zuversicht.
-- **Tempo der Person folgen.** Wenn jemand nach den Vorübungen noch unsicher ist, wird das besprochen, bevor es weitergeht.
+- **Tempo der Person folgen.** Ist jemand nach den Vorübungen unsicher? Dann wird das besprochen, bevor es weitergeht.
 
 <!-- icon: armchair -->
 ## Phase 3: Induktion
@@ -72,7 +72,7 @@ Eine einfache, sichere Form, die sich gut mit diesem Buch verbindet:
 
 Für Menschen, die ihren Anker bereits 21 Tage trainiert haben, ist Schritt 4 besonders wirksam. Der Anker ist ein Signal, das ihr Körper kennt.
 
-**Zurückführen:** Jede Induktion endet mit einer klaren Rückführung: von eins bis fünf zählen, mit jeder Zahl wacher, bei fünf die Augen öffnen, strecken, durchatmen. Danach kurz nachfragen, wie es war.
+**Zurückführen:** Jede Induktion endet mit einer klaren Rückführung. Von eins bis fünf zählen, mit jeder Zahl wacher. Bei fünf Augen öffnen, strecken, durchatmen. Danach kurz nachfragen, wie es war.
 
 <!-- icon: shield-alert -->
 ## Ethik: Was nicht verhandelbar ist
@@ -96,7 +96,7 @@ Wie du anleitest, ist genauso wichtig wie was du anleitest. Ein paar Grundsätze
 - **Im Rhythmus der Ausatmung.** Sprich die wichtigsten Worte, während die Person ausatmet. So unterstützt die Stimme die Bremsphase des Vagus-Nervs.
 - **Positiv formulieren.** „Deine Schultern werden schwerer“ statt „Du bist nicht mehr angespannt“. Der Körper folgt Bildern, nicht Verneinungen.
 - **Einladen statt befehlen.** „Vielleicht bemerkst du …“ lässt Raum. Jede Reaktion ist richtig.
-- **Die Worte der Person nutzen.** Wenn sie im Pre-Talk von einem Strand gesprochen hat, nimm das Bild auf, nicht deines.
+- **Die Worte der Person nutzen.** Hat sie im Pre-Talk von einem Strand gesprochen? Dann nimm ihr Bild, nicht deines.
 
 <!-- icon: message-square-text -->
 ## Ein Pre-Talk in fünf Minuten
@@ -112,7 +112,7 @@ _Beispiel für den Gesprächsablauf. In eigenen Worten führen._
 <!-- icon: circle-help -->
 ## Wenn jemand kaum reagiert
 
-Manche Menschen spüren bei den Vorübungen wenig. Das ist kein Problem und auch kein Zeichen, dass Entspannung bei ihnen nicht funktioniert. Häufige Gründe: Unsicherheit, zu viel Selbstbeobachtung, der falsche Sinneskanal. Was hilft: offen nachfragen, wie es war, die Vorübung mit einem anderen Bild wiederholen, oder direkt mit der Atmung beginnen, die bei fast allen Menschen eine spürbare Veränderung bringt. Niemand muss sich beweisen.
+Manche Menschen spüren bei den Vorübungen wenig. Das ist kein Problem und auch kein Zeichen, dass Entspannung bei ihnen nicht funktioniert. Häufige Gründe: Unsicherheit, zu viel Selbstbeobachtung, der falsche Sinneskanal. Was hilft: offen nachfragen, wie es war. Die Vorübung mit einem anderen Bild wiederholen. Oder direkt mit der Atmung beginnen. Sie bringt bei fast allen eine spürbare Veränderung. Niemand muss sich beweisen.
 
 <!-- icon: video -->
 ## Sitzungen online
@@ -127,7 +127,14 @@ Viele Sitzungen finden heute per Video statt. Der Rahmen bleibt derselbe, ein pa
 <!-- icon: list-checks -->
 ## Die vollständigen Skripte
 
-Dieses Kapitel zeigt den Rahmen. Die ausformulierten Skripte zum Vorlesen stehen in **Teil V**: Sprache in Trance und Hausregeln (Kapitel 13), die Vorübungen magnetische Finger, Buch und Ballon und klebende Hände (Kapitel 14), der Hand-Drop und die Drei-Atemzüge-Induktion (Kapitel 15), Vertiefung (Kapitel 16), der Klopf-Anker (Kapitel 17) und die Ausleitung (Kapitel 18).
+Dieses Kapitel zeigt den Rahmen. Die Skripte zum Vorlesen stehen in **Teil V**:
+
+- Kapitel 13: Sprache in Trance und Hausregeln
+- Kapitel 14: Vorübungen (magnetische Finger, Buch und Ballon, klebende Hände)
+- Kapitel 15: Hand-Drop und Drei-Atemzüge-Induktion
+- Kapitel 16: Vertiefung
+- Kapitel 17: Klopf-Anker
+- Kapitel 18: Ausleitung
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -138,4 +145,4 @@ Dieses Kapitel zeigt den Rahmen. Die ausformulierten Skripte zum Vorlesen stehen
 <!-- icon: ruler -->
 ### Messpunkt
 
-- **Nach einer angeleiteten Sitzung** (oder deinem Protokoll): Anspannung 1–10 vorher und nachher und eine Notiz, welche Vorübung bei dir am stärksten gewirkt hat.
+- **Nach einer angeleiteten Sitzung** (oder deinem Protokoll): Anspannung 1–10 vorher und nachher. Dazu eine Notiz: Welche Vorübung hat am stärksten gewirkt?

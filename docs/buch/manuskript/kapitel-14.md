@@ -16,7 +16,7 @@ Drei kurze Skripte kalibrieren, wie stark jemand auf Suggestionen reagiert. Jede
 
 Stell dir vor, zwischen den Fingern sitzt ein kleiner Magnet. Mit jedem Ausatmen wird er stärker. Die Finger wollen zueinander. Du musst nichts tun – nur beobachten.
 
-Näher … noch näher … genau so. Und wenn sie sich berühren, atmest du einmal tief aus und lässt die Hände locker in den Schoß sinken.“
+Näher … noch näher … genau so. Und wenn sie sich berühren, atmest du einmal tief aus. Die Hände sinken locker in den Schoß.“
 
 **Kalibrierung:** Finger berühren sich in unter 30 Sekunden = gute Reaktion. Kaum Bewegung = mehr Zeit im Pre-Talk.
 
@@ -46,8 +46,21 @@ Und jetzt öffne die Augen und schau, wo deine Hände sind.“
 
 Stell dir vor, zwischen deinen Händen liegt Sekundenkleber. Er zieht an. Mit jedem Atemzug wird die Verbindung fester. Die Hände sind eins.
 
-Gleich zähle ich bis drei. Bei drei versuchst du, die Hände zu trennen – und je mehr du es versuchst, desto fester kleben sie. Eins … zwei … drei – versuch es.
+Gleich zähle ich bis drei. Bei drei versuchst du, die Hände zu trennen. Je mehr du es versuchst, desto fester kleben sie. Eins … zwei … drei – versuch es.
 
 Gut. Jetzt hör auf zu versuchen. Ich zähle von drei runter, und bei eins löst sich der Kleber vollständig. Drei … zwei … eins – die Hände sind frei. Schüttle sie kurz aus.“
 
 **Kalibrierung:** Hände kleben spürbar = sicherer Rahmen steht, weiter zu Kapitel 15. Immer die Auflösung sprechen – nie eine Suggestion offen lassen.
+
+<!-- Protokoll-Box und Messpunkt: KI-Entwurf (Claude, 06.12.2026), André prüft -->
+
+<!-- icon: list-checks -->
+### Protokoll-Box: Heute
+
+- [ ] Probiere Skript 14.1 (Magnetische Finger) an dir selbst. Lies es vorher einmal laut.
+- [ ] Notiere, wie lange die Finger brauchen.
+
+<!-- icon: ruler -->
+### Messpunkt
+
+- **Sekunden bis zur Berührung** bei 14.1 und **Handbreiten** bei 14.2. Beides ins Notizbuch.

@@ -1,0 +1,12 @@
+{
+ "_hinweis": "Alle Kurzlinks und QR-Codes von mindful7777. Gedruckte Adressen nie ändern oder löschen, nur das Ziel in der Kurzlink-Seite. Neue Einträge hier eintragen, dann: python3 scripts/qr_codes.py",
+ "basis": "https://intelligentresponder-max.github.io/mindful7777/",
+ "eintraege": [
+  {"id": "leserbonus-de", "kurzlink": "bonus/", "ziel": "buch.html#bonus", "zweck": "Leser-Bonus aus dem Buch (VIP-Bereich)", "sprache": "de", "titel": "Leser-Bonus: dein kostenloser VIP-Bereich", "einsatz": ["Buch", "Rückumschlag"], "erzeugen": false},
+  {"id": "leserbonus-en", "kurzlink": "bonus/en/", "ziel": "buch.html?lang=en#bonus", "zweck": "Reader bonus from the book", "sprache": "en", "titel": "Reader bonus: your free VIP area", "einsatz": ["Buch EN"], "erzeugen": false},
+  {"id": "termin-de", "kurzlink": "termin/", "ziel": "fernsitzungen.html#buchen", "zweck": "Fernsitzung buchen (Cal.com über die Infoseite)", "sprache": "de", "titel": "Fernsitzung buchen", "einsatz": ["Flyer", "Visitenkarte", "Poster"], "erzeugen": true},
+  {"id": "termin-en", "kurzlink": "termin/en/", "ziel": "fernsitzungen.html?lang=en#book", "zweck": "Book a remote session", "sprache": "en", "titel": "Book a remote session", "einsatz": ["Flyer EN", "Visitenkarte EN"], "erzeugen": true},
+  {"id": "start", "kurzlink": "start/", "ziel": "index.html", "zweck": "Startseite – Standard-QR für alle öffentlichen Assets", "sprache": "de", "titel": "mindful7777 – Reset on Demand", "einsatz": ["Visitenkarte", "Aufkleber", "Präsentationen"], "erzeugen": true},
+  {"id": "cal-discover", "kurzlink": "", "ziel": "https://cal.com/discover/andre-schwarz-andi-s-z5gebs?from=share_kit", "zweck": "Cal.com-Profil (QR von Cal.com, liegt in marketing/qr/fremd/)", "sprache": "de", "titel": "", "einsatz": ["nur digital"], "erzeugen": false, "hinweis": "Fremde Adresse: Ändert Cal.com sie, ist ein gedruckter Code tot. Für Druck immer termin/ nehmen."}
+ ]
+}

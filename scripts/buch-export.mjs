@@ -58,6 +58,7 @@ let n = 0;
 // Buch-Diagramme
 for (const f of fs.readdirSync(BUCH).filter(f => f.endsWith('.svg'))) {
   const svg = fs.readFileSync(path.join(BUCH, f), 'utf8');
+  if (svg.includes('data-generator="illustrationen.py"')) continue; // eigene Größe: scripts/illustrationen.py
   const id = f.slice(0, -4);
   fs.writeFileSync(path.join(BUCH, id + '.png'), await render(svg, 1346, 709));
   await pdf(svg, 114, 60, path.join(BUCH, id + '.pdf'));
@@ -66,6 +67,7 @@ for (const f of fs.readdirSync(BUCH).filter(f => f.endsWith('.svg'))) {
 // Web-Diagramme
 for (const f of fs.readdirSync(KI).filter(f => f.endsWith('.svg'))) {
   const svg = fs.readFileSync(path.join(KI, f), 'utf8');
+  if (svg.includes('data-generator="illustrationen.py"')) continue; // eigene Größe: scripts/illustrationen.py
   const id = f.slice(0, -4);
   const png = await render(svg, 1600, 900);
   await webp(png, 1600, path.join(KI, id + '.webp'));
