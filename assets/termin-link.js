@@ -11,6 +11,9 @@
       if (a) { a.href = bu.fernsitzung; a.target = '_blank'; a.rel = 'noopener'; }
       els[i].hidden = false;
     }
+    // Kurzlink /termin/ springt auf #buchen bzw. #book – erst nach dem Einblenden scrollen
+    var ziel = location.hash && document.getElementById(location.hash.slice(1));
+    if (ziel && ziel.hasAttribute('data-termin')) ziel.scrollIntoView();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();

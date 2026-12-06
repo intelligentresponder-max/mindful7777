@@ -28,12 +28,12 @@ Setz dich hin. Füße auf den Boden, Hände auf die Oberschenkel. Sag dir innerl
 <!-- icon: wind -->
 ### Schritt 2: 4-6-Atmung (etwa 30 Sekunden)
 
-Atme drei Runden nach dem Muster aus Kapitel 3: 4 Sekunden durch die Nase ein, 6 Sekunden langsam aus. Mit jeder Ausatmung lässt du die Schultern ein Stück sinken. Du musst nichts spüren, nichts erreichen. Die Atmung arbeitet für dich.
+Atme drei Runden wie in Kapitel 3: 4 Sekunden durch die Nase ein, 6 Sekunden aus. Mit jeder Ausatmung lässt du die Schultern ein Stück sinken. Du musst nichts spüren, nichts erreichen. Die Atmung arbeitet für dich.
 
 <!-- icon: hand -->
 ### Schritt 3: Die Geste (etwa 20 Sekunden)
 
-Jetzt kommt der Anker. Zieh die Socke ganz langsam aus, Millimeter für Millimeter. So langsam, dass du den Stoff über die Haut gleiten spürst und danach die kühlere Luft am Fuß. Atme dabei weiter langsam aus. Die Geste ist nicht der Auslöser der Ruhe, sie ist ihre **Markierung**: Du verbindest den Moment, in dem du ruhiger wirst, mit diesem einen Reiz.
+Jetzt kommt der Anker. Zieh die Socke ganz langsam aus, Millimeter für Millimeter. So langsam, dass du den Stoff über die Haut gleiten spürst und danach die kühlere Luft am Fuß. Atme dabei weiter langsam aus. Die Geste löst die Ruhe nicht aus. Sie **markiert** sie. Du verbindest den Moment, in dem du ruhiger wirst, mit diesem einen Reiz.
 
 <!-- bild: buch-h-k06 -->
 
@@ -92,7 +92,7 @@ Das war es. Neunzig Sekunden. Vielleicht hat es sich unspektakulär angefühlt. 
 Aus den Rückmeldungen vieler Menschen, die mit Ankern üben, kehren fünf Fehler immer wieder:
 
 1. **Zu schnell.** Die Geste wird in drei Sekunden erledigt statt in zwanzig. Langsamkeit ist kein Detail, sie ist der Kern des Ankers.
-2. **Anker vor der Ruhe.** Wer die Socke auszieht, bevor die Atmung gewirkt hat, koppelt den Anker an Anspannung statt an Ruhe.
+2. **Anker vor der Ruhe.** Wer die Socke zu früh auszieht, koppelt den Anker an Anspannung statt an Ruhe.
 3. **Handy in Reichweite.** Ein einziger Blick aufs Display unterbricht den Zustand.
 4. **Wechselnder Anker.** Mal die linke, mal die rechte Socke, mal eine dicke Wintersocke. Für den Körper sind das verschiedene Reize.
 5. **Bewerten statt erleben.** „Wirkt es schon?“ ist ein Beta-Gedanke. Lass die Bewertung für die Messung danach.
@@ -100,11 +100,11 @@ Aus den Rückmeldungen vieler Menschen, die mit Ankern üben, kehren fünf Fehle
 <!-- icon: bed -->
 ## Varianten
 
-**Im Liegen.** Wenn du das Protokoll im Bett machst, ziehst du die Socke im Liegen aus, ein Bein leicht angewinkelt. Das ist die Grundlage für den Schlaf-Anker in Kapitel 10.
+**Im Liegen.** Machst du das Protokoll im Bett? Dann ziehst du die Socke im Liegen aus, ein Bein leicht angewinkelt. Das ist die Grundlage für den Schlaf-Anker in Kapitel 10.
 
 **Mit Unterwegs-Anker.** Ab Woche 4 ergänzt du am Ende von Schritt 3 deinen kleinen Anker, etwa Daumen und Zeigefinger. So überträgst du die Kopplung auf eine Geste, die du überall nutzen kannst.
 
-**Mit Begleitstimme.** Wenn dir am Anfang Struktur hilft, nimm die fünf Schritte mit deiner eigenen Stimme auf und spiel sie ab. Sprich langsam, mit Pausen, die so lang sind wie die Atemzüge. Nach einer Woche brauchst du die Aufnahme meist nicht mehr.
+**Mit Begleitstimme.** Hilft dir am Anfang Struktur? Nimm die fünf Schritte mit deiner Stimme auf und spiel sie ab. Sprich langsam, mit Pausen, die so lang sind wie die Atemzüge. Nach einer Woche brauchst du die Aufnahme meist nicht mehr.
 
 <!-- icon: message-square-text -->
 ## Die fünf Sätze zum Mitsprechen

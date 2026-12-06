@@ -29,6 +29,35 @@ Eine Zeile pro Tag. Morgens Ruhepuls und HRV (falls vorhanden), abends Anspannun
 
 Die vollständige Begriffsliste (78 Begriffe, DE/EN) steht in `docs/buch/glossar-anhang.md` und wird beim Satz hier eingefügt.
 
+<!-- Häufige Fragen: KI-Entwurf (Claude, 06.12.2026), André prüft -->
+
+<!-- icon: circle-help -->
+## Häufige Fragen
+
+**Kann ich in der Trance „hängen bleiben“?**
+Nein. Trance ist ein Zustand fokussierter Aufmerksamkeit. Ohne Ausleitung wirst du von selbst wach oder schläfst ein. Trotzdem endet jede Übung mit einer vollständigen Ausleitung.
+
+**Was ist, wenn ich einschlafe?**
+Dann war dein Körper müde. Das ist keine Panne. Für das Ankern üb lieber im Sitzen. Für den Schlaf-Anker im Liegen.
+
+**Funktioniert das bei jedem?**
+Menschen reagieren unterschiedlich stark. Die Vorübungen in Kapitel 14 zeigen dir, wo du startest. Training verbessert die Reaktion bei den meisten.
+
+**Ist das Hypnose oder Meditation?**
+Beides nutzt fokussierte Aufmerksamkeit. Dieses Buch nennt den Zustand Trance und arbeitet mit Anker und Messwerten. Der Name ist weniger wichtig als die Messung.
+
+**Wie oft soll ich üben?**
+Einmal am Tag, 21 Tage lang. Danach reicht der Anker im Alltag. Ein volles Protokoll pro Woche hält ihn frisch.
+
+**Kann mich jemand mit Hypnose zu etwas zwingen?**
+Nein. Du kannst jede Übung jederzeit beenden. Augen auf, normal atmen, fertig. In Sessions gilt das Stopp-Signal.
+
+**Brauche ich eine Smartwatch?**
+Nein. Die einfachste Messung ist Anspannung 1–10. Puls zählen geht mit zwei Fingern und einer Uhr.
+
+**Ersetzt das eine Therapie?**
+Nein. Dieses Buch trainiert Ruhe im Alltag. Bei Erkrankungen gehört die Behandlung zu Fachleuten.
+
 <!-- icon: book-marked -->
 ## Quellen und Weiterlesen
 
@@ -43,14 +72,14 @@ _Vor dem Druck Angaben (Auflage, Seiten) am Original prüfen._
 <!-- icon: shield-alert -->
 ## Disclaimer
 
-Dieses Buch dient der Entspannung, dem persönlichen Wohlbefinden und dem Training von Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Diagnose oder Behandlung. Bitte führe die Übungen nicht beim Autofahren oder beim Bedienen von Maschinen durch. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest, Epilepsie hast oder hattest oder akut belastet bist, sprich vor dem Training mit einer Fachperson. Bei akuten psychischen Beschwerden: Telefonseelsorge 0800 111 0 111 (Deutschland), 142 (Österreich), Dargebotene Hand 143 (Schweiz); kostenlos, rund um die Uhr. Individuelle Ergebnisse variieren.
+Dieses Buch dient der Entspannung, dem persönlichen Wohlbefinden und dem Training von Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Diagnose oder Behandlung. Bitte führe die Übungen nicht beim Autofahren oder beim Bedienen von Maschinen durch. Sprich vor dem Training mit einer Fachperson, wenn eines davon zutrifft: eine diagnostizierte psychische Erkrankung, Epilepsie (auch früher) oder eine akute Belastung. Bei akuten psychischen Beschwerden hilft die Telefonseelsorge: 0800 111 0 111 (Deutschland), 142 (Österreich). In der Schweiz: Dargebotene Hand, 143. Kostenlos, rund um die Uhr. Individuelle Ergebnisse variieren.
 
 <!-- icon: key-round -->
 ## Leser-Bonus
 
 <!-- bild: qr-leserbonus-de-druck -->
 
-Scanne den QR-Code und melde dich für den kostenlosen VIP-Bereich an: Atem-Timer, der 7-Protokolle-Stack zum Nachlesen, Vorlagen zum Ausdrucken und neue Protokolle. Kein Abo, kein Preis.
+Scanne den QR-Code. Melde dich für den kostenlosen VIP-Bereich an. Dort warten der Atem-Timer, der Stack zum Nachlesen, Vorlagen zum Ausdrucken und neue Protokolle. Kein Abo, kein Preis.
 
 <!-- icon: user-round -->
 ## Über den Autor

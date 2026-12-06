@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1181 1417" width="1181" height="1417" role="img" aria-labelledby="t" data-generator="illustrationen.py">
+<title id="t">Linienzeichnung: eine Socke neben einer Stoppuhr – das 90-Sekunden-Protokoll</title>
+<rect width="1181" height="1417" fill="#FFFFFF"/>
+<g transform="translate(-180.1,194.8) scale(1.2843)">
+<path d="M330,220 h96.0 v240.0 q0,64.0 64.0,64.0 h96.0 q48.0,0 48.0,48.0 q0,48.0 -48.0,48.0 h-176.0 q-80.0,0 -80.0,-80.0 z" fill="#EEEEEE" stroke="#1A1A1A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M330,268.0 h96.0" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(670.0,250.0) scale(12.5000)" fill="none" stroke="#1A1A1A" stroke-width="0.720" stroke-linecap="round" stroke-linejoin="round">
+  <line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" />
+</g>
+</g>
+</svg>

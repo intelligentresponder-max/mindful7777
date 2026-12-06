@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1346 898" width="1346" height="898" role="img" aria-labelledby="t" data-generator="illustrationen.py">
+<title id="t">Linienzeichnung: eine Glocke, daneben ruhige Wellenlinien – ein Signal und die gelernte Reaktion darauf</title>
+<rect width="1346" height="898" fill="#FFFFFF"/>
+<g transform="translate(-41.7,-27.5) scale(1.1912)">
+<g transform="translate(265.0,235.0) scale(13.7500)" fill="none" stroke="#1A1A1A" stroke-width="0.655" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M22 8c0-2.3-.8-4.3-2-6" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" />
+  <path d="M4 2C2.8 3.7 2 5.7 2 8" />
+</g>
+<path d="M640,400 H760" fill="none" stroke="#7A7A7A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 18"/>
+<path d="M800,330 q40,-30 80,0 t80,0 t80,0" fill="none" stroke="#7A7A7A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,400 q40,-30 80,0 t80,0 t80,0" fill="none" stroke="#1A1A1A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,470 q40,-30 80,0 t80,0 t80,0" fill="none" stroke="#7A7A7A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

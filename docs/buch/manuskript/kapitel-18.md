@@ -17,7 +17,7 @@ Eins – die Wärme bleibt als angenehme Erinnerung. Zwei – der Atem wird tief
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
-- [ ] Lies den Ablauf aus Teil V einmal laut, von Kapitel 13 bis 18, ohne Person: nur, um Tempo und Pausen zu üben.
+- [ ] Lies den Ablauf aus Teil V einmal laut, von Kapitel 13 bis 18. Ohne Person. Nur, um das Tempo zu üben.
 - [ ] Probiere Skript 15.2 (Drei-Atemzüge) als Selbsthypnose und leite mit 18.1 aus.
 
 <!-- icon: ruler -->

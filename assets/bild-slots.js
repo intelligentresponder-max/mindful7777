@@ -21,6 +21,17 @@
     'blog03-atmung': 'webp',
     'blog03-vagus': 'webp',
     'blog07-schritte': 'webp',
+    // Linien-Illustrationen aus scripts/illustrationen.py (06.12.2026)
+    'blog02-ausweg': 'webp',
+    'blog05-glocke': 'webp',
+    'blog07-flatlay': 'webp',
+    'blog07-tracker': 'webp',
+    'schlaf-ritual': 'webp',
+    'VORWORT-01': 'webp',
+    'KAP01-01': 'webp',
+    'KAP02-01': 'webp',
+    'KAP03-01': 'webp',
+    'KAP04-01': 'webp',
   };
 
   var me = document.currentScript || document.querySelector('script[src*="bild-slots.js"]');

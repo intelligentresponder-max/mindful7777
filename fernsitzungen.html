@@ -524,7 +524,7 @@
         <div class="cta-links">
           <a class="btn btn-outline" href="mailto:mindful7777@gmail.com">Frage stellen</a>
         </div>
-        <p class="m7-termin" data-termin hidden><a class="btn btn-outline" data-termin-link>Fernsitzung buchen: Termin wählen und online bezahlen</a><br/><small>Alle Zeiten auf der Buchungsseite sind deutsche Zeit (Frankfurt). Beispiel im Winter: 15:00 Uhr in Frankfurt = 14:00 Uhr in London = 9:00 Uhr in New York. Der Kalendereintrag aus Ihrer Bestätigung zeigt den Termin automatisch in Ihrer Ortszeit.</small></p>
+        <p class="m7-termin" id="buchen" data-termin hidden><a class="btn btn-outline" data-termin-link>Fernsitzung buchen: Termin wählen und online bezahlen</a><br/><small>Alle Zeiten auf der Buchungsseite sind deutsche Zeit (Frankfurt). Beispiel im Winter: 15:00 Uhr in Frankfurt = 14:00 Uhr in London = 9:00 Uhr in New York. Der Kalendereintrag aus Ihrer Bestätigung zeigt den Termin automatisch in Ihrer Ortszeit.</small></p>
         <p class="m7-studio" data-studio hidden>Lieber vor Ort in Frankfurt? <a data-studio-link rel="noopener">Studio Stillpunkt</a> – Massage und Hypnose-Sessions in der Innenstadt.</p>
       </div>
 
@@ -663,7 +663,7 @@
         <div class="cta-links">
           <a class="btn btn-outline" href="mailto:mindful7777@gmail.com">Ask a question</a>
         </div>
-        <p class="m7-termin" data-termin hidden><a class="btn btn-outline" data-termin-link>Book a remote session: pick a time and pay online</a><br/><small>All times on the booking page are German time (Frankfurt). Example in winter: 3 pm in Frankfurt = 2 pm in London = 9 am in New York. The calendar entry in your confirmation shows the session in your local time automatically.</small></p>
+        <p class="m7-termin" id="book" data-termin hidden><a class="btn btn-outline" data-termin-link>Book a remote session: pick a time and pay online</a><br/><small>All times on the booking page are German time (Frankfurt). Example in winter: 3 pm in Frankfurt = 2 pm in London = 9 am in New York. The calendar entry in your confirmation shows the session in your local time automatically.</small></p>
         <p class="m7-studio" data-studio hidden>Prefer meeting in person in Frankfurt? <a data-studio-link rel="noopener">Studio Stillpunkt</a> – massage and hypnosis sessions in the city centre.</p>
       </div>
 
@@ -710,6 +710,7 @@
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
       document.documentElement.lang = lang;
     }
+    try { if (new URLSearchParams(location.search).get('lang') === 'en') setLang('en'); } catch (e) {}
   </script>
 
 <footer style="opacity:.95;text-align:center;font-size:12px;line-height:1.8;margin:48px auto 24px;padding:0 20px;max-width:680px">
