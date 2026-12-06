@@ -11,7 +11,7 @@ _Automatisch erzeugt von `scripts/bild_slots.py` – Änderungen dort vornehmen,
 | Davon im eBook (`sock-anchor-ebook.html`) | 5 (vorher 0) |
 | Verschiedene neue Motive | 60 |
 | Bilder gesamt, wenn alle Slots gefüllt sind | 154 (**+157 %**) |
-| Geprüfte Seiten | 91 |
+| Geprüfte Seiten | 94 |
 
 ## So kommt ein Bild online
 
@@ -81,12 +81,12 @@ Top-down editorial photo of a cluttered desk late at night: open laptop with col
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `blog02-ausweg` · KI-Foto · 4:3 (1600 × 1200)
+### `blog02-ausweg` · Illustration (SVG aus Code) · 4:3 (1600 × 1200)
 
 - **Datei:** `assets/images/ki/blog02-ausweg.webp`
 - **Seiten:** `blog/02-beta-wellen-stress.html` (1 Platzierung)
-- **Alt DE:** Hand klappt am Abend einen Laptop zu, warmes Licht
-- **Alt EN:** A hand closing a laptop lid in the evening, warm light
+- **Alt DE:** Linienzeichnung: ein Laptop und eine untergehende Sonne – Feierabend
+- **Alt EN:** Line drawing: a laptop and a setting sun – end of the working day
 - **Hinweis:** Der bewusste Wechsel aus dem Beta-Modus.
 
 ```text
@@ -146,12 +146,12 @@ Editorial photo of an evening wind-down: a smartphone lying face down on a side 
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `blog05-glocke` · KI-Foto · 16:9 (1600 × 900)
+### `blog05-glocke` · Illustration (SVG aus Code) · 16:9 (1600 × 900)
 
 - **Datei:** `assets/images/ki/blog05-glocke.webp`
 - **Seiten:** `blog/05-klassische-konditionierung-anker.html` (1 Platzierung)
-- **Alt DE:** Alte Messingglocke auf dunkelblauem Untergrund als Symbol für Pawlows Experiment
-- **Alt EN:** Vintage brass bell on a dark blue surface, a nod to Pavlov's experiment
+- **Alt DE:** Linienzeichnung: eine Glocke, daneben ruhige Wellenlinien – ein Signal und die gelernte Reaktion darauf
+- **Alt EN:** Line drawing: a bell next to calm wave lines – a signal and the learned response to it
 - **Hinweis:** Pawlow ohne Hund – die Glocke reicht als Symbol.
 
 ```text
@@ -198,12 +198,12 @@ Editorial photo of an athlete sitting on a gym bench after training, towel aroun
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `blog07-flatlay` · KI-Foto · 16:9 (1600 × 900)
+### `blog07-flatlay` · Illustration (SVG aus Code) · 16:9 (1600 × 900)
 
 - **Datei:** `assets/images/ki/blog07-flatlay.webp`
 - **Seiten:** `blog/07-sock-anchor-protokoll.html` (1 Platzierung)
-- **Alt DE:** Flatlay: gefaltete weiße Socken neben einem Smartphone mit 90-Sekunden-Timer
-- **Alt EN:** Flat lay: folded white socks next to a smartphone showing a 90-second timer
+- **Alt DE:** Linienzeichnung: eine Socke neben einer Stoppuhr – das 90-Sekunden-Protokoll
+- **Alt EN:** Line drawing: a sock next to a stopwatch – the 90-second protocol
 - **Hinweis:** Key Visual des Protokolls. Timer-Ziffern „1:30“ ggf. nachträglich einsetzen.
 
 ```text
@@ -224,12 +224,12 @@ Minimal horizontal timeline with five evenly spaced circular nodes connected by 
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `blog07-tracker` · KI-Foto · 4:3 (1600 × 1200)
+### `blog07-tracker` · Illustration (SVG aus Code) · 4:3 (1600 × 1200)
 
 - **Datei:** `assets/images/ki/blog07-tracker.webp`
 - **Seiten:** `blog/07-sock-anchor-protokoll.html` (1 Platzierung)
-- **Alt DE:** Notizbuch mit 21-Tage-Raster und Häkchen, daneben weiße Socken
-- **Alt EN:** Notebook with a 21-day grid and check marks, white socks beside it
+- **Alt DE:** Linienzeichnung: ein Notizbuch neben einem Raster aus 21 Feldern, 12 davon abgehakt
+- **Alt EN:** Line drawing: a notebook next to a grid of 21 boxes, 12 of them ticked
 - **Hinweis:** Konditionierungsphase 14–21 Tage sichtbar machen.
 
 ```text
@@ -367,12 +367,12 @@ Editorial photo from above of an athlete lying on a dark exercise mat after trai
 Negative: mystical, spiritual, chakra, aura, glowing energy, cosmic, galaxy, lotus, candles, incense, crystals, light beams, halo, text, watermark, logo, distorted hands, extra fingers
 ```
 
-### `schlaf-ritual` · KI-Foto · 16:9 (1600 × 900)
+### `schlaf-ritual` · Illustration (SVG aus Code) · 16:9 (1600 × 900)
 
 - **Datei:** `assets/images/ki/schlaf-ritual.webp`
 - **Seiten:** `funnel/blog-besser-schlafen-en.html`, `funnel/blog-besser-schlafen.html` (2 Platzierungen)
-- **Alt DE:** Abendliches Schlafritual: gemachtes Bett, gedimmtes Licht, Kopfhörer und weiße Socken
-- **Alt EN:** Evening sleep ritual: made bed, dimmed light, headphones and white socks
+- **Alt DE:** Linienzeichnung: ein Bett, ein Mond und Kopfhörer – das Abendritual vor dem Schlaf
+- **Alt EN:** Line drawing: a bed, a moon and headphones – the evening routine before sleep
 - **Hinweis:** „Dein Abend-Ritual in 5 Schritten“.
 
 ```text

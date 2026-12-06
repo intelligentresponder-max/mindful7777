@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1346 898" width="1346" height="898" role="img" aria-labelledby="t" data-generator="illustrationen.py">
+<title id="t">Zwei Sprechblasen: links mit vorgegebenem Umriss, rechts offen mit einem Fragezeichen – gerichtete und ungerichtete Frage</title>
+<rect width="1346" height="898" fill="#FFFFFF"/>
+<g transform="translate(-41.7,-27.5) scale(1.1912)">
+<path d="M180,180 h360 q30,0 30,30 v220 q0,30 -30,30 h-220 l-60,70 v-70 h-80 q-30,0 -30,-30 v-220 q0,-30 30,-30 z" fill="#EEEEEE" stroke="#1A1A1A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M660,180 h360 q30,0 30,30 v220 q0,30 -30,30 h-220 l-60,70 v-70 h-80 q-30,0 -30,-30 v-220 q0,-30 30,-30 z" fill="#EEEEEE" stroke="#1A1A1A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,350 q110,-60 220,0 q-110,40 -220,0 z" fill="none" stroke="#7A7A7A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310,330 q50,-70 100,0" fill="none" stroke="#7A7A7A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="840" y="370" text-anchor="middle" font-family="Georgia,serif" font-size="170" font-weight="700" fill="#1A1A1A">?</text>
+</g>
+</svg>

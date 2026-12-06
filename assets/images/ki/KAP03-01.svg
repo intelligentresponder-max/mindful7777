@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t" data-generator="illustrationen.py">
+<title id="t">Eine Hand liegt auf einer zweiten, ein Bogen zeigt nach unten – der Hand-Drop</title>
+<rect width="1600" height="900" fill="#1B2845"/>
+<g transform="translate(83.1,-27.9) scale(1.1947)">
+<g transform="translate(480.0,140.0) scale(10.0000)" fill="none" stroke="rgba(247,244,238,0.55)" stroke-width="0.800" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2" />
+  <path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" />
+  <path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8" />
+  <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+</g>
+<g transform="translate(480.0,350.0) scale(10.0000)" fill="none" stroke="#D4A574" stroke-width="0.800" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2" />
+  <path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" />
+  <path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8" />
+  <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+</g>
+<path d="M800,230 C900,330 880,520 760,660" fill="none" stroke="#F7F4EE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M745,630 l15,30 l30,-14" fill="none" stroke="#F7F4EE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

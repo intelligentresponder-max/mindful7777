@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1346 898" width="1346" height="898" role="img" aria-labelledby="t" data-generator="illustrationen.py">
+<title id="t">Linienzeichnung: ein Laptop und eine untergehende Sonne – Feierabend</title>
+<rect width="1346" height="898" fill="#FFFFFF"/>
+<g transform="translate(-41.7,-27.5) scale(1.1912)">
+<g transform="translate(290.0,270.0) scale(15.0000)" fill="none" stroke="#7A7A7A" stroke-width="0.533" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z" />
+  <path d="M20.054 15.987H3.946" />
+</g>
+<g transform="translate(690.0,200.0) scale(10.8333)" fill="none" stroke="#1A1A1A" stroke-width="0.831" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 9V3" />
+  <path d="m15 6-3 3-3-3" />
+  <path d="M16 17a4 4 0 00-8 0" />
+  <path d="m19.07 9.93-1.41 1.41" />
+  <path d="M2 17h2" />
+  <path d="M20 17h2" />
+  <path d="M22 21H2" />
+  <path d="m4.93 9.93 1.41 1.41" />
+</g>
+</g>
+</svg>
