@@ -32,6 +32,10 @@ window.MINDFUL_BUCH = {
   // Sobald die Studio-Seite online ist: url eintragen (https://…), dann erscheint der Link automatisch.
   studio: { name: 'Studio Stillpunkt', url: '' },
 
+  // Online buchen + bezahlen (Stripe, z. B. über Cal.com). Leer = Knopf „Fernsitzung buchen“ bleibt unsichtbar.
+  // Eintragen: Buchungslink der Fernsitzung (https://…). Preise stehen nur dort, nicht auf der Website.
+  buchung: { fernsitzung: '' },
+
   // Cover-Bild (Pfad relativ zur Website, z. B. 'assets/images/ki/buch-cover.webp', ID buch-cover in assets/bilder.json).
   // Leer = Titelkarte og-buch.jpg. Wird als "image" ins Book-JSON-LD auf buch.html übernommen.
   cover: '',

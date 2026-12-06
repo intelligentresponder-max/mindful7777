@@ -53,6 +53,7 @@ docs/uebersetzung-pruefliste.md) — Regeln: docs/mehrsprachigkeit.md
 | Kit | Formular-ID in assets/buch-config.js | Leser-Bonus: Double-Opt-in → Mail mit VIP-Passwort |
 | Throne | throne.com/mindful7777 | Wishlist / Support |
 | Discord | FFM-777 Server | Community |
+| Stripe + Cal.com | Konto „mindful7777“ (Stripe); Buchungslink in `assets/buch-config.js` → `buchung.fernsitzung` | Fernsitzungen online buchen und bezahlen (06.12.2026). Knopf „Fernsitzung buchen“ (`assets/termin-link.js`, `data-termin`) bleibt unsichtbar, bis der Link gesetzt ist. Preise nur auf der Buchungsseite, nicht auf mindful7777. Vor dem Freischalten: Datenschutz um Stripe/Cal.com ergänzen, Widerrufsbelehrung + Storno-Regel auf der Buchungsseite. Studio-Termine laufen über die Studio-Website. |
 | Telegram | Bot (Cloudflare Worker), Code: tools/telegram-bot/ | /start-Menü mit Links, DE/EN/FR/RU, speichert nichts |
 | Studio Stillpunkt | eigene Website (Repo `studio-stillpunkt`, privat, Adresse folgt) | Massage + Hypnose vor Ort in Frankfurt. Querverlinkung erwünscht (05.12.2026): Studio verlinkt Buch/Blog/Fernsitzungen; mindful7777 zeigt „Lieber vor Ort in Frankfurt?“ auf den Fernsitzungs-Seiten, sobald `studio.url` in `assets/buch-config.js` gesetzt ist (`assets/studio-link.js`). Keine Studio-Preise auf mindful7777. |
 
