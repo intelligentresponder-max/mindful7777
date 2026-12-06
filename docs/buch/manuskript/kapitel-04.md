@@ -8,7 +8,7 @@
 
 <!-- bild: buch-k04 -->
 
-„Ich fühle mich ruhiger“ ist ein guter Anfang. Aber Gefühle schwanken mit dem Wetter, dem Schlaf und dem letzten Gespräch. Wenn du wissen willst, ob dein Training wirkt, brauchst du etwas, das du vergleichen kannst. Dieses Kapitel gibt dir drei Messwerte, vom einfachsten bis zum genauesten, und zeigt dir, wie du in sieben Tagen deinen **Ausgangswert** bestimmst.
+„Ich fühle mich ruhiger“ ist ein guter Anfang. Aber Gefühle schwanken mit dem Wetter, dem Schlaf und dem letzten Gespräch. Wenn du wissen willst, ob dein Training wirkt, brauchst du etwas, das du vergleichen kannst. Dieses Kapitel gibt dir drei Messwerte, vom einfachsten bis zum genauesten. Und es zeigt dir, wie du in sieben Tagen deinen **Ausgangswert** bestimmst.
 
 <!-- icon: ruler -->
 ## Messwert 1: Anspannung von 1 bis 10
@@ -20,18 +20,18 @@ Das klingt beliebig, ist aber erstaunlich brauchbar, wenn du zwei Regeln einhäl
 <!-- icon: heart-pulse -->
 ## Messwert 2: Ruhepuls
 
-Der **Ruhepuls** ist die Zahl deiner Herzschläge pro Minute, wenn du völlig ruhig bist. Am aussagekräftigsten ist er morgens direkt nach dem Aufwachen, noch im Liegen, bevor du aufstehst oder aufs Handy schaust.
+Der **Ruhepuls** ist die Zahl deiner Herzschläge pro Minute, wenn du völlig ruhig bist. Am aussagekräftigsten ist er morgens direkt nach dem Aufwachen. Noch im Liegen. Bevor du aufstehst oder aufs Handy schaust.
 
 So misst du ihn ohne Gerät: zwei Finger an die Innenseite des Handgelenks, 30 Sekunden zählen, mal 2. Mit Smartwatch oder Brustgurt geht es automatisch.
 
-Wichtig: Der Ruhepuls ist sehr individuell. Wer viel Ausdauersport treibt, hat oft deutlich niedrigere Werte als untrainierte Menschen. Vergleiche dich deshalb nicht mit anderen, sondern nur mit dir selbst. Ein Ruhepuls, der über Wochen leicht sinkt, ist meist ein gutes Zeichen. Ein plötzlich erhöhter Ruhepuls am Morgen kann auf schlechten Schlaf, Alkohol am Vorabend, eine beginnende Erkältung oder hohe Belastung hinweisen.
+Wichtig: Der Ruhepuls ist sehr individuell. Wer viel Ausdauersport treibt, hat oft deutlich niedrigere Werte als untrainierte Menschen. Vergleiche dich deshalb nicht mit anderen, sondern nur mit dir selbst. Ein Ruhepuls, der über Wochen leicht sinkt, ist meist ein gutes Zeichen. Ist der Ruhepuls am Morgen plötzlich höher? Dann kann das an schlechtem Schlaf liegen. Oder an Alkohol, einer beginnenden Erkältung, hoher Belastung.
 
 <!-- icon: heart-pulse -->
 ## Messwert 3: Herzratenvariabilität (HRV)
 
 Dein Herz schlägt nicht wie ein Metronom. Der Abstand zwischen zwei Schlägen schwankt ständig um einige Millisekunden. Diese Schwankung heißt **Herzratenvariabilität**, kurz **HRV**.
 
-Eine höhere HRV bedeutet vereinfacht: Dein Nervensystem ist flexibel und der Parasympathikus, also auch dein Vagus-Nerv, hat genug Spielraum. Eine niedrige HRV kann bedeuten, dass dein System gerade stark beansprucht ist.
+Eine höhere HRV bedeutet vereinfacht: Dein Nervensystem ist flexibel. Der Parasympathikus, also auch dein Vagus-Nerv, hat genug Spielraum. Eine niedrige HRV kann bedeuten, dass dein System gerade stark beansprucht ist.
 
 Viele Wearables zeigen einen HRV-Wert an, oft als **RMSSD** in Millisekunden. Das ist eine gängige Kennzahl für die kurzfristigen Schwankungen, die stark vom Vagus-Nerv geprägt werden. Für dieses Buch gelten drei Regeln:
 
@@ -62,14 +62,14 @@ Am siebten Tag bildest du die Durchschnitte. Das sind deine Ausgangswerte. Schre
 <!-- icon: sliders-horizontal -->
 ## Was die Zahlen dir sagen und was nicht
 
-Messwerte sind Werkzeuge, keine Noten. Ein schlechter Tag mit niedriger HRV ist kein Versagen, sondern eine Information: Heute ist dein System beansprucht, also ist heute ein guter Tag für das Protokoll und ein schlechter Tag für zusätzliche Härte.
+Messwerte sind Werkzeuge, keine Noten. Ein Tag mit niedriger HRV ist kein Versagen. Er ist eine Information: Dein System ist heute beansprucht. Ein guter Tag für das Protokoll. Ein schlechter Tag für zusätzliche Härte.
 
 Zwei typische Fallen:
 
-- **Messen als Stress.** Wer jeden Morgen nervös auf die HRV schaut, misst am Ende vor allem die eigene Nervosität. Wenn du merkst, dass dich die Zahlen unruhig machen, miss eine Woche lang nur Anspannung 1–10 und lass das Wearable in der Schublade.
+- **Messen als Stress.** Wer jeden Morgen nervös auf die HRV schaut, misst am Ende vor allem die eigene Nervosität. Machen dich die Zahlen unruhig? Dann miss eine Woche lang nur Anspannung 1–10. Das Wearable bleibt in der Schublade.
 - **Ein Wert erklärt alles.** Keine einzelne Zahl beschreibt deinen Zustand vollständig. Schau auf das Muster aus allen drei Messwerten.
 
-Wenn deine Werte dauerhaft auffällig sind, etwa ein ungewöhnlich hoher Ruhepuls oder anhaltendes Herzstolpern, gehört das zu einer Ärztin oder einem Arzt, nicht in ein Trainingsbuch.
+Sind deine Werte dauerhaft auffällig? Etwa ein ungewöhnlich hoher Ruhepuls oder anhaltendes Herzstolpern? Dann gehört das zu einer Ärztin oder einem Arzt. Nicht in ein Trainingsbuch.
 
 <!-- icon: notebook-pen -->
 ## Ein Beispiel: die Ausgangswoche von Max
@@ -106,7 +106,7 @@ Wenn du ein Gerät benutzt, holst du mit ein paar Regeln deutlich bessere Daten 
 <!-- icon: ban -->
 ## Wenn du gar nicht messen willst
 
-Manche Menschen merken, dass Messen sie unter Druck setzt. Das ist ein guter Grund, es anders zu machen. Die Minimalversion dieses Buches funktioniert mit nur einer Zahl: **Anspannung von 1 bis 10, vor und nach dem Protokoll.** Dazu einmal pro Woche ein Satz: Wie war die Woche? Auch das ist eine Messung, und sie reicht, um nach drei Wochen einen Unterschied zu sehen.
+Manche Menschen merken, dass Messen sie unter Druck setzt. Das ist ein guter Grund, es anders zu machen. Die Minimalversion funktioniert mit nur einer Zahl: **Anspannung von 1 bis 10, vor und nach dem Protokoll.** Dazu einmal pro Woche ein Satz: Wie war die Woche? Auch das ist eine Messung, und sie reicht, um nach drei Wochen einen Unterschied zu sehen.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute

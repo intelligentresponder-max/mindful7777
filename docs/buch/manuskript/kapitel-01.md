@@ -17,20 +17,20 @@ Icons: Kommentar „icon: name“ über jeder Überschrift (docs/icons.md). Bild
 
 Mach es dir ganz bequem.
 
-Vielleicht hast du diesen Satz schon oft gehört. Von einer Stimme in einer App, in einem Kurs, vielleicht von dir selbst, abends, wenn der Kopf noch läuft und der Körper längst müde ist. Und vielleicht hast du dabei gemerkt: Der Satz allein reicht nicht. Du sitzt bequem, du liegst bequem, und trotzdem geht der Puls nicht runter. Die Gedanken drehen weiter. Der Tag ist vorbei, aber dein Nervensystem hat das noch nicht mitbekommen.
+Vielleicht hast du diesen Satz schon oft gehört. Von einer Stimme in einer App. In einem Kurs. Vielleicht von dir selbst, abends. Der Kopf läuft noch, der Körper ist längst müde. Und vielleicht hast du dabei gemerkt: Der Satz allein reicht nicht. Du sitzt bequem. Du liegst bequem. Trotzdem geht der Puls nicht runter. Die Gedanken drehen weiter. Der Tag ist vorbei, aber dein Nervensystem hat das noch nicht mitbekommen.
 
 Dieses Buch beginnt mit einer einfachen Beobachtung: **Ruhe lässt sich nicht befehlen. Aber sie lässt sich trainieren.**
 
-Nicht durch mehr Willenskraft. Nicht durch die perfekte Abendroutine mit zwölf Schritten. Sondern durch ein Prinzip, das seit über hundert Jahren erforscht ist und das du jeden Tag benutzt, ohne es zu merken: Dein Körper lernt Zusammenhänge. Und was er gelernt hat, ruft er später von selbst ab.
+Nicht durch mehr Willenskraft. Nicht durch die perfekte Abendroutine mit zwölf Schritten. Sondern durch ein Prinzip, das seit über hundert Jahren erforscht ist. Du benutzt es jeden Tag, ohne es zu merken: Dein Körper lernt Zusammenhänge. Und was er gelernt hat, ruft er später von selbst ab.
 
 <!-- icon: gauge -->
 ## Warum Entspannung auf Kommando so schlecht funktioniert
 
 Versuch einmal, dich zu zwingen, ruhig zu werden. Genau jetzt. Sag dir innerlich: „Entspann dich.“
 
-Bei den meisten Menschen passiert dabei wenig. Manchmal sogar das Gegenteil: Man beobachtet sich, prüft, ob es schon wirkt, und wird dabei eher wacher. Das liegt nicht an mangelnder Disziplin. Es liegt daran, wie unser Nervensystem gebaut ist.
+Bei den meisten Menschen passiert dabei wenig. Manchmal sogar das Gegenteil. Man beobachtet sich. Man prüft, ob es schon wirkt. Und wird dabei eher wacher. Das liegt nicht an mangelnder Disziplin. Es liegt daran, wie unser Nervensystem gebaut ist.
 
-Der Teil, der für Anspannung und Erholung zuständig ist, arbeitet weitgehend automatisch. Du kannst deinem Herzen nicht direkt sagen, dass es langsamer schlagen soll, so wie du deiner Hand sagen kannst, dass sie sich schließen soll. Herzschlag, Verdauung, Muskelspannung, die Weite der Pupillen: All das regelt ein System, das nicht auf Befehle hört, sondern auf **Signale**.
+Der Teil, der für Anspannung und Erholung zuständig ist, arbeitet weitgehend automatisch. Deiner Hand kannst du sagen: Schließ dich. Deinem Herzen kannst du nicht sagen: Schlag langsamer. Herzschlag, Verdauung, Muskelspannung, Pupillen: All das regelt ein eigenes System. Es hört nicht auf Befehle. Es hört auf **Signale**.
 
 Das ist keine schlechte Nachricht. Denn auf Signale reagiert dieses System sehr zuverlässig. Ein lauter Knall, und du bist in Sekundenbruchteilen hellwach. Der Geruch von Kaffee am Morgen, und irgendetwas in dir stellt sich auf den Tag ein. Die Melodie eines bestimmten Liedes, und du bist für einen Moment wieder in einem Sommer vor zehn Jahren.
 
@@ -41,15 +41,15 @@ Die Frage, um die es in diesem Buch geht, lautet deshalb nicht: Wie zwinge ich m
 <!-- icon: bell-ring -->
 ## Was Pawlow eigentlich gezeigt hat
 
-Iwan Pawlow war Physiologe in Sankt Petersburg. Bekannt wurde er zuerst nicht als Lernforscher, sondern für seine Arbeit über die Verdauung, für die er 1904 den Nobelpreis für Physiologie oder Medizin erhielt. Bei diesen Versuchen fiel ihm etwas auf, das eigentlich störte: Seine Versuchshunde begannen zu speicheln, bevor es überhaupt Futter gab. Schon die Schritte des Assistenten oder das Klappern der Schüsseln reichten.
+Iwan Pawlow war Physiologe in Sankt Petersburg. Bekannt wurde er zuerst durch seine Arbeit über die Verdauung. Dafür erhielt er 1904 den Nobelpreis für Physiologie oder Medizin. Bei diesen Versuchen störte ihn etwas. Seine Versuchshunde speichelten, bevor es überhaupt Futter gab. Schon die Schritte des Assistenten oder das Klappern der Schüsseln reichten.
 
-Pawlow machte aus dieser Störung ein Experiment. Er kündigte das Futter mit einem immer gleichen Reiz an. In der bekannten Erzählung ist es eine Glocke; in seinen Versuchen tauchen auch ein Metronom und ein Summer auf. Das Prinzip bleibt dasselbe:
+Pawlow machte aus dieser Störung ein Experiment. Er kündigte das Futter mit einem immer gleichen Reiz an. In der bekannten Erzählung ist es eine Glocke. In seinen Versuchen tauchen auch ein Metronom und ein Summer auf. Das Prinzip bleibt dasselbe:
 
 1. **Vorher** löst der Ton keine besondere Reaktion aus. Er ist ein neutraler Reiz.
 2. **Kopplung:** Der Ton erklingt wiederholt kurz bevor das Futter kommt.
 3. **Danach** reicht der Ton allein. Der Körper reagiert, als käme das Futter.
 
-Das klingt simpel, und das ist es auch. Gerade deshalb ist es so wirkungsvoll. Die **klassische Konditionierung** gehört zu den am besten belegten Lernprinzipien überhaupt. Sie funktioniert bei Tieren und bei Menschen, und sie funktioniert nicht nur bei Speichel, sondern bei vielen Reaktionen, die der Körper selbst regelt: bei Anspannung, bei Herzschlag, bei Wachheit und eben auch bei Ruhe.
+Das klingt simpel, und das ist es auch. Gerade deshalb ist es so wirkungsvoll. Die **klassische Konditionierung** gehört zu den am besten belegten Lernprinzipien überhaupt. Sie funktioniert bei Tieren und bei Menschen. Und nicht nur bei Speichel. Sie wirkt bei vielen Reaktionen, die der Körper selbst regelt: Anspannung, Herzschlag, Wachheit. Und eben auch Ruhe.
 
 <!-- bild: buch-d-reiz-reset -->
 
@@ -58,39 +58,39 @@ Das klingt simpel, und das ist es auch. Gerade deshalb ist es so wirkungsvoll. D
 
 Jetzt dreh den Gedanken einmal um.
 
-Wenn ein Ton Speichelfluss auslösen kann und ein Geräusch Schreck, dann kann ein bewusst gewähltes Signal auch Ruhe auslösen. Nicht als Einbildung, sondern als gelernte Antwort deines Nervensystems. Du baust dir einen Auslöser, der denselben Weg nimmt wie Pawlows Glocke: zuerst neutral, dann wiederholt gekoppelt, schließlich ein Schalter.
+Ein Ton kann Speichelfluss auslösen. Ein Geräusch kann Schreck auslösen. Dann kann ein gewähltes Signal auch Ruhe auslösen. Nicht als Einbildung, sondern als gelernte Antwort deines Nervensystems. Du baust dir einen Auslöser. Er nimmt denselben Weg wie Pawlows Glocke: erst neutral, dann gekoppelt, am Ende ein Schalter.
 
-In diesem Buch nennen wir so einen Schalter einen **Anker**, und den Zustand, den er auslöst, einen **Reset**: den Wechsel aus der Anspannung des Tages in einen ruhigen, klaren Zustand. Wie dieser Wechsel im Gehirn aussieht, beschreibt Kapitel 2. Welcher Nerv dabei die Hauptrolle spielt, Kapitel 3.
+In diesem Buch heißt dieser Schalter **Anker**. Der Zustand, den er auslöst, heißt **Reset**. Gemeint ist der Wechsel von der Anspannung des Tages in einen ruhigen, klaren Zustand. Wie dieser Wechsel im Gehirn aussieht, zeigt Kapitel 2. Welcher Nerv die Hauptrolle spielt, zeigt Kapitel 3.
 
 Der entscheidende Unterschied zu „Entspann dich“ ist dieser: Du musst den Reset nicht jedes Mal neu herstellen. Du übst ihn eine Zeit lang bewusst, mit Atmung und mit voller Aufmerksamkeit. Danach übernimmt der Anker einen Teil der Arbeit. Aus einer Übung wird ein Reflex.
 
-Darin steckt auch das Versprechen, das der Untertitel dieses Buches macht: Ruhe in 90 Sekunden. Diese 90 Sekunden sind kein Zaubertrick. Sie sind das Ergebnis von Wiederholung. Am Anfang dauert der Weg in die Ruhe länger. Mit jeder Kopplung wird er kürzer, weil dein Körper den Zusammenhang besser kennt.
+Darin steckt auch das Versprechen dieses Buches: ein Reset in etwa 90 Sekunden. Diese 90 Sekunden sind kein Zaubertrick. Sie sind das Ergebnis von Wiederholung. Am Anfang dauert der Weg in die Ruhe länger. Mit jeder Kopplung wird er kürzer. Dein Körper kennt den Zusammenhang immer besser.
 
 <!-- icon: anchor -->
 ## Was einen guten Anker ausmacht
 
-Nicht jedes Signal eignet sich gleich gut. Ein Anker funktioniert umso besser, je klarer er sich vom Rest deines Tages abhebt. Vier Eigenschaften haben sich bewährt:
+Nicht jedes Signal eignet sich gleich gut. Je klarer sich ein Anker vom Alltag abhebt, desto besser wirkt er. Vier Eigenschaften haben sich bewährt:
 
 - **Immer gleich.** Dieselbe Bewegung, dasselbe Material, dieselbe Reihenfolge. Je weniger Variation, desto schneller lernt der Körper die Verbindung.
 - **Eindeutig.** Der Anker sollte im Alltag nicht ständig nebenbei vorkommen. Ein Signal, das du zwanzigmal am Tag ohne Ruhe erlebst, verliert seine Bedeutung.
 - **Körperlich spürbar.** Eine Geste, die du fühlst, prägt sich stärker ein als ein Gedanke. Langsamkeit hilft: Was du bewusst langsam tust, bekommt deine volle Aufmerksamkeit.
 - **Jederzeit verfügbar.** Ein guter Anker braucht kein Studio und kein Gerät. Du hast ihn dabei, wenn du ihn brauchst.
 
-Das Protokoll, das dieses Buch Schritt für Schritt aufbaut, nutzt dafür eine sehr alltägliche Geste: das langsame Ausziehen einer Socke. Sie ist immer gleich, sie ist eindeutig, du spürst sie auf der Haut, und sie gehört ohnehin zum Feierabend. Deshalb heißt es **Sock-Anchor-Protokoll**. Wenn dir eine andere Geste besser passt, etwa ein Armband oder ein bestimmter Griff, funktioniert das Prinzip genauso. Wie du deinen Anker auswählst, zeigt Kapitel 5.
+Das Protokoll in diesem Buch nutzt eine alltägliche Geste: das langsame Ausziehen einer Socke. Sie ist immer gleich. Sie ist eindeutig. Du spürst sie auf der Haut. Und sie gehört ohnehin zum Feierabend. Deshalb heißt es **Sock-Anchor-Protokoll**. Passt dir eine andere Geste besser, etwa ein Armband? Dann funktioniert das Prinzip genauso. Wie du deinen Anker auswählst, zeigt Kapitel 5.
 
 <!-- icon: ruler -->
 ## Messbar statt geglaubt
 
-Vielleicht fragst du dich an dieser Stelle, woran du merkst, ob das bei dir wirkt. Eine berechtigte Frage. Dieses Buch arbeitet mit **Protokollen statt Glaubenssätzen**: Du musst nichts glauben, du kannst es prüfen.
+Woran merkst du, ob das bei dir wirkt? Eine berechtigte Frage. Dieses Buch arbeitet mit **Protokollen statt Glaubenssätzen**. Du musst nichts glauben. Du kannst es prüfen.
 
-Die einfachste Messung kostet nichts: Wie angespannt fühlst du dich gerade, auf einer Skala von 1 bis 10? Das notierst du vor und nach jeder Übung. Wer genauer messen will, nutzt Ruhepuls und Herzratenvariabilität (HRV), die viele Smartwatches und Brustgurte anzeigen. Kapitel 4 erklärt, wie du deinen Ausgangswert bestimmst und was die Zahlen bedeuten. Ab dann siehst du schwarz auf weiß, ob dein Anker stärker wird.
+Die einfachste Messung kostet nichts. Wie angespannt bist du gerade, auf einer Skala von 1 bis 10? Das notierst du vor und nach jeder Übung. Wer genauer messen will, nutzt Ruhepuls und Herzratenvariabilität (HRV). Viele Smartwatches und Brustgurte zeigen beides an. Kapitel 4 erklärt, wie du deinen Ausgangswert bestimmst und was die Zahlen bedeuten. Ab dann siehst du schwarz auf weiß, ob dein Anker stärker wird.
 
 <!-- icon: shield-alert -->
 ## Was dieses Buch ist und was nicht
 
-Dieses Buch ist ein Trainingsbuch für mehr Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Behandlung. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest oder akut belastet bist, sprich bitte zuerst mit einer Fachperson. Kostenlos und rund um die Uhr erreichst du die Telefonseelsorge in Deutschland unter 0800 111 0 111, in Österreich unter 142 und in der Schweiz die Dargebotene Hand unter 143.
+Dieses Buch ist ein Trainingsbuch für mehr Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Behandlung. Hast du eine diagnostizierte psychische Erkrankung oder bist du akut belastet? Dann sprich bitte zuerst mit einer Fachperson. Hilfe gibt es kostenlos und rund um die Uhr: Telefonseelsorge Deutschland 0800 111 0 111, Österreich 142, Schweiz (Dargebotene Hand) 143.
 
-Jede Übung in diesem Buch ist ein Angebot. Du entscheidest, was du ausprobierst, und du kannst jede Übung jederzeit beenden: Augen öffnen, normal weiteratmen, fertig.
+Jede Übung in diesem Buch ist ein Angebot. Du entscheidest, was du ausprobierst. Du kannst jede Übung jederzeit beenden: Augen öffnen, normal weiteratmen, fertig.
 
 <!-- icon: footprints -->
 ## Wie du mit diesem Buch arbeitest
@@ -107,13 +107,13 @@ Mehr nicht. Du brauchst für dieses Kapitel weder Socke noch Smartwatch. Nur ein
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
-- [ ] Nimm dir heute Abend zwei Minuten und schreib drei Momente des Tages auf, in denen du angespannt warst.
-- [ ] Notiere zu jedem Moment: Was hat dich wieder heruntergebracht, falls überhaupt etwas? (Ein Geräusch, ein Ort, eine Bewegung, ein Mensch?)
-- [ ] Schau auf deine Liste: Gibt es ein Signal, das bei dir schon jetzt eine kleine Ruhe auslöst? Das ist dein erster Hinweis darauf, dass dein Körper bereits Anker kennt.
+- [ ] Nimm dir heute Abend zwei Minuten. Schreib drei Momente auf, in denen du angespannt warst.
+- [ ] Notiere zu jedem Moment: Was hat dich wieder heruntergebracht? Ein Geräusch, ein Ort, eine Bewegung, ein Mensch?
+- [ ] Schau auf deine Liste. Gibt es ein Signal, das schon jetzt etwas Ruhe auslöst? Dann kennt dein Körper bereits Anker.
 
 <!-- icon: ruler -->
 ### Messpunkt
 
-- **Anspannung von 1 bis 10**, heute Abend vor dem Schlafengehen. Trag den Wert in die erste Zeile der HRV-Tabelle im Anhang ein (Spalte „Anspannung“). Das ist dein erster Ausgangspunkt. In Kapitel 4 kommen Ruhepuls und HRV dazu.
+- **Anspannung von 1 bis 10**, heute Abend vor dem Schlafengehen. Trag den Wert in die erste Zeile der HRV-Tabelle im Anhang ein, Spalte „Anspannung“. Das ist dein Ausgangspunkt. In Kapitel 4 kommen Ruhepuls und HRV dazu.
 
 <!-- Ende Kapitel 1 · Überleitung zu Kapitel 2: „Was passiert in deinem Kopf, wenn der Reset einsetzt? Dein Gehirn schaltet um, und dieses Umschalten lässt sich messen.“ -->

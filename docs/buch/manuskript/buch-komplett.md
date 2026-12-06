@@ -11,7 +11,7 @@ Satz: erste Doppelseite, drei Spalten nebeneinander. Kurzfassung für den Rücku
 
 Ich habe lange geglaubt, Ruhe sei eine Frage des Charakters. Manche Menschen haben sie, andere nicht. Dann habe ich gelernt, dass Ruhe auch eine Reaktion ist, die der Körper lernen kann. So wie er lernt, beim Klingeln des Weckers aufzuwachen.
 
-Dieses Buch ist kein Versprechen, dass dein Leben stiller wird. Es ist ein Protokoll. Es zeigt dir, wie du mit Atmung, einem festen Anker und dem Vagus-Nerv einen Reset aufbaust, den du in etwa 90 Sekunden abrufen kannst. Messbar, wiederholbar, ohne Glaubenssätze.
+Dieses Buch ist kein Versprechen, dass dein Leben stiller wird. Es ist ein Protokoll. Es zeigt dir, wie du einen Reset aufbaust. Mit Atmung, einem festen Anker und dem Vagus-Nerv. Abrufbar in etwa 90 Sekunden. Messbar, wiederholbar, ohne Glaubenssätze.
 
 Mach es dir ganz bequem. Und dann fang an.
 
@@ -20,9 +20,9 @@ Mach es dir ganz bequem. Und dann fang an.
 <!-- icon: book-open -->
 ## English
 
-For a long time I believed calm was a matter of character. Some people have it, others don't. Then I learned that calm is also a response the body can learn, just as it learns to wake up when the alarm rings.
+For a long time I believed calm was a matter of character. Some people have it, others don't. Then I learned that calm is also a response. The body can learn it, just as it learns to wake up when the alarm rings.
 
-This book does not promise a quieter life. It is a protocol. It shows you how to build a reset with breathing, a fixed anchor and the vagus nerve, one you can call up in about 90 seconds. Measurable, repeatable, no belief required.
+This book does not promise a quieter life. It is a protocol. It shows you how to build a reset. With breathing, a fixed anchor and the vagus nerve. Ready in about 90 seconds. Measurable, repeatable, no belief required.
 
 Make yourself comfortable. Then begin.
 
@@ -31,9 +31,9 @@ Make yourself comfortable. Then begin.
 <!-- icon: book-open -->
 ## Français
 
-Longtemps, j'ai cru que le calme était une question de caractère. Certains l'ont, d'autres non. Puis j'ai appris que le calme est aussi une réaction que le corps peut apprendre, comme il apprend à se réveiller quand le réveil sonne.
+Longtemps, j'ai cru que le calme était une question de caractère. Certains l'ont, d'autres non. Puis j'ai appris que le calme est aussi une réaction. Le corps peut l'apprendre, comme il apprend à se réveiller quand le réveil sonne.
 
-Ce livre ne promet pas une vie plus silencieuse. C'est un protocole. Il te montre comment construire un reset avec la respiration, un ancrage fixe et le nerf vague, que tu peux activer en 90 secondes environ. Mesurable, reproductible, sans croyance.
+Ce livre ne promet pas une vie plus silencieuse. C'est un protocole. Il te montre comment construire un reset. Avec la respiration, un ancrage fixe et le nerf vague. Prêt en 90 secondes environ. Mesurable, reproductible, sans croyance.
 
 Installe-toi confortablement. Puis commence.
 
@@ -64,12 +64,12 @@ Englische Fassung: docs/buch/en/reset-on-demand-skripte-en.md -->
 
 <!-- bild: VORWORT-01 -->
 
-Dieser Prolog ist dein erstes Protokoll: ein Pre-Talk, der dich in etwa 3 Minuten von Beta (13–30 Hz) Richtung Alpha bringt. Lies langsam. Atme mit.
+Dieser Prolog ist dein erstes Protokoll. Ein Pre-Talk von etwa 3 Minuten. Er bringt dich von Beta (13–30 Hz) Richtung Alpha. Lies langsam. Atme mit.
 
 <!-- icon: brain -->
 ### Trance ist Alltag
 
-Fokussierte Trance kennst du längst: beim Autofahren auf einer langen Strecke, vor dem Bildschirm, im Flow bei der Arbeit. Dein Gehirn wechselt ständig den Zustand. Hypnose macht diesen Wechsel nur reproduzierbar – on demand.
+Fokussierte Trance kennst du längst. Auf einer langen Autofahrt. Vor dem Bildschirm. Im Flow bei der Arbeit. Dein Gehirn wechselt ständig den Zustand. Hypnose macht diesen Wechsel nur reproduzierbar – on demand.
 
 <!-- icon: sliders-horizontal -->
 ### Der Regler steht auf 10
@@ -128,20 +128,20 @@ Icons: Kommentar „icon: name“ über jeder Überschrift (docs/icons.md). Bild
 
 Mach es dir ganz bequem.
 
-Vielleicht hast du diesen Satz schon oft gehört. Von einer Stimme in einer App, in einem Kurs, vielleicht von dir selbst, abends, wenn der Kopf noch läuft und der Körper längst müde ist. Und vielleicht hast du dabei gemerkt: Der Satz allein reicht nicht. Du sitzt bequem, du liegst bequem, und trotzdem geht der Puls nicht runter. Die Gedanken drehen weiter. Der Tag ist vorbei, aber dein Nervensystem hat das noch nicht mitbekommen.
+Vielleicht hast du diesen Satz schon oft gehört. Von einer Stimme in einer App. In einem Kurs. Vielleicht von dir selbst, abends. Der Kopf läuft noch, der Körper ist längst müde. Und vielleicht hast du dabei gemerkt: Der Satz allein reicht nicht. Du sitzt bequem. Du liegst bequem. Trotzdem geht der Puls nicht runter. Die Gedanken drehen weiter. Der Tag ist vorbei, aber dein Nervensystem hat das noch nicht mitbekommen.
 
 Dieses Buch beginnt mit einer einfachen Beobachtung: **Ruhe lässt sich nicht befehlen. Aber sie lässt sich trainieren.**
 
-Nicht durch mehr Willenskraft. Nicht durch die perfekte Abendroutine mit zwölf Schritten. Sondern durch ein Prinzip, das seit über hundert Jahren erforscht ist und das du jeden Tag benutzt, ohne es zu merken: Dein Körper lernt Zusammenhänge. Und was er gelernt hat, ruft er später von selbst ab.
+Nicht durch mehr Willenskraft. Nicht durch die perfekte Abendroutine mit zwölf Schritten. Sondern durch ein Prinzip, das seit über hundert Jahren erforscht ist. Du benutzt es jeden Tag, ohne es zu merken: Dein Körper lernt Zusammenhänge. Und was er gelernt hat, ruft er später von selbst ab.
 
 <!-- icon: gauge -->
 ## Warum Entspannung auf Kommando so schlecht funktioniert
 
 Versuch einmal, dich zu zwingen, ruhig zu werden. Genau jetzt. Sag dir innerlich: „Entspann dich.“
 
-Bei den meisten Menschen passiert dabei wenig. Manchmal sogar das Gegenteil: Man beobachtet sich, prüft, ob es schon wirkt, und wird dabei eher wacher. Das liegt nicht an mangelnder Disziplin. Es liegt daran, wie unser Nervensystem gebaut ist.
+Bei den meisten Menschen passiert dabei wenig. Manchmal sogar das Gegenteil. Man beobachtet sich. Man prüft, ob es schon wirkt. Und wird dabei eher wacher. Das liegt nicht an mangelnder Disziplin. Es liegt daran, wie unser Nervensystem gebaut ist.
 
-Der Teil, der für Anspannung und Erholung zuständig ist, arbeitet weitgehend automatisch. Du kannst deinem Herzen nicht direkt sagen, dass es langsamer schlagen soll, so wie du deiner Hand sagen kannst, dass sie sich schließen soll. Herzschlag, Verdauung, Muskelspannung, die Weite der Pupillen: All das regelt ein System, das nicht auf Befehle hört, sondern auf **Signale**.
+Der Teil, der für Anspannung und Erholung zuständig ist, arbeitet weitgehend automatisch. Deiner Hand kannst du sagen: Schließ dich. Deinem Herzen kannst du nicht sagen: Schlag langsamer. Herzschlag, Verdauung, Muskelspannung, Pupillen: All das regelt ein eigenes System. Es hört nicht auf Befehle. Es hört auf **Signale**.
 
 Das ist keine schlechte Nachricht. Denn auf Signale reagiert dieses System sehr zuverlässig. Ein lauter Knall, und du bist in Sekundenbruchteilen hellwach. Der Geruch von Kaffee am Morgen, und irgendetwas in dir stellt sich auf den Tag ein. Die Melodie eines bestimmten Liedes, und du bist für einen Moment wieder in einem Sommer vor zehn Jahren.
 
@@ -152,15 +152,15 @@ Die Frage, um die es in diesem Buch geht, lautet deshalb nicht: Wie zwinge ich m
 <!-- icon: bell-ring -->
 ## Was Pawlow eigentlich gezeigt hat
 
-Iwan Pawlow war Physiologe in Sankt Petersburg. Bekannt wurde er zuerst nicht als Lernforscher, sondern für seine Arbeit über die Verdauung, für die er 1904 den Nobelpreis für Physiologie oder Medizin erhielt. Bei diesen Versuchen fiel ihm etwas auf, das eigentlich störte: Seine Versuchshunde begannen zu speicheln, bevor es überhaupt Futter gab. Schon die Schritte des Assistenten oder das Klappern der Schüsseln reichten.
+Iwan Pawlow war Physiologe in Sankt Petersburg. Bekannt wurde er zuerst durch seine Arbeit über die Verdauung. Dafür erhielt er 1904 den Nobelpreis für Physiologie oder Medizin. Bei diesen Versuchen störte ihn etwas. Seine Versuchshunde speichelten, bevor es überhaupt Futter gab. Schon die Schritte des Assistenten oder das Klappern der Schüsseln reichten.
 
-Pawlow machte aus dieser Störung ein Experiment. Er kündigte das Futter mit einem immer gleichen Reiz an. In der bekannten Erzählung ist es eine Glocke; in seinen Versuchen tauchen auch ein Metronom und ein Summer auf. Das Prinzip bleibt dasselbe:
+Pawlow machte aus dieser Störung ein Experiment. Er kündigte das Futter mit einem immer gleichen Reiz an. In der bekannten Erzählung ist es eine Glocke. In seinen Versuchen tauchen auch ein Metronom und ein Summer auf. Das Prinzip bleibt dasselbe:
 
 1. **Vorher** löst der Ton keine besondere Reaktion aus. Er ist ein neutraler Reiz.
 2. **Kopplung:** Der Ton erklingt wiederholt kurz bevor das Futter kommt.
 3. **Danach** reicht der Ton allein. Der Körper reagiert, als käme das Futter.
 
-Das klingt simpel, und das ist es auch. Gerade deshalb ist es so wirkungsvoll. Die **klassische Konditionierung** gehört zu den am besten belegten Lernprinzipien überhaupt. Sie funktioniert bei Tieren und bei Menschen, und sie funktioniert nicht nur bei Speichel, sondern bei vielen Reaktionen, die der Körper selbst regelt: bei Anspannung, bei Herzschlag, bei Wachheit und eben auch bei Ruhe.
+Das klingt simpel, und das ist es auch. Gerade deshalb ist es so wirkungsvoll. Die **klassische Konditionierung** gehört zu den am besten belegten Lernprinzipien überhaupt. Sie funktioniert bei Tieren und bei Menschen. Und nicht nur bei Speichel. Sie wirkt bei vielen Reaktionen, die der Körper selbst regelt: Anspannung, Herzschlag, Wachheit. Und eben auch Ruhe.
 
 <!-- bild: buch-d-reiz-reset -->
 
@@ -169,39 +169,39 @@ Das klingt simpel, und das ist es auch. Gerade deshalb ist es so wirkungsvoll. D
 
 Jetzt dreh den Gedanken einmal um.
 
-Wenn ein Ton Speichelfluss auslösen kann und ein Geräusch Schreck, dann kann ein bewusst gewähltes Signal auch Ruhe auslösen. Nicht als Einbildung, sondern als gelernte Antwort deines Nervensystems. Du baust dir einen Auslöser, der denselben Weg nimmt wie Pawlows Glocke: zuerst neutral, dann wiederholt gekoppelt, schließlich ein Schalter.
+Ein Ton kann Speichelfluss auslösen. Ein Geräusch kann Schreck auslösen. Dann kann ein gewähltes Signal auch Ruhe auslösen. Nicht als Einbildung, sondern als gelernte Antwort deines Nervensystems. Du baust dir einen Auslöser. Er nimmt denselben Weg wie Pawlows Glocke: erst neutral, dann gekoppelt, am Ende ein Schalter.
 
-In diesem Buch nennen wir so einen Schalter einen **Anker**, und den Zustand, den er auslöst, einen **Reset**: den Wechsel aus der Anspannung des Tages in einen ruhigen, klaren Zustand. Wie dieser Wechsel im Gehirn aussieht, beschreibt Kapitel 2. Welcher Nerv dabei die Hauptrolle spielt, Kapitel 3.
+In diesem Buch heißt dieser Schalter **Anker**. Der Zustand, den er auslöst, heißt **Reset**. Gemeint ist der Wechsel von der Anspannung des Tages in einen ruhigen, klaren Zustand. Wie dieser Wechsel im Gehirn aussieht, zeigt Kapitel 2. Welcher Nerv die Hauptrolle spielt, zeigt Kapitel 3.
 
 Der entscheidende Unterschied zu „Entspann dich“ ist dieser: Du musst den Reset nicht jedes Mal neu herstellen. Du übst ihn eine Zeit lang bewusst, mit Atmung und mit voller Aufmerksamkeit. Danach übernimmt der Anker einen Teil der Arbeit. Aus einer Übung wird ein Reflex.
 
-Darin steckt auch das Versprechen, das der Untertitel dieses Buches macht: Ruhe in 90 Sekunden. Diese 90 Sekunden sind kein Zaubertrick. Sie sind das Ergebnis von Wiederholung. Am Anfang dauert der Weg in die Ruhe länger. Mit jeder Kopplung wird er kürzer, weil dein Körper den Zusammenhang besser kennt.
+Darin steckt auch das Versprechen dieses Buches: ein Reset in etwa 90 Sekunden. Diese 90 Sekunden sind kein Zaubertrick. Sie sind das Ergebnis von Wiederholung. Am Anfang dauert der Weg in die Ruhe länger. Mit jeder Kopplung wird er kürzer. Dein Körper kennt den Zusammenhang immer besser.
 
 <!-- icon: anchor -->
 ## Was einen guten Anker ausmacht
 
-Nicht jedes Signal eignet sich gleich gut. Ein Anker funktioniert umso besser, je klarer er sich vom Rest deines Tages abhebt. Vier Eigenschaften haben sich bewährt:
+Nicht jedes Signal eignet sich gleich gut. Je klarer sich ein Anker vom Alltag abhebt, desto besser wirkt er. Vier Eigenschaften haben sich bewährt:
 
 - **Immer gleich.** Dieselbe Bewegung, dasselbe Material, dieselbe Reihenfolge. Je weniger Variation, desto schneller lernt der Körper die Verbindung.
 - **Eindeutig.** Der Anker sollte im Alltag nicht ständig nebenbei vorkommen. Ein Signal, das du zwanzigmal am Tag ohne Ruhe erlebst, verliert seine Bedeutung.
 - **Körperlich spürbar.** Eine Geste, die du fühlst, prägt sich stärker ein als ein Gedanke. Langsamkeit hilft: Was du bewusst langsam tust, bekommt deine volle Aufmerksamkeit.
 - **Jederzeit verfügbar.** Ein guter Anker braucht kein Studio und kein Gerät. Du hast ihn dabei, wenn du ihn brauchst.
 
-Das Protokoll, das dieses Buch Schritt für Schritt aufbaut, nutzt dafür eine sehr alltägliche Geste: das langsame Ausziehen einer Socke. Sie ist immer gleich, sie ist eindeutig, du spürst sie auf der Haut, und sie gehört ohnehin zum Feierabend. Deshalb heißt es **Sock-Anchor-Protokoll**. Wenn dir eine andere Geste besser passt, etwa ein Armband oder ein bestimmter Griff, funktioniert das Prinzip genauso. Wie du deinen Anker auswählst, zeigt Kapitel 5.
+Das Protokoll in diesem Buch nutzt eine alltägliche Geste: das langsame Ausziehen einer Socke. Sie ist immer gleich. Sie ist eindeutig. Du spürst sie auf der Haut. Und sie gehört ohnehin zum Feierabend. Deshalb heißt es **Sock-Anchor-Protokoll**. Passt dir eine andere Geste besser, etwa ein Armband? Dann funktioniert das Prinzip genauso. Wie du deinen Anker auswählst, zeigt Kapitel 5.
 
 <!-- icon: ruler -->
 ## Messbar statt geglaubt
 
-Vielleicht fragst du dich an dieser Stelle, woran du merkst, ob das bei dir wirkt. Eine berechtigte Frage. Dieses Buch arbeitet mit **Protokollen statt Glaubenssätzen**: Du musst nichts glauben, du kannst es prüfen.
+Woran merkst du, ob das bei dir wirkt? Eine berechtigte Frage. Dieses Buch arbeitet mit **Protokollen statt Glaubenssätzen**. Du musst nichts glauben. Du kannst es prüfen.
 
-Die einfachste Messung kostet nichts: Wie angespannt fühlst du dich gerade, auf einer Skala von 1 bis 10? Das notierst du vor und nach jeder Übung. Wer genauer messen will, nutzt Ruhepuls und Herzratenvariabilität (HRV), die viele Smartwatches und Brustgurte anzeigen. Kapitel 4 erklärt, wie du deinen Ausgangswert bestimmst und was die Zahlen bedeuten. Ab dann siehst du schwarz auf weiß, ob dein Anker stärker wird.
+Die einfachste Messung kostet nichts. Wie angespannt bist du gerade, auf einer Skala von 1 bis 10? Das notierst du vor und nach jeder Übung. Wer genauer messen will, nutzt Ruhepuls und Herzratenvariabilität (HRV). Viele Smartwatches und Brustgurte zeigen beides an. Kapitel 4 erklärt, wie du deinen Ausgangswert bestimmst und was die Zahlen bedeuten. Ab dann siehst du schwarz auf weiß, ob dein Anker stärker wird.
 
 <!-- icon: shield-alert -->
 ## Was dieses Buch ist und was nicht
 
-Dieses Buch ist ein Trainingsbuch für mehr Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Behandlung. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest oder akut belastet bist, sprich bitte zuerst mit einer Fachperson. Kostenlos und rund um die Uhr erreichst du die Telefonseelsorge in Deutschland unter 0800 111 0 111, in Österreich unter 142 und in der Schweiz die Dargebotene Hand unter 143.
+Dieses Buch ist ein Trainingsbuch für mehr Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Behandlung. Hast du eine diagnostizierte psychische Erkrankung oder bist du akut belastet? Dann sprich bitte zuerst mit einer Fachperson. Hilfe gibt es kostenlos und rund um die Uhr: Telefonseelsorge Deutschland 0800 111 0 111, Österreich 142, Schweiz (Dargebotene Hand) 143.
 
-Jede Übung in diesem Buch ist ein Angebot. Du entscheidest, was du ausprobierst, und du kannst jede Übung jederzeit beenden: Augen öffnen, normal weiteratmen, fertig.
+Jede Übung in diesem Buch ist ein Angebot. Du entscheidest, was du ausprobierst. Du kannst jede Übung jederzeit beenden: Augen öffnen, normal weiteratmen, fertig.
 
 <!-- icon: footprints -->
 ## Wie du mit diesem Buch arbeitest
@@ -218,14 +218,14 @@ Mehr nicht. Du brauchst für dieses Kapitel weder Socke noch Smartwatch. Nur ein
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
-- [ ] Nimm dir heute Abend zwei Minuten und schreib drei Momente des Tages auf, in denen du angespannt warst.
-- [ ] Notiere zu jedem Moment: Was hat dich wieder heruntergebracht, falls überhaupt etwas? (Ein Geräusch, ein Ort, eine Bewegung, ein Mensch?)
-- [ ] Schau auf deine Liste: Gibt es ein Signal, das bei dir schon jetzt eine kleine Ruhe auslöst? Das ist dein erster Hinweis darauf, dass dein Körper bereits Anker kennt.
+- [ ] Nimm dir heute Abend zwei Minuten. Schreib drei Momente auf, in denen du angespannt warst.
+- [ ] Notiere zu jedem Moment: Was hat dich wieder heruntergebracht? Ein Geräusch, ein Ort, eine Bewegung, ein Mensch?
+- [ ] Schau auf deine Liste. Gibt es ein Signal, das schon jetzt etwas Ruhe auslöst? Dann kennt dein Körper bereits Anker.
 
 <!-- icon: ruler -->
 ### Messpunkt
 
-- **Anspannung von 1 bis 10**, heute Abend vor dem Schlafengehen. Trag den Wert in die erste Zeile der HRV-Tabelle im Anhang ein (Spalte „Anspannung“). Das ist dein erster Ausgangspunkt. In Kapitel 4 kommen Ruhepuls und HRV dazu.
+- **Anspannung von 1 bis 10**, heute Abend vor dem Schlafengehen. Trag den Wert in die erste Zeile der HRV-Tabelle im Anhang ein, Spalte „Anspannung“. Das ist dein Ausgangspunkt. In Kapitel 4 kommen Ruhepuls und HRV dazu.
 
 <!-- Ende Kapitel 1 · Überleitung zu Kapitel 2: „Was passiert in deinem Kopf, wenn der Reset einsetzt? Dein Gehirn schaltet um, und dieses Umschalten lässt sich messen.“ -->
 
@@ -240,7 +240,7 @@ Mehr nicht. Du brauchst für dieses Kapitel weder Socke noch Smartwatch. Nur ein
 
 Dein Gehirn ist nie still. Auch jetzt, während du diese Zeile liest, feuern Milliarden Nervenzellen in wechselnden Mustern. Wenn viele von ihnen im gleichen Takt arbeiten, entsteht ein Rhythmus, den man von außen messen kann. Diese Rhythmen nennt man **Gehirnwellen**.
 
-Gemessen werden sie mit dem **EEG**, der Elektroenzephalografie: Elektroden auf der Kopfhaut zeichnen winzige Spannungsschwankungen auf. Der deutsche Psychiater Hans Berger hat diese Methode in den 1920er-Jahren am Menschen entwickelt und dabei etwas Bemerkenswertes beobachtet. Sobald seine Versuchspersonen die Augen schlossen und zur Ruhe kamen, tauchte ein gleichmäßiger, langsamerer Rhythmus auf. Öffneten sie die Augen oder rechneten im Kopf, verschwand er wieder.
+Gemessen werden sie mit dem **EEG**, der Elektroenzephalografie: Elektroden auf der Kopfhaut zeichnen winzige Spannungsschwankungen auf. Der deutsche Psychiater Hans Berger entwickelte diese Methode in den 1920er-Jahren. Dabei beobachtete er etwas Bemerkenswertes. Sobald seine Versuchspersonen die Augen schlossen und zur Ruhe kamen, tauchte ein gleichmäßiger, langsamerer Rhythmus auf. Öffneten sie die Augen oder rechneten im Kopf, verschwand er wieder.
 
 Das ist im Kern die Idee dieses Kapitels: **Dein Zustand hat einen Takt.** Und dieser Takt verändert sich, wenn du umschaltest.
 
@@ -261,7 +261,7 @@ Zwei Dinge sind wichtig, damit du diese Tabelle richtig liest. Erstens: Dein Geh
 <!-- icon: gauge -->
 ## Das Problem ist nicht Beta, sondern Beta ohne Pause
 
-Ein typischer Tag eines High-Performers sieht so aus: Wecker, Nachrichten, Mails, Meetings, Entscheidungen, Sport mit Pulsuhr, abends noch kurz aufs Handy. Das Nervensystem läuft dabei fast durchgehend im Leistungsmodus. Der Körper ist darauf eingestellt, zu reagieren.
+Ein typischer Tag eines High-Performers: Wecker, Nachrichten, Mails, Meetings. Entscheidungen. Sport mit Pulsuhr. Abends noch kurz aufs Handy. Das Nervensystem läuft dabei fast durchgehend im Leistungsmodus. Der Körper ist darauf eingestellt, zu reagieren.
 
 Das funktioniert eine Weile erstaunlich gut. Aber irgendwann zeigt sich die Rechnung: Der Kopf schaltet abends nicht ab. Der Schlaf ist kürzer oder flacher. Kleinigkeiten reizen schneller. Erholung fühlt sich an wie eine weitere Aufgabe auf der Liste.
 
@@ -270,25 +270,25 @@ Der Grund ist selten zu viel Leistung. Der Grund ist zu wenig **Wechsel**. Ein M
 <!-- icon: rotate-ccw -->
 ## Was beim Umschalten passiert
 
-Der Weg von Beta nach Theta ist kein Schalter, der klickt. Er ist eher eine Treppe. Wenn du dich hinsetzt, die Augen schließt und langsamer atmest, nimmt zunächst der Anteil an Alpha zu. Die Aufmerksamkeit wird weicher, Geräusche rücken in den Hintergrund. Bleibst du in diesem Zustand, ohne einzuschlafen, kann der Anteil an Theta steigen: Bilder tauchen auf, das Zeitgefühl verändert sich, der Körper fühlt sich schwer oder sehr weit an.
+Der Weg von Beta nach Theta ist kein Schalter, der klickt. Er ist eher eine Treppe. Wenn du dich hinsetzt, die Augen schließt und langsamer atmest, nimmt zunächst der Anteil an Alpha zu. Die Aufmerksamkeit wird weicher, Geräusche rücken in den Hintergrund. Bleibst du in diesem Zustand, ohne einzuschlafen, kann der Anteil an Theta steigen. Bilder tauchen auf. Das Zeitgefühl verändert sich. Der Körper fühlt sich schwer oder sehr weit an.
 
-Viele Menschen kennen diesen Zustand, ohne ihn zu benennen. Kurz vor dem Einschlafen, auf einer langen Autofahrt als Beifahrer, beim Blick aus dem Zugfenster, in einer guten Massage. Es ist der Moment, in dem du noch da bist, aber nicht mehr steuerst.
+Viele Menschen kennen diesen Zustand, ohne ihn zu benennen. Kurz vor dem Einschlafen. Als Beifahrer auf einer langen Fahrt. Beim Blick aus dem Zugfenster. In einer guten Massage. Es ist der Moment, in dem du noch da bist, aber nicht mehr steuerst.
 
-In diesem Buch nennen wir den bewussten Weg dorthin die **Brainwave-Transition**: den Übergang von der schnellen, nach außen gerichteten Aktivität in einen langsameren, nach innen gerichteten Zustand.
+Den bewussten Weg dorthin nennen wir **Brainwave-Transition**. Gemeint ist der Übergang von schneller, nach außen gerichteter Aktivität in einen langsamen, nach innen gerichteten Zustand.
 
 <!-- icon: anchor -->
 ## Warum gerade dieser Zustand für deinen Anker zählt
 
-Hier schließt sich der Kreis zu Kapitel 1. Ein Anker entsteht durch Kopplung: Reiz und Zustand treten gemeinsam auf, wieder und wieder. Damit die Kopplung gelingt, muss der Zustand deutlich genug sein. Ein bisschen weniger gestresst als sonst ist zu vage. Ein klar spürbarer Wechsel in die Ruhe ist ein starkes Signal, das sich gut mit einem Anker verbinden lässt.
+Hier schließt sich der Kreis zu Kapitel 1. Ein Anker entsteht durch Kopplung: Reiz und Zustand treten gemeinsam auf, wieder und wieder. Damit die Kopplung gelingt, muss der Zustand deutlich genug sein. Ein bisschen weniger gestresst als sonst ist zu vage. Ein klar spürbarer Wechsel in die Ruhe ist ein starkes Signal. Es lässt sich gut mit einem Anker verbinden.
 
-Das Sock-Anchor-Protokoll ist deshalb so gebaut, dass du zuerst in diesen ruhigeren Zustand gleitest und erst dann den Anker setzt. Die Atmung öffnet die Tür. Die Geste markiert den Moment, in dem du durchgehst. Mit jeder Wiederholung lernt dein Körper: Diese Geste bedeutet Umschalten.
+Deshalb ist das Sock-Anchor-Protokoll so gebaut: Erst gleitest du in den ruhigen Zustand. Dann setzt du den Anker. Die Atmung öffnet die Tür. Die Geste markiert den Moment, in dem du durchgehst. Mit jeder Wiederholung lernt dein Körper: Diese Geste bedeutet Umschalten.
 
 <!-- icon: ban -->
 ## Was du nicht glauben musst
 
-Rund um Gehirnwellen kursieren viele Versprechen: Musik, die dich in Minuten in Theta bringt, Töne mit angeblicher Wunderwirkung, Geräte, die deinen Geist optimieren. Dieses Buch macht keine solchen Versprechen.
+Rund um Gehirnwellen kursieren viele Versprechen. Musik, die dich in Minuten in Theta bringt. Töne mit angeblicher Wunderwirkung. Geräte, die deinen Geist optimieren. Dieses Buch macht keine solchen Versprechen.
 
-Was gut belegt ist: Entspannung, geschlossene Augen und ruhige Atmung verändern die Mischung der Gehirnwellen messbar. Was du mit diesem Buch trainierst, ist dein Zugang zu diesem Wechsel. Ob du dabei Alpha, Theta oder beides erreichst, kannst du ohne Labor nicht genau sagen, und das musst du auch nicht. Entscheidend ist, was du an Puls, HRV und deinem eigenen Erleben messen kannst. Darum geht es in Kapitel 4.
+Was gut belegt ist: Entspannung, geschlossene Augen und ruhige Atmung verändern die Mischung der Gehirnwellen messbar. Was du mit diesem Buch trainierst, ist dein Zugang zu diesem Wechsel. Ob du dabei Alpha, Theta oder beides erreichst, kannst du ohne Labor nicht genau sagen. Das musst du auch nicht. Entscheidend ist, was du an Puls, HRV und deinem eigenen Erleben messen kannst. Darum geht es in Kapitel 4.
 
 Vorher brauchst du noch ein Stück Anatomie: den Nerv, über den du den Wechsel am direktesten ansprichst.
 
@@ -305,7 +305,7 @@ Damit die Bänder greifbar werden, begleite einmal einen ganz normalen Abend.
 
 **18:55 Uhr.** Du öffnest die Augen. Die Liste ist immer noch da, aber sie fühlt sich anders an. Nicht erledigt, aber auch nicht mehr drängend.
 
-Diese 15 Minuten lassen sich nicht in jedem Detail messen, schon gar nicht ohne Labor. Aber sie beschreiben gut, was die meisten Menschen erleben. Mit dem Protokoll aus diesem Buch wird aus 15 Minuten nach und nach etwa 90 Sekunden, weil dein Anker den Weg abkürzt.
+Diese 15 Minuten lassen sich nicht in jedem Detail messen, schon gar nicht ohne Labor. Aber sie beschreiben gut, was die meisten Menschen erleben. Mit dem Protokoll werden aus 15 Minuten nach und nach etwa 90 Sekunden. Dein Anker kürzt den Weg ab.
 
 <!-- icon: ear -->
 ## Woran du den Wechsel bemerkst
@@ -319,7 +319,7 @@ Ohne EEG bist du auf dein eigenes Erleben angewiesen. Diese Zeichen berichten vi
 - **Der Kiefer löst sich**, die Zunge liegt locker im Mund.
 - **Ein tiefer Atemzug kommt von selbst**, manchmal ein Gähnen.
 
-Du musst nicht alle bemerken. Schon eines davon zeigt dir, dass der Wechsel begonnen hat. Notiere in den nächsten Tagen, welches Zeichen bei dir zuerst auftaucht. Das wird später dein persönlicher Marker: Sobald du ihn spürst, weißt du, dass du im richtigen Zustand für deinen Anker bist.
+Du musst nicht alle bemerken. Schon eines davon zeigt dir, dass der Wechsel begonnen hat. Notiere in den nächsten Tagen, welches Zeichen bei dir zuerst auftaucht. Das wird später dein persönlicher Marker. Spürst du ihn, bist du im richtigen Zustand für deinen Anker.
 
 <!-- icon: target -->
 ## Alpha ist kein Umweg, sondern eine Station
@@ -331,7 +331,7 @@ Theta ist eher die Tiefe, die sich mit Übung einstellt, nicht das Ziel jeder ei
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
-- [ ] Setz dich heute für drei Minuten bequem hin, schließ die Augen und atme so, wie es von selbst geschieht.
+- [ ] Setz dich heute drei Minuten bequem hin. Schließ die Augen. Atme, wie es von selbst geschieht.
 - [ ] Achte nur darauf, wann Geräusche in den Hintergrund rücken oder dein Zeitgefühl sich verändert. Nichts erzwingen.
 - [ ] Öffne danach die Augen und notiere in einem Satz, wie sich der Wechsel angefühlt hat.
 
@@ -349,9 +349,9 @@ Theta ist eher die Tiefe, die sich mit Übung einstellt, nicht das Ziel jeder ei
 
 <!-- bild: buch-d-vagus -->
 
-Wenn du verstehen willst, warum langsames Ausatmen beruhigt, musst du einen Nerv kennen, den die meisten Menschen nur dem Namen nach kennen: den **Vagus-Nerv**.
+Warum beruhigt langsames Ausatmen? Die Antwort ist ein Nerv, den die meisten nur dem Namen nach kennen: der **Vagus-Nerv**.
 
-Der Name kommt aus dem Lateinischen und bedeutet so viel wie „umherschweifend“. Das passt. Der Vagus-Nerv ist der zehnte Hirnnerv. Er beginnt im Hirnstamm, verläuft am Hals entlang und verzweigt sich im Oberkörper zu Kehlkopf, Lunge, Herz, Magen und Darm. Er ist eine der wichtigsten Leitungen zwischen deinem Gehirn und deinen Organen.
+Der Name kommt aus dem Lateinischen und bedeutet so viel wie „umherschweifend“. Das passt. Der Vagus-Nerv ist der zehnte Hirnnerv. Er beginnt im Hirnstamm und verläuft am Hals entlang. Im Oberkörper verzweigt er sich zu Kehlkopf, Lunge, Herz, Magen und Darm. Er ist eine der wichtigsten Leitungen zwischen deinem Gehirn und deinen Organen.
 
 <!-- icon: activity -->
 ## Zwei Systeme, ein Gleichgewicht
@@ -370,7 +370,7 @@ Beide Systeme arbeiten immer gleichzeitig, mit wechselnden Anteilen. Gesund ist 
 
 Besonders interessant am Vagus-Nerv ist die Richtung, in die er Informationen transportiert. Ein großer Teil seiner Fasern, nach gängigen Angaben etwa vier von fünf, leitet Signale **vom Körper zum Gehirn**. Der Vagus-Nerv ist also nicht nur ein Befehlskabel nach unten, sondern vor allem ein Meldekanal nach oben.
 
-Das hat eine praktische Folge. Wenn du deinen Körper in einen Zustand bringst, der nach Ruhe aussieht, meldet der Vagus-Nerv genau das ans Gehirn weiter. Dein Gehirn bekommt die Nachricht: Hier ist gerade keine Gefahr. Du beruhigst den Kopf also auch über den Körper.
+Das hat eine praktische Folge. Bringst du deinen Körper in einen Zustand, der nach Ruhe aussieht? Dann meldet der Vagus-Nerv genau das ans Gehirn. Dein Gehirn bekommt die Nachricht: Hier ist gerade keine Gefahr. Du beruhigst den Kopf also auch über den Körper.
 
 <!-- icon: wind -->
 ## Warum das Ausatmen der Schlüssel ist
@@ -379,7 +379,7 @@ Den Herzschlag kannst du nicht direkt steuern. Die Atmung schon. Und die Atmung 
 
 Beobachte es einmal an dir selbst: Beim Einatmen wird der Herzschlag leicht schneller, beim Ausatmen leicht langsamer. Dieses natürliche Schwanken heißt **respiratorische Sinusarrhythmie** und ist ein gutes Zeichen. Es zeigt, dass dein Vagus-Nerv arbeitet. Beim Ausatmen tritt er gewissermaßen kurz auf die Bremse.
 
-Wenn du die Ausatmung bewusst verlängerst, verlängerst du auch diese Bremsphase. Das ist der Grund, warum die **4-6-Atmung** in diesem Buch so oft vorkommt: 4 Sekunden einatmen, 6 Sekunden ausatmen. Ein Atemzug dauert damit 10 Sekunden, das sind etwa 6 Atemzüge pro Minute. Dieser langsame Rhythmus wird in der Forschung zur Herzratenvariabilität häufig genutzt, weil Atmung und Herzschlag dabei besonders deutlich zusammenschwingen.
+Wenn du die Ausatmung bewusst verlängerst, verlängerst du auch diese Bremsphase. Deshalb kommt die **4-6-Atmung** in diesem Buch so oft vor: 4 Sekunden ein, 6 Sekunden aus. Ein Atemzug dauert damit 10 Sekunden, das sind etwa 6 Atemzüge pro Minute. Die HRV-Forschung nutzt diesen langsamen Rhythmus häufig. Atmung und Herzschlag laufen dabei besonders deutlich im Gleichtakt.
 
 <!-- bild: buch-d-atemkurve -->
 
@@ -398,7 +398,7 @@ Jetzt hast du alle Bausteine aus Teil I zusammen.
 2. **Brainwave-Transition** (Kapitel 2): Der Zustand, den wir koppeln wollen, ist der Wechsel aus der Daueraktivität in die Ruhe.
 3. **Vagus-Nerv** (Kapitel 3): Über die verlängerte Ausatmung erreichst du diesen Zustand zuverlässig, ohne etwas erzwingen zu müssen.
 
-Die Atmung bringt dich in den Zustand. Der Anker markiert ihn. Am Anfang brauchst du beides. Nach einigen Wochen übernimmt der Anker einen immer größeren Teil, und die Atmung wird zur Verstärkung statt zur Voraussetzung.
+Die Atmung bringt dich in den Zustand. Der Anker markiert ihn. Am Anfang brauchst du beides. Nach einigen Wochen übernimmt der Anker einen immer größeren Teil. Die Atmung wird dann zur Verstärkung statt zur Voraussetzung.
 
 Bevor du deinen Anker baust, lohnt sich ein kleiner Test. Er zeigt dir in einer Minute, wie dein Körper auf die Atmung reagiert.
 
@@ -408,7 +408,7 @@ Bevor du deinen Anker baust, lohnt sich ein kleiner Test. Er zeigt dir in einer 
 Du brauchst eine Uhr mit Sekundenanzeige. Eine Smartwatch, die den Puls anzeigt, ist praktisch, aber nicht nötig.
 
 1. **Setz dich bequem hin** und warte eine Minute, bis du ruhig sitzt.
-2. **Miss deinen Puls:** zwei Finger an die Innenseite des Handgelenks oder seitlich an den Hals, 30 Sekunden zählen, mal 2. Notiere den Wert.
+2. **Miss deinen Puls.** Zwei Finger an die Innenseite des Handgelenks oder seitlich an den Hals. 30 Sekunden zählen, mal 2. Notiere den Wert.
 3. **Atme 60 Sekunden lang 4-6:** 4 Sekunden ein, 6 Sekunden aus. Das sind 6 Atemzüge.
 4. **Miss deinen Puls sofort noch einmal** auf dieselbe Weise.
 5. **Notiere beide Werte** und dazu deine Anspannung von 1 bis 10 vorher und nachher.
@@ -417,7 +417,7 @@ Bei vielen Menschen sinkt der Puls in dieser Minute um ein paar Schläge. Bei ma
 
 Wenn dir beim Atmen schwindelig wird, atme sofort wieder normal. Das passiert manchmal, wenn man zu tief einatmet. Beim nächsten Versuch: flacher einatmen, langsam ausatmen.
 
-Damit endet Teil I. Du weißt jetzt, warum Ruhe trainierbar ist, was dabei im Gehirn passiert und über welchen Nerv du den Wechsel ansprichst. In Teil II wird daraus dein Protokoll.
+Damit endet Teil I. Du weißt jetzt drei Dinge. Warum Ruhe trainierbar ist. Was dabei im Gehirn passiert. Und über welchen Nerv du den Wechsel ansprichst. In Teil II wird daraus dein Protokoll.
 
 <!-- icon: sliders-horizontal -->
 ## Was deinen Vagustonus beeinflusst
@@ -437,18 +437,18 @@ Du musst nicht alles auf einmal ändern. Es reicht, wenn du weißt, warum deine 
 
 Die 4-6-Atmung ist dein Hauptwerkzeug. Diese drei Varianten kannst du ergänzend nutzen, wenn du Abwechslung willst oder die Atmung allein noch nicht reicht.
 
-**1. Summen beim Ausatmen.** Atme 4 Sekunden durch die Nase ein und summe beim Ausatmen leise einen tiefen Ton, so lange es angenehm ist. Das Summen verlängert die Ausatmung fast von selbst, und du spürst das leise Summen im Brustkorb und im Hals.
+**1. Summen beim Ausatmen.** Atme 4 Sekunden durch die Nase ein. Summe beim Ausatmen leise einen tiefen Ton, so lange es angenehm ist. Das Summen verlängert die Ausatmung fast von selbst. Du spürst es im Brustkorb und im Hals.
 
-**2. Lippenbremse.** Atme durch die Nase ein und durch leicht gespitzte Lippen aus, als würdest du eine Kerze nur zum Flackern bringen. Der kleine Widerstand macht die Ausatmung automatisch langsamer.
+**2. Lippenbremse.** Atme durch die Nase ein. Atme durch leicht gespitzte Lippen aus. So, als würdest du eine Kerze nur zum Flackern bringen. Der kleine Widerstand macht die Ausatmung automatisch langsamer.
 
 **3. Kühles Wasser im Gesicht.** Kühles Wasser auf Stirn und Wangen kann den Herzschlag kurz verlangsamen. Man nennt das den Tauchreflex. Ein paar Hände voll kaltes Wasser nach einem anstrengenden Tag reichen. Bei Herz-Kreislauf-Erkrankungen bitte vorher ärztlich abklären.
 
-Alle drei Übungen dauern weniger als eine Minute. Sie ersetzen das Protokoll nicht, aber sie sind gute Werkzeuge für Momente, in denen du keine Zeit für mehr hast.
+Alle drei Übungen dauern weniger als eine Minute. Sie ersetzen das Protokoll nicht. Aber sie sind gute Werkzeuge für Momente, in denen dir die Zeit fehlt.
 
 <!-- icon: shield-alert -->
 ## Wann du vorsichtig sein solltest
 
-Langsames Atmen ist für die allermeisten Menschen unbedenklich. Trotzdem gilt: Wenn du eine Herz-, Lungen- oder Kreislauferkrankung hast, schwanger bist oder Medikamente nimmst, die Puls oder Blutdruck beeinflussen, sprich vor intensiverem Training mit deiner Ärztin oder deinem Arzt. Und wenn dir eine Übung nicht guttut, hör auf. Dein Körper gibt das Tempo vor.
+Langsames Atmen ist für die allermeisten Menschen unbedenklich. Trotzdem gilt: Sprich vor intensiverem Training mit deiner Ärztin oder deinem Arzt, wenn eines zutrifft. Eine Herz-, Lungen- oder Kreislauferkrankung. Eine Schwangerschaft. Medikamente, die Puls oder Blutdruck beeinflussen. Und wenn dir eine Übung nicht guttut, hör auf. Dein Körper gibt das Tempo vor.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -473,7 +473,7 @@ Langsames Atmen ist für die allermeisten Menschen unbedenklich. Trotzdem gilt: 
 
 <!-- bild: buch-k04 -->
 
-„Ich fühle mich ruhiger“ ist ein guter Anfang. Aber Gefühle schwanken mit dem Wetter, dem Schlaf und dem letzten Gespräch. Wenn du wissen willst, ob dein Training wirkt, brauchst du etwas, das du vergleichen kannst. Dieses Kapitel gibt dir drei Messwerte, vom einfachsten bis zum genauesten, und zeigt dir, wie du in sieben Tagen deinen **Ausgangswert** bestimmst.
+„Ich fühle mich ruhiger“ ist ein guter Anfang. Aber Gefühle schwanken mit dem Wetter, dem Schlaf und dem letzten Gespräch. Wenn du wissen willst, ob dein Training wirkt, brauchst du etwas, das du vergleichen kannst. Dieses Kapitel gibt dir drei Messwerte, vom einfachsten bis zum genauesten. Und es zeigt dir, wie du in sieben Tagen deinen **Ausgangswert** bestimmst.
 
 <!-- icon: ruler -->
 ## Messwert 1: Anspannung von 1 bis 10
@@ -485,18 +485,18 @@ Das klingt beliebig, ist aber erstaunlich brauchbar, wenn du zwei Regeln einhäl
 <!-- icon: heart-pulse -->
 ## Messwert 2: Ruhepuls
 
-Der **Ruhepuls** ist die Zahl deiner Herzschläge pro Minute, wenn du völlig ruhig bist. Am aussagekräftigsten ist er morgens direkt nach dem Aufwachen, noch im Liegen, bevor du aufstehst oder aufs Handy schaust.
+Der **Ruhepuls** ist die Zahl deiner Herzschläge pro Minute, wenn du völlig ruhig bist. Am aussagekräftigsten ist er morgens direkt nach dem Aufwachen. Noch im Liegen. Bevor du aufstehst oder aufs Handy schaust.
 
 So misst du ihn ohne Gerät: zwei Finger an die Innenseite des Handgelenks, 30 Sekunden zählen, mal 2. Mit Smartwatch oder Brustgurt geht es automatisch.
 
-Wichtig: Der Ruhepuls ist sehr individuell. Wer viel Ausdauersport treibt, hat oft deutlich niedrigere Werte als untrainierte Menschen. Vergleiche dich deshalb nicht mit anderen, sondern nur mit dir selbst. Ein Ruhepuls, der über Wochen leicht sinkt, ist meist ein gutes Zeichen. Ein plötzlich erhöhter Ruhepuls am Morgen kann auf schlechten Schlaf, Alkohol am Vorabend, eine beginnende Erkältung oder hohe Belastung hinweisen.
+Wichtig: Der Ruhepuls ist sehr individuell. Wer viel Ausdauersport treibt, hat oft deutlich niedrigere Werte als untrainierte Menschen. Vergleiche dich deshalb nicht mit anderen, sondern nur mit dir selbst. Ein Ruhepuls, der über Wochen leicht sinkt, ist meist ein gutes Zeichen. Ist der Ruhepuls am Morgen plötzlich höher? Dann kann das an schlechtem Schlaf liegen. Oder an Alkohol, einer beginnenden Erkältung, hoher Belastung.
 
 <!-- icon: heart-pulse -->
 ## Messwert 3: Herzratenvariabilität (HRV)
 
 Dein Herz schlägt nicht wie ein Metronom. Der Abstand zwischen zwei Schlägen schwankt ständig um einige Millisekunden. Diese Schwankung heißt **Herzratenvariabilität**, kurz **HRV**.
 
-Eine höhere HRV bedeutet vereinfacht: Dein Nervensystem ist flexibel und der Parasympathikus, also auch dein Vagus-Nerv, hat genug Spielraum. Eine niedrige HRV kann bedeuten, dass dein System gerade stark beansprucht ist.
+Eine höhere HRV bedeutet vereinfacht: Dein Nervensystem ist flexibel. Der Parasympathikus, also auch dein Vagus-Nerv, hat genug Spielraum. Eine niedrige HRV kann bedeuten, dass dein System gerade stark beansprucht ist.
 
 Viele Wearables zeigen einen HRV-Wert an, oft als **RMSSD** in Millisekunden. Das ist eine gängige Kennzahl für die kurzfristigen Schwankungen, die stark vom Vagus-Nerv geprägt werden. Für dieses Buch gelten drei Regeln:
 
@@ -527,14 +527,14 @@ Am siebten Tag bildest du die Durchschnitte. Das sind deine Ausgangswerte. Schre
 <!-- icon: sliders-horizontal -->
 ## Was die Zahlen dir sagen und was nicht
 
-Messwerte sind Werkzeuge, keine Noten. Ein schlechter Tag mit niedriger HRV ist kein Versagen, sondern eine Information: Heute ist dein System beansprucht, also ist heute ein guter Tag für das Protokoll und ein schlechter Tag für zusätzliche Härte.
+Messwerte sind Werkzeuge, keine Noten. Ein Tag mit niedriger HRV ist kein Versagen. Er ist eine Information: Dein System ist heute beansprucht. Ein guter Tag für das Protokoll. Ein schlechter Tag für zusätzliche Härte.
 
 Zwei typische Fallen:
 
-- **Messen als Stress.** Wer jeden Morgen nervös auf die HRV schaut, misst am Ende vor allem die eigene Nervosität. Wenn du merkst, dass dich die Zahlen unruhig machen, miss eine Woche lang nur Anspannung 1–10 und lass das Wearable in der Schublade.
+- **Messen als Stress.** Wer jeden Morgen nervös auf die HRV schaut, misst am Ende vor allem die eigene Nervosität. Machen dich die Zahlen unruhig? Dann miss eine Woche lang nur Anspannung 1–10. Das Wearable bleibt in der Schublade.
 - **Ein Wert erklärt alles.** Keine einzelne Zahl beschreibt deinen Zustand vollständig. Schau auf das Muster aus allen drei Messwerten.
 
-Wenn deine Werte dauerhaft auffällig sind, etwa ein ungewöhnlich hoher Ruhepuls oder anhaltendes Herzstolpern, gehört das zu einer Ärztin oder einem Arzt, nicht in ein Trainingsbuch.
+Sind deine Werte dauerhaft auffällig? Etwa ein ungewöhnlich hoher Ruhepuls oder anhaltendes Herzstolpern? Dann gehört das zu einer Ärztin oder einem Arzt. Nicht in ein Trainingsbuch.
 
 <!-- icon: notebook-pen -->
 ## Ein Beispiel: die Ausgangswoche von Max
@@ -571,7 +571,7 @@ Wenn du ein Gerät benutzt, holst du mit ein paar Regeln deutlich bessere Daten 
 <!-- icon: ban -->
 ## Wenn du gar nicht messen willst
 
-Manche Menschen merken, dass Messen sie unter Druck setzt. Das ist ein guter Grund, es anders zu machen. Die Minimalversion dieses Buches funktioniert mit nur einer Zahl: **Anspannung von 1 bis 10, vor und nach dem Protokoll.** Dazu einmal pro Woche ein Satz: Wie war die Woche? Auch das ist eine Messung, und sie reicht, um nach drei Wochen einen Unterschied zu sehen.
+Manche Menschen merken, dass Messen sie unter Druck setzt. Das ist ein guter Grund, es anders zu machen. Die Minimalversion funktioniert mit nur einer Zahl: **Anspannung von 1 bis 10, vor und nach dem Protokoll.** Dazu einmal pro Woche ein Satz: Wie war die Woche? Auch das ist eine Messung, und sie reicht, um nach drei Wochen einen Unterschied zu sehen.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -594,7 +594,7 @@ Manche Menschen merken, dass Messen sie unter Druck setzt. Das ist ein guter Gru
 
 <!-- bild: buch-k05 -->
 
-In Kapitel 1 hast du gesehen, was Pawlow entdeckt hat. In diesem Kapitel wird daraus ein Bauplan. Du lernst, wie Konditionierung im Detail funktioniert, welche Fehler einen Anker schwächen und wie du deinen eigenen Anker auswählst. Zur Erinnerung vorab noch einmal das Grundprinzip aus Kapitel 1:
+In Kapitel 1 hast du gesehen, was Pawlow entdeckt hat. In diesem Kapitel wird daraus ein Bauplan. Du lernst drei Dinge. Wie Konditionierung im Detail funktioniert. Welche Fehler einen Anker schwächen. Und wie du deinen eigenen Anker auswählst. Zur Erinnerung vorab noch einmal das Grundprinzip aus Kapitel 1:
 
 <!-- bild: buch-d-reiz-reset -->
 
@@ -613,12 +613,12 @@ Gleiche Bewegung, gleiche Geschwindigkeit, gleiches Material. Jede Variation mac
 Eine einzige sehr tiefe Entspannung koppelt schwächer als zwanzig mittlere. Der Körper lernt aus Regelmäßigkeit. Deshalb arbeitet dieses Buch mit einem täglichen, kurzen Protokoll statt mit seltenen langen Sitzungen.
 
 **4. Der Reiz darf nicht ständig ohne den Zustand auftreten.**
-Wenn dein Anker zwanzigmal am Tag beiläufig vorkommt, ohne dass Ruhe folgt, lernt dein Körper das Gegenteil: Dieser Reiz bedeutet nichts. Fachleute nennen das **Löschung**. Ein guter Anker ist deshalb etwas, das du im Alltag nicht ständig nebenbei tust.
+Kommt dein Anker zwanzigmal am Tag beiläufig vor, ohne dass Ruhe folgt? Dann lernt dein Körper das Gegenteil: Dieser Reiz bedeutet nichts. Fachleute nennen das **Löschung**. Ein guter Anker ist deshalb etwas, das du im Alltag nicht ständig nebenbei tust.
 
 <!-- icon: anchor -->
 ## Deinen Anker auswählen
 
-Dieses Buch nutzt als Standard die Socke, und das hat Gründe: Das langsame Ausziehen einer Socke ist eindeutig, du spürst es deutlich auf der Haut, es passt zum Feierabend und du machst es selten so langsam und bewusst. Der Kontrast zwischen Stoff und kühler Luft macht die Geste besonders eindrücklich.
+Dieses Buch nutzt als Standard die Socke. Das hat Gründe. Das langsame Ausziehen ist eindeutig. Du spürst es deutlich auf der Haut. Es passt zum Feierabend. Und du machst es sonst selten so langsam und bewusst. Der Kontrast zwischen Stoff und kühler Luft macht die Geste besonders eindrücklich.
 
 Aber das Prinzip funktioniert mit jedem Reiz, der die vier Regeln erfüllt. Geh diese Fragen durch:
 
@@ -643,14 +643,14 @@ Wichtig: Entscheide dich für **einen** Anker und bleib 21 Tage dabei. Wer nach 
 
 Eine häufige Frage lautet: Was mache ich im Büro, wenn ich keine Socke ausziehen kann? Die Antwort ist ein zweiter, kleiner Anker, den du **nach** dem Hauptanker aufbaust.
 
-So geht es: Wenn dein Hauptanker nach drei Wochen sitzt, ergänzt du ihn am Ende des Protokolls um eine kleine Geste, zum Beispiel Daumen und Zeigefinger. Du führst beides gemeinsam aus, wieder für zwei bis drei Wochen. Danach kann die kleine Geste allein einen Teil des Resets auslösen. Das ist die Grundlage für den Einsatz in Meetings, vor Gesprächen oder im Sport (Kapitel 12).
+So geht es: Sitzt dein Hauptanker nach drei Wochen, ergänzt du eine kleine Geste. Am Ende des Protokolls, zum Beispiel Daumen und Zeigefinger. Du führst beides gemeinsam aus, wieder für zwei bis drei Wochen. Danach kann die kleine Geste allein einen Teil des Resets auslösen. Das ist die Grundlage für den Einsatz in Meetings, vor Gesprächen oder im Sport (Kapitel 12).
 
 <!-- icon: repeat -->
 ## Generalisierung: Wenn der Anker überall wirkt
 
 Ein gut trainierter Anker bleibt nicht an einen Ort gebunden. Am Anfang wirkt er vielleicht nur auf deinem Sofa, wo du ihn geübt hast. Mit der Zeit überträgt sich die Reaktion auf ähnliche Situationen. Das nennt man **Generalisierung**.
 
-Du kannst sie unterstützen, indem du in der dritten Woche bewusst den Ort wechselst: einmal im Schlafzimmer, einmal am Schreibtisch, einmal im Auto (geparkt). Die Geste bleibt gleich, nur die Umgebung ändert sich.
+Du kannst sie unterstützen. Wechsle in der dritten Woche bewusst den Ort: Schlafzimmer, Schreibtisch, Auto (geparkt). Die Geste bleibt gleich, nur die Umgebung ändert sich.
 
 <!-- icon: shield-alert -->
 ## Ein Anker ist ein Werkzeug, kein Zwang
@@ -669,20 +669,20 @@ Diese Beobachtung ist wichtig, weil sie zeigt: Du musst die Fähigkeit nicht ers
 
 Nicht alle Anker sind hilfreich. Manche Kopplungen arbeiten gegen dich, ohne dass du es merkst. Typische Beispiele:
 
-- **Bett und Handy.** Wer im Bett Mails liest und durch Videos scrollt, bringt dem Körper bei: Bett bedeutet wach und aktiv.
-- **Sofa und Arbeit.** Wer abends auf dem Sofa noch schnell den Laptop aufklappt, verwischt die Grenze zwischen Arbeit und Erholung.
+- **Bett und Handy.** Wer im Bett Mails liest und Videos schaut, lehrt den Körper: Bett heißt wach.
+- **Sofa und Arbeit.** Wer abends auf dem Sofa den Laptop aufklappt, verwischt die Grenze zwischen Arbeit und Erholung.
 - **Benachrichtigungston und Anspannung.** Ein Ton, der oft unangenehme Nachrichten ankündigt, kann schon allein Stress auslösen.
 
-Entkoppeln funktioniert mit demselben Prinzip wie Ankern, nur umgekehrt: Der Reiz tritt wiederholt **ohne** die alte Reaktion auf, oder er verschwindet aus dem Zusammenhang. Konkret heißt das: Handy raus aus dem Schlafzimmer. Laptop nur am Schreibtisch. Benachrichtigungstöne ändern oder stummschalten. Nach einigen Wochen verliert die alte Kopplung an Kraft.
+Entkoppeln folgt demselben Prinzip wie Ankern, nur umgekehrt. Der Reiz tritt wiederholt **ohne** die alte Reaktion auf. Oder er verschwindet aus dem Zusammenhang. Konkret heißt das: Handy raus aus dem Schlafzimmer. Laptop nur am Schreibtisch. Benachrichtigungstöne ändern oder stummschalten. Nach einigen Wochen verliert die alte Kopplung an Kraft.
 
 <!-- icon: anchor -->
 ## Ein Beispiel: das Armband
 
 _Fiktives Beispiel zur Veranschaulichung._
 
-Lena ist Ärztin und arbeitet im Schichtdienst. Eine Socke als Anker passt nicht in ihren Alltag, im Dienst trägt sie Arbeitsschuhe und hat keine Ruhe für langsame Gesten an den Füßen. Sie wählt ein schmales Stoffarmband, das sie ohnehin immer trägt.
+Lena ist Ärztin und arbeitet im Schichtdienst. Eine Socke als Anker passt nicht in ihren Alltag. Im Dienst trägt sie Arbeitsschuhe. Für langsame Gesten an den Füßen fehlt die Ruhe. Sie wählt ein schmales Stoffarmband, das sie ohnehin immer trägt.
 
-Ihr Anker: das Armband einmal langsam um das Handgelenk drehen, so langsam, dass sie den Stoff auf der Haut spürt. Sie übt drei Wochen lang jeden Tag nach dem Dienst, zu Hause, nach drei Runden 4-6-Atmung. In der dritten Woche testet sie den Anker im Pausenraum. Er bringt noch nicht die volle Ruhe, aber einen spürbaren Unterschied, und das mitten in einem langen Dienst.
+Ihr Anker: das Armband einmal langsam um das Handgelenk drehen. So langsam, dass sie den Stoff auf der Haut spürt. Sie übt drei Wochen lang jeden Tag nach dem Dienst, zu Hause, nach drei Runden 4-6-Atmung. In der dritten Woche testet sie den Anker im Pausenraum. Er bringt noch nicht die volle Ruhe, aber einen spürbaren Unterschied, und das mitten in einem langen Dienst.
 
 Was Lena richtig macht: Sie dreht das Armband im Alltag nicht nebenbei, sondern nur im Protokoll. So bleibt der Reiz eindeutig.
 
@@ -698,7 +698,7 @@ Ein trainierter Anker bleibt nur stark, wenn er gepflegt wird. Drei Regeln helfe
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
-- [ ] Geh die Tabelle mit den fünf Fragen durch und entscheide dich für deinen Anker (Standard: Socke).
+- [ ] Geh die fünf Fragen der Tabelle durch. Entscheide dich für deinen Anker (Standard: Socke).
 - [ ] Probiere die Geste dreimal ganz langsam aus, ohne Atmung, nur um sie kennenzulernen.
 - [ ] Schreib deinen Anker in einem Satz auf: „Mein Anker ist …“
 
@@ -739,12 +739,12 @@ Setz dich hin. Füße auf den Boden, Hände auf die Oberschenkel. Sag dir innerl
 <!-- icon: wind -->
 ### Schritt 2: 4-6-Atmung (etwa 30 Sekunden)
 
-Atme drei Runden nach dem Muster aus Kapitel 3: 4 Sekunden durch die Nase ein, 6 Sekunden langsam aus. Mit jeder Ausatmung lässt du die Schultern ein Stück sinken. Du musst nichts spüren, nichts erreichen. Die Atmung arbeitet für dich.
+Atme drei Runden wie in Kapitel 3: 4 Sekunden durch die Nase ein, 6 Sekunden aus. Mit jeder Ausatmung lässt du die Schultern ein Stück sinken. Du musst nichts spüren, nichts erreichen. Die Atmung arbeitet für dich.
 
 <!-- icon: hand -->
 ### Schritt 3: Die Geste (etwa 20 Sekunden)
 
-Jetzt kommt der Anker. Zieh die Socke ganz langsam aus, Millimeter für Millimeter. So langsam, dass du den Stoff über die Haut gleiten spürst und danach die kühlere Luft am Fuß. Atme dabei weiter langsam aus. Die Geste ist nicht der Auslöser der Ruhe, sie ist ihre **Markierung**: Du verbindest den Moment, in dem du ruhiger wirst, mit diesem einen Reiz.
+Jetzt kommt der Anker. Zieh die Socke ganz langsam aus, Millimeter für Millimeter. So langsam, dass du den Stoff über die Haut gleiten spürst und danach die kühlere Luft am Fuß. Atme dabei weiter langsam aus. Die Geste löst die Ruhe nicht aus. Sie **markiert** sie. Du verbindest den Moment, in dem du ruhiger wirst, mit diesem einen Reiz.
 
 <!-- bild: buch-h-k06 -->
 
@@ -803,7 +803,7 @@ Das war es. Neunzig Sekunden. Vielleicht hat es sich unspektakulär angefühlt. 
 Aus den Rückmeldungen vieler Menschen, die mit Ankern üben, kehren fünf Fehler immer wieder:
 
 1. **Zu schnell.** Die Geste wird in drei Sekunden erledigt statt in zwanzig. Langsamkeit ist kein Detail, sie ist der Kern des Ankers.
-2. **Anker vor der Ruhe.** Wer die Socke auszieht, bevor die Atmung gewirkt hat, koppelt den Anker an Anspannung statt an Ruhe.
+2. **Anker vor der Ruhe.** Wer die Socke zu früh auszieht, koppelt den Anker an Anspannung statt an Ruhe.
 3. **Handy in Reichweite.** Ein einziger Blick aufs Display unterbricht den Zustand.
 4. **Wechselnder Anker.** Mal die linke, mal die rechte Socke, mal eine dicke Wintersocke. Für den Körper sind das verschiedene Reize.
 5. **Bewerten statt erleben.** „Wirkt es schon?“ ist ein Beta-Gedanke. Lass die Bewertung für die Messung danach.
@@ -811,11 +811,11 @@ Aus den Rückmeldungen vieler Menschen, die mit Ankern üben, kehren fünf Fehle
 <!-- icon: bed -->
 ## Varianten
 
-**Im Liegen.** Wenn du das Protokoll im Bett machst, ziehst du die Socke im Liegen aus, ein Bein leicht angewinkelt. Das ist die Grundlage für den Schlaf-Anker in Kapitel 10.
+**Im Liegen.** Machst du das Protokoll im Bett? Dann ziehst du die Socke im Liegen aus, ein Bein leicht angewinkelt. Das ist die Grundlage für den Schlaf-Anker in Kapitel 10.
 
 **Mit Unterwegs-Anker.** Ab Woche 4 ergänzt du am Ende von Schritt 3 deinen kleinen Anker, etwa Daumen und Zeigefinger. So überträgst du die Kopplung auf eine Geste, die du überall nutzen kannst.
 
-**Mit Begleitstimme.** Wenn dir am Anfang Struktur hilft, nimm die fünf Schritte mit deiner eigenen Stimme auf und spiel sie ab. Sprich langsam, mit Pausen, die so lang sind wie die Atemzüge. Nach einer Woche brauchst du die Aufnahme meist nicht mehr.
+**Mit Begleitstimme.** Hilft dir am Anfang Struktur? Nimm die fünf Schritte mit deiner Stimme auf und spiel sie ab. Sprich langsam, mit Pausen, die so lang sind wie die Atemzüge. Nach einer Woche brauchst du die Aufnahme meist nicht mehr.
 
 <!-- icon: message-square-text -->
 ## Die fünf Sätze zum Mitsprechen
@@ -849,9 +849,9 @@ Für die ersten Tage kannst du dir diese Sätze innerlich vorsagen, einen pro Sc
 
 <!-- bild: blog07-tracker -->
 
-Ein Anker entsteht nicht an einem Abend. Er entsteht in der Wiederholung. Dieses Kapitel begleitet dich durch die ersten drei Wochen: was in jeder Woche passiert, worauf du achtest und was du tust, wenn es nicht so läuft wie geplant.
+Ein Anker entsteht nicht an einem Abend. Er entsteht in der Wiederholung. Dieses Kapitel begleitet dich durch die ersten drei Wochen. Was passiert in jeder Woche? Worauf achtest du? Und was tust du, wenn es anders läuft als geplant?
 
-Warum 21 Tage? Es ist kein magischer Wert. Aus der Praxis zeigt sich, dass ein Anker nach etwa zwei bis drei Wochen täglicher Kopplung spürbar stabiler wird. Drei Wochen sind lang genug für eine echte Gewohnheit und kurz genug, um durchzuhalten.
+Warum 21 Tage? Es ist kein magischer Wert. Die Praxis zeigt: Nach zwei bis drei Wochen täglicher Kopplung wird ein Anker spürbar stabiler. Drei Wochen sind lang genug für eine echte Gewohnheit und kurz genug, um durchzuhalten.
 
 <!-- bild: buch-d-21-tage -->
 
@@ -871,7 +871,7 @@ In der ersten Woche geht es nur um eines: das Protokoll jeden Tag durchführen. 
 
 Jetzt kennst du die Schritte auswendig. Das Protokoll wird zur Routine.
 
-- Achte auf den Moment in Schritt 3: Spürst du, dass schon beim Beginn der Geste etwas in dir ruhiger wird? Notiere es, wenn ja.
+- Achte auf Schritt 3. Wird schon beim Beginn der Geste etwas in dir ruhiger? Notiere es, wenn ja.
 - Verlängere Schritt 4 an zwei Tagen bewusst auf eine Minute.
 
 **Typisches Erleben:** Bei vielen Menschen setzt jetzt eine erste Vorwegnahme ein. Der Körper beginnt zu reagieren, bevor die Atmung ganz gewirkt hat. Das ist das Zeichen, dass die Kopplung entsteht.
@@ -902,7 +902,7 @@ Schreib das Ergebnis in drei Sätzen auf. Egal, wie es ausfällt: Es ist deine D
 ## Wenn es hakt
 
 **„Ich habe Tage ausgelassen.“**
-Das passiert fast allen. Ein ausgelassener Tag zerstört keinen Anker. Mach einfach am nächsten Tag weiter. Erst wenn mehrere Tage am Stück fehlen, häng die fehlenden Tage hinten an, damit du auf 21 echte Durchgänge kommst.
+Das passiert fast allen. Ein ausgelassener Tag zerstört keinen Anker. Mach einfach am nächsten Tag weiter. Fehlen mehrere Tage am Stück? Dann häng sie hinten an. So kommst du auf 21 echte Durchgänge.
 
 **„Ich spüre auch nach zwei Wochen keine Wirkung des Ankers.“**
 Prüfe drei Dinge. Erstens: Setzt du den Anker wirklich nach der Atmung, also wenn du schon ruhiger bist? Zweitens: Ist die Geste jedes Mal gleich langsam? Drittens: Kommt der Reiz im Alltag oft ohne Ruhe vor? Wenn ja, wähle einen eindeutigeren Anker.
@@ -933,7 +933,7 @@ Ein kurzes Tagebuch macht die drei Wochen sichtbar und hilft dir in der Kalibrie
 2. **Moment:** Wann hast du die Ruhe zum ersten Mal gespürt? (Atmung, Geste oder Stille)
 3. **Notiz:** Was war heute besonders? (Stress, Schlaf, Ort, Uhrzeit)
 
-Nach einer Woche liest du die drei Zeilen am Stück. Oft fällt dir dann etwas auf, das du im Alltag übersehen hättest, zum Beispiel dass das Protokoll nach dem Sport besonders gut wirkt oder dass späte Abende schwieriger sind.
+Nach einer Woche liest du die drei Zeilen am Stück. Oft fällt dir dann etwas auf, das du sonst übersehen hättest. Zum Beispiel: Nach dem Sport wirkt das Protokoll besonders gut. Späte Abende sind schwieriger.
 
 <!-- icon: link-2 -->
 ## Das Protokoll an etwas binden, das du sowieso tust
@@ -965,7 +965,7 @@ Egal welcher Weg: Das Sock-Anchor-Protokoll bleibt dein Basistraining, drei- bis
 ### Protokoll-Box: Heute
 
 - [ ] Führe das Sock-Anchor-Protokoll durch und hak den Tag im 21-Tage-Raster ab.
-- [ ] Trag dir die Termine für die Tests aus Woche 3 schon jetzt in den Kalender ein.
+- [ ] Trag die Tests aus Woche 3 schon jetzt in den Kalender ein.
 
 <!-- icon: ruler -->
 ### Messpunkt
@@ -1007,7 +1007,7 @@ Das Sock-Anchor-Protokoll ist dabei keine achte Nummer, sondern der Kern. Es ste
 
 Die meisten Menschen scheitern nicht an zu wenig Wissen, sondern an zu viel Vorhaben. Wer am Montag fünf neue Routinen startet, hat am Donnerstag meist keine mehr.
 
-Deshalb gilt im Stack: **Ein Protokoll, sieben Tage, dann das nächste.** Erst wenn ein Protokoll eine Woche lang ohne große Anstrengung läuft, kommt das nächste dazu. So wächst dein Stack in etwa zwei Monaten auf alle sieben, und jedes Protokoll hat Zeit, sich zu setzen.
+Deshalb gilt im Stack: **Ein Protokoll, sieben Tage, dann das nächste.** Läuft ein Protokoll eine Woche lang ohne große Mühe? Erst dann kommt das nächste dazu. So wächst dein Stack in etwa zwei Monaten auf alle sieben. Jedes Protokoll hat Zeit, sich zu setzen.
 
 Eine sinnvolle Reihenfolge für die meisten Menschen:
 
@@ -1024,7 +1024,7 @@ Wenn dein größtes Problem tagsüber liegt, etwa fehlender Fokus im Büro, darf
 <!-- icon: sliders-horizontal -->
 ## Protokoll 7: Kalibrierung
 
-Die Kalibrierung ist das Protokoll, das alle anderen steuert. Sie dauert zehn Minuten pro Woche und macht aus einer Sammlung von Übungen ein System, das zu dir passt.
+Die Kalibrierung ist das Protokoll, das alle anderen steuert. Sie dauert zehn Minuten pro Woche. Sie macht aus einer Sammlung von Übungen ein System, das zu dir passt.
 
 **Auslöser:** Sonntagabend, fester Termin.
 **Dauer:** 10 Minuten.
@@ -1110,7 +1110,7 @@ Ein Stack ist kein Pflichtprogramm, das du abarbeitest. Wenn du merkst, dass die
 
 <!-- bild: blog02-ausweg -->
 
-Dein Sock-Anchor sorgt für den Reset am Abend. Die vier Protokolle in diesem Kapitel wirken tagsüber: Sie helfen dir, konzentriert zu bleiben, Stress früher abzufangen und dein Nervensystem gar nicht erst in den Dauerlauf zu schicken. Jedes Protokoll ist gleich aufgebaut: Auslöser, Dauer, Ablauf, Messung.
+Dein Sock-Anchor sorgt für den Reset am Abend. Die vier Protokolle in diesem Kapitel wirken tagsüber. Sie helfen dir, konzentriert zu bleiben. Sie fangen Stress früher ab. Und sie halten dein Nervensystem aus dem Dauerlauf heraus. Jedes Protokoll ist gleich aufgebaut: Auslöser, Dauer, Ablauf, Messung.
 
 <!-- icon: wind -->
 ## Protokoll 3: Atem-Protokoll
@@ -1131,7 +1131,7 @@ Wir beginnen mit dem Protokoll, das du schon kennst, denn es ist die Basis für 
 
 **Auslöser:** beim Wechsel zwischen zwei Aufgaben, zum Beispiel von Meeting zu Meeting oder vom Handy zurück zur Arbeit.
 **Dauer:** 60 Sekunden.
-**Ablauf:** Benenne innerlich drei Dinge, die du siehst, drei, die du hörst, und drei Körperkontakte (Füße auf dem Boden, Sitzfläche, Hände). Dann: eine Aufgabe, ein Bildschirm.
+**Ablauf:** Benenne innerlich drei Dinge, die du siehst. Drei, die du hörst. Und drei Körperkontakte: Füße, Sitzfläche, Hände. Dann: eine Aufgabe, ein Bildschirm.
 **Messung:** Fokus-Selbstbewertung von 1 bis 10 vor und nach dem Wechsel.
 
 **Warum es wirkt:** Nach einem Aufgabenwechsel hängt ein Teil deiner Aufmerksamkeit noch an der vorherigen Aufgabe. Der Präsenz-Reset holt sie über die Sinne ins Hier und Jetzt zurück. Er ist eine Art Trennstrich zwischen zwei Kapiteln deines Tages.
@@ -1222,7 +1222,7 @@ Input-Fenster gelingen leichter, wenn das Handy dich nicht ständig ruft. Fünf 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
-- [ ] Wähle eines der vier Protokolle aus diesem Kapitel, das in dieser Woche dein neues Protokoll wird (Empfehlung: Atem-Protokoll).
+- [ ] Wähle eines der vier Protokolle als neues Protokoll dieser Woche. Empfehlung: Atem-Protokoll.
 - [ ] Leg den Auslöser konkret fest: wann genau, wo genau?
 - [ ] Führe es heute einmal durch.
 
@@ -1240,7 +1240,7 @@ Input-Fenster gelingen leichter, wenn das Handy dich nicht ständig ruft. Fünf 
 
 <!-- bild: schlaf-ritual -->
 
-Erholung ist kein Zustand, der sich von selbst einstellt, wenn die Arbeit vorbei ist. Sie ist eine Fähigkeit. Die beiden Protokolle in diesem Kapitel trainieren sie von zwei Seiten: über den Körper tagsüber und über den Anker in der Nacht.
+Erholung ist kein Zustand, der sich von selbst einstellt, wenn die Arbeit vorbei ist. Sie ist eine Fähigkeit. Die beiden Protokolle in diesem Kapitel trainieren sie von zwei Seiten. Tagsüber über den Körper. Nachts über den Anker.
 
 <!-- icon: dumbbell -->
 ## Protokoll 5: Bewegungs-Reset
@@ -1250,7 +1250,7 @@ Erholung ist kein Zustand, der sich von selbst einstellt, wenn die Arbeit vorbei
 **Ablauf:** Aufstehen. 20 Kniebeugen oder zügiges Gehen. Danach fünf tiefe Atemzüge nach dem Atem-Protokoll (4-6).
 **Messung:** Schritte oder Minuten Bewegung; Anspannung 1–10 vorher und nachher.
 
-**Warum es wirkt:** Gedankenkreisen ist oft ein Zeichen, dass der Körper aktiviert ist, aber keine Verwendung für diese Aktivierung hat. Bewegung gibt ihm eine. Danach fällt der Wechsel in die Ruhe leichter. Das Prinzip heißt in diesem Buch: **Körper vor Kopf.**
+**Warum es wirkt:** Gedankenkreisen zeigt oft: Der Körper ist aktiviert. Aber er hat keine Verwendung dafür. Bewegung gibt ihm eine. Danach fällt der Wechsel in die Ruhe leichter. Das Prinzip heißt in diesem Buch: **Körper vor Kopf.**
 
 **Doppelt wirksam:** Ein Spaziergang im Freien zählt doppelt. Tageslicht hilft deinem inneren Rhythmus, abends müde und morgens wach zu werden.
 
@@ -1277,7 +1277,7 @@ Der Schlaf-Anker ist dein Sock-Anchor, übertragen auf das Einschlafen.
 ## Wenn du nicht einschlafen kannst
 
 - **Nicht kämpfen.** Wer versucht einzuschlafen, bleibt wach. Das Ziel des Schlaf-Ankers ist Ruhe, nicht Schlaf. Schlaf kommt dann oft von selbst.
-- **Nach etwa 20 Minuten aufstehen.** Wenn du lange wach liegst, steh kurz auf, geh in einen anderen Raum mit gedämpftem Licht, lies ein paar Seiten auf Papier und geh zurück, wenn du müde wirst. So bleibt das Bett mit Schlaf verknüpft statt mit Wachliegen.
+- **Nach etwa 20 Minuten aufstehen.** Liegst du lange wach? Steh kurz auf. Geh in einen Raum mit gedämpftem Licht. Lies ein paar Seiten auf Papier. Geh zurück, wenn du müde wirst. So bleibt das Bett mit Schlaf verknüpft statt mit Wachliegen.
 - **Gleiche Zeiten.** Ungefähr gleiche Aufsteh- und Zubettgehzeiten, auch am Wochenende, unterstützen den Anker.
 
 Anhaltende Schlafprobleme über mehrere Wochen gehören zu einer Ärztin oder einem Arzt. Der Schlaf-Anker ist ein Training, keine Behandlung.
@@ -1313,12 +1313,12 @@ Diese Routine ist selbst ein Anker. Nach einigen Wochen beginnt dein Körper sch
 <!-- icon: timer -->
 ## Kurze Pause am Tag
 
-Auch tagsüber kann ein kurzer Reset helfen, etwa im Mittagstief. Wenn du die Möglichkeit hast, ist eine kurze Pause von 10 bis 20 Minuten im Liegen oder Sitzen eine gute Gelegenheit für dein Protokoll: drei Runden 4-6-Atmung, Anker, dann einfach ruhen. Stell dir einen Wecker. Längere Pausen am Nachmittag können bei manchen Menschen den Nachtschlaf stören. Probier aus, was bei dir passt, und notiere es in der Kalibrierung.
+Auch tagsüber kann ein kurzer Reset helfen, etwa im Mittagstief. Hast du die Möglichkeit, mach eine kurze Pause von 10 bis 20 Minuten. Im Liegen oder Sitzen. Ideal für dein Protokoll: drei Runden 4-6-Atmung, Anker, dann ruhen. Stell dir einen Wecker. Längere Pausen am Nachmittag können bei manchen Menschen den Nachtschlaf stören. Probier aus, was bei dir passt, und notiere es in der Kalibrierung.
 
 <!-- icon: dumbbell -->
 ## Erholung nach Belastung
 
-Nach einem harten Training, einem langen Flug oder einem besonders anstrengenden Tag ist dein System stärker aktiviert als sonst. Hier lohnt es sich, das Protokoll bewusst zu verlängern: fünf statt drei Runden Atmung, eine Minute statt dreißig Sekunden im Theta-Moment. Der Anker bleibt gleich. So nutzt du ihn genau dann, wenn du ihn am meisten brauchst, und stärkst die Kopplung zugleich.
+Nach hartem Training, einem langen Flug oder einem anstrengenden Tag ist dein System stärker aktiviert als sonst. Dann lohnt es sich, das Protokoll zu verlängern. Fünf statt drei Runden Atmung. Eine Minute statt dreißig Sekunden im Theta-Moment. Der Anker bleibt gleich. So nutzt du ihn genau dann, wenn du ihn am meisten brauchst, und stärkst die Kopplung zugleich.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -1346,7 +1346,7 @@ Erst wenn durch kleine Vorübungen und Aufklärung ein sicherer Rahmen geschaffe
 
 <!-- bild: buch-k11 -->
 
-Bis hierher hast du allein trainiert. In diesem Kapitel geht es um die Frage, wie ein Reset gelingt, wenn eine zweite Person dabei ist: wenn du jemanden anleitest oder selbst angeleitet wirst, etwa in einer Sitzung. Die wichtigste Erkenntnis vorweg: **Der Rahmen entscheidet mehr als die Technik.** Eine schnelle Induktion ohne Vertrauen bleibt wirkungslos. Ein sicherer Rahmen macht selbst eine einfache Anleitung kraftvoll.
+Bis hierher hast du allein trainiert. Dieses Kapitel fragt: Wie gelingt ein Reset mit einer zweiten Person? Wenn du jemanden anleitest. Oder wenn du selbst angeleitet wirst, etwa in einer Sitzung. Die wichtigste Erkenntnis vorweg: **Der Rahmen entscheidet mehr als die Technik.** Eine schnelle Induktion ohne Vertrauen bleibt wirkungslos. Ein sicherer Rahmen macht selbst eine einfache Anleitung kraftvoll.
 
 <!-- bild: buch-h-k11 -->
 
@@ -1359,7 +1359,7 @@ Jede angeleitete Sitzung folgt einer klaren Reihenfolge:
 2. **Set-Up:** kleine Vorübungen, die zeigen, wie die Person reagiert.
 3. **Induktion:** der eigentliche Übergang in den ruhigen, fokussierten Zustand.
 
-Das Fundament der ersten beiden Phasen ist **Rapport**: eine Verbindung, in der sich die Person verstanden und sicher fühlt. Erst wenn durch Aufklärung und kleine Vorübungen ein sicherer Rahmen entstanden ist, folgt die Induktion. Wer diese Reihenfolge abkürzt, verliert genau das, was die Induktion erst möglich macht.
+Das Fundament der ersten beiden Phasen ist **Rapport**. Die Person fühlt sich verstanden und sicher. Erst wenn durch Aufklärung und kleine Vorübungen ein sicherer Rahmen entstanden ist, folgt die Induktion. Wer diese Reihenfolge abkürzt, verliert genau das, was die Induktion erst möglich macht.
 
 <!-- icon: message-square-text -->
 ## Phase 1: Pre-Talk
@@ -1391,7 +1391,7 @@ Wichtig für das Set-Up:
 
 - **Jede Reaktion ist richtig.** Wenn die Finger sich nicht bewegen, ist das eine Information, kein Misserfolg. Manche Menschen reagieren stärker auf Bilder, andere auf Körpergefühl oder Sprache.
 - **Erfolge benennen.** „Du hast gemerkt, wie deine Vorstellung deinen Körper verändert. Genau das nutzen wir gleich.“ So entsteht Zuversicht.
-- **Tempo der Person folgen.** Wenn jemand nach den Vorübungen noch unsicher ist, wird das besprochen, bevor es weitergeht.
+- **Tempo der Person folgen.** Ist jemand nach den Vorübungen unsicher? Dann wird das besprochen, bevor es weitergeht.
 
 <!-- icon: armchair -->
 ## Phase 3: Induktion
@@ -1408,7 +1408,7 @@ Eine einfache, sichere Form, die sich gut mit diesem Buch verbindet:
 
 Für Menschen, die ihren Anker bereits 21 Tage trainiert haben, ist Schritt 4 besonders wirksam. Der Anker ist ein Signal, das ihr Körper kennt.
 
-**Zurückführen:** Jede Induktion endet mit einer klaren Rückführung: von eins bis fünf zählen, mit jeder Zahl wacher, bei fünf die Augen öffnen, strecken, durchatmen. Danach kurz nachfragen, wie es war.
+**Zurückführen:** Jede Induktion endet mit einer klaren Rückführung. Von eins bis fünf zählen, mit jeder Zahl wacher. Bei fünf Augen öffnen, strecken, durchatmen. Danach kurz nachfragen, wie es war.
 
 <!-- icon: shield-alert -->
 ## Ethik: Was nicht verhandelbar ist
@@ -1432,7 +1432,7 @@ Wie du anleitest, ist genauso wichtig wie was du anleitest. Ein paar Grundsätze
 - **Im Rhythmus der Ausatmung.** Sprich die wichtigsten Worte, während die Person ausatmet. So unterstützt die Stimme die Bremsphase des Vagus-Nervs.
 - **Positiv formulieren.** „Deine Schultern werden schwerer“ statt „Du bist nicht mehr angespannt“. Der Körper folgt Bildern, nicht Verneinungen.
 - **Einladen statt befehlen.** „Vielleicht bemerkst du …“ lässt Raum. Jede Reaktion ist richtig.
-- **Die Worte der Person nutzen.** Wenn sie im Pre-Talk von einem Strand gesprochen hat, nimm das Bild auf, nicht deines.
+- **Die Worte der Person nutzen.** Hat sie im Pre-Talk von einem Strand gesprochen? Dann nimm ihr Bild, nicht deines.
 
 <!-- icon: message-square-text -->
 ## Ein Pre-Talk in fünf Minuten
@@ -1448,7 +1448,7 @@ _Beispiel für den Gesprächsablauf. In eigenen Worten führen._
 <!-- icon: circle-help -->
 ## Wenn jemand kaum reagiert
 
-Manche Menschen spüren bei den Vorübungen wenig. Das ist kein Problem und auch kein Zeichen, dass Entspannung bei ihnen nicht funktioniert. Häufige Gründe: Unsicherheit, zu viel Selbstbeobachtung, der falsche Sinneskanal. Was hilft: offen nachfragen, wie es war, die Vorübung mit einem anderen Bild wiederholen, oder direkt mit der Atmung beginnen, die bei fast allen Menschen eine spürbare Veränderung bringt. Niemand muss sich beweisen.
+Manche Menschen spüren bei den Vorübungen wenig. Das ist kein Problem und auch kein Zeichen, dass Entspannung bei ihnen nicht funktioniert. Häufige Gründe: Unsicherheit, zu viel Selbstbeobachtung, der falsche Sinneskanal. Was hilft: offen nachfragen, wie es war. Die Vorübung mit einem anderen Bild wiederholen. Oder direkt mit der Atmung beginnen. Sie bringt bei fast allen eine spürbare Veränderung. Niemand muss sich beweisen.
 
 <!-- icon: video -->
 ## Sitzungen online
@@ -1463,7 +1463,14 @@ Viele Sitzungen finden heute per Video statt. Der Rahmen bleibt derselbe, ein pa
 <!-- icon: list-checks -->
 ## Die vollständigen Skripte
 
-Dieses Kapitel zeigt den Rahmen. Die ausformulierten Skripte zum Vorlesen stehen in **Teil V**: Sprache in Trance und Hausregeln (Kapitel 13), die Vorübungen magnetische Finger, Buch und Ballon und klebende Hände (Kapitel 14), der Hand-Drop und die Drei-Atemzüge-Induktion (Kapitel 15), Vertiefung (Kapitel 16), der Klopf-Anker (Kapitel 17) und die Ausleitung (Kapitel 18).
+Dieses Kapitel zeigt den Rahmen. Die Skripte zum Vorlesen stehen in **Teil V**:
+
+- Kapitel 13: Sprache in Trance und Hausregeln
+- Kapitel 14: Vorübungen (magnetische Finger, Buch und Ballon, klebende Hände)
+- Kapitel 15: Hand-Drop und Drei-Atemzüge-Induktion
+- Kapitel 16: Vertiefung
+- Kapitel 17: Klopf-Anker
+- Kapitel 18: Ausleitung
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -1474,7 +1481,7 @@ Dieses Kapitel zeigt den Rahmen. Die ausformulierten Skripte zum Vorlesen stehen
 <!-- icon: ruler -->
 ### Messpunkt
 
-- **Nach einer angeleiteten Sitzung** (oder deinem Protokoll): Anspannung 1–10 vorher und nachher und eine Notiz, welche Vorübung bei dir am stärksten gewirkt hat.
+- **Nach einer angeleiteten Sitzung** (oder deinem Protokoll): Anspannung 1–10 vorher und nachher. Dazu eine Notiz: Welche Vorübung hat am stärksten gewirkt?
 
 <!-- seitenumbruch -->
 
@@ -1485,7 +1492,7 @@ Dieses Kapitel zeigt den Rahmen. Die ausformulierten Skripte zum Vorlesen stehen
 
 <!-- bild: buch-k12 -->
 
-Ein Anker, der nur auf dem Sofa funktioniert, ist ein guter Anfang. Ein Anker, der dich vor dem Start, im Meeting und nach einem langen Tag zuverlässig zurückholt, ist ein Werkzeug fürs Leben. Dieses letzte Kapitel zeigt dir, wie du dein Protokoll in drei Bereiche überträgst.
+Ein Anker, der nur auf dem Sofa funktioniert, ist ein guter Anfang. Ein Anker, der dich zuverlässig zurückholt, ist ein Werkzeug fürs Leben. Vor dem Start. Im Meeting. Nach einem langen Tag. Dieses letzte Kapitel zeigt dir, wie du dein Protokoll in drei Bereiche überträgst.
 
 <!-- icon: dumbbell -->
 ## Im Sport
@@ -1528,11 +1535,11 @@ Was du in diesem Buch aufgebaut hast, ist kein Programm mit Enddatum. Es ist ein
 <!-- icon: circle-arrow-right -->
 ## Dein nächster Schritt
 
-Du hast in diesem Buch gelernt, warum Ruhe trainierbar ist (Teil I), wie du deinen Anker aufbaust (Teil II), wie du ihn zu einem Stack erweiterst (Teil III) und wie du ihn im Leben anwendest (Teil IV).
+Du hast in diesem Buch vier Dinge gelernt. Warum Ruhe trainierbar ist (Teil I). Wie du deinen Anker aufbaust (Teil II). Wie du ihn zum Stack erweiterst (Teil III). Und wie du ihn im Leben anwendest (Teil IV).
 
 Was jetzt zählt, ist nicht das nächste Buch, sondern der nächste Abend. Setz dich hin. Atme 4-6. Setz deinen Anker. Bleib einen Moment. Und morgen wieder.
 
-Im kostenlosen VIP-Bereich zum Buch findest du Werkzeuge, die dich dabei begleiten: einen Atem-Timer, den Stack zum Nachlesen und neue Protokolle. Den Zugang findest du über den QR-Code im Anhang.
+Im kostenlosen VIP-Bereich zum Buch warten Werkzeuge auf dich: ein Atem-Timer, der Stack zum Nachlesen und neue Protokolle. Den Zugang findest du über den QR-Code im Anhang.
 
 **WHY NOT? BE THE CHANGE.**
 
@@ -1541,11 +1548,11 @@ Im kostenlosen VIP-Bereich zum Buch findest du Werkzeuge, die dich dabei begleit
 
 _Fiktive Beispiele zur Veranschaulichung._
 
-**Jonas, Führungskraft.** Sein Problem ist der Abend: Nach zehn Stunden Meetings läuft der Kopf weiter. Er nutzt das Sock-Anchor-Protokoll direkt nach dem Heimkommen und vor wichtigen Gesprächen seinen Unterwegs-Anker, Daumen und Zeigefinger. Nach zwei Monaten sagt er: Der Feierabend beginnt jetzt, wenn ich ihn beginne, nicht wenn der Kopf irgendwann aufgibt.
+**Jonas, Führungskraft.** Sein Problem ist der Abend: Nach zehn Stunden Meetings läuft der Kopf weiter. Er nutzt das Sock-Anchor-Protokoll direkt nach dem Heimkommen und vor wichtigen Gesprächen seinen Unterwegs-Anker, Daumen und Zeigefinger. Nach zwei Monaten sagt er: Der Feierabend beginnt, wenn ich ihn beginne. Nicht, wenn der Kopf irgendwann aufgibt.
 
 **Aylin, Läuferin.** Sie trainiert für einen Halbmarathon und ist am Start oft zu nervös. Sie baut einen Fokus-Anker auf: zwei Runden 4-6-Atmung, dann einmal die Schnürsenkel nachziehen, langsam. Nach dem Training macht sie den Recovery-Anker mit der Socke. Am Wettkampftag nutzt sie den Fokus-Anker in der Startaufstellung.
 
-**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Derselbe Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens, gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
+**Mehmet, Schichtarbeiter.** Seine Schlafzeiten wechseln jede Woche. Für ihn ist der Schlaf-Anker das wichtigste Protokoll, weil er unabhängig von der Uhrzeit funktioniert. Derselbe Ablauf am Bett, egal ob um 22 Uhr oder um 7 Uhr morgens. Das gibt seinem Körper ein festes Signal in einem wechselnden Alltag.
 
 <!-- icon: calendar-check -->
 ## Dein 90-Tage-Plan
@@ -1561,7 +1568,7 @@ Wenn du alles aus diesem Buch zusammennimmst, ergibt sich ein Plan für etwa dre
 | ab Woche 6 | Anker in einen Alltags- oder Sportmoment übertragen | 12 |
 | Woche 12 | Bilanz: Ausgangswert gegen heute | 4, 8 |
 
-Am Ende der zwölf Wochen hast du einen Anker, einen Stack, der zu dir passt, und vier Messreihen, die dir zeigen, was sich verändert hat. Vor allem aber hast du eine Fähigkeit, die dir niemand mehr nehmen kann.
+Nach zwölf Wochen hast du drei Dinge. Einen Anker. Einen Stack, der zu dir passt. Und vier Messreihen, die zeigen, was sich verändert hat. Vor allem aber hast du eine Fähigkeit, die dir niemand mehr nehmen kann.
 
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
@@ -1582,19 +1589,19 @@ Am Ende der zwölf Wochen hast du einen Anker, einen Stack, der zu dir passt, un
 <!-- icon: list-checks -->
 # Teil V · Die Skripte
 
-Teil V enthält die Skripte für angeleitete Sessions, in der Reihenfolge des Impromptu-Ablaufs aus Kapitel 11: Pre-Talk und Rapport, Set-Up, Schnellinduktion, Vertiefung, Anker, Ausleitung. Jedes Skript ist zum Vorlesen geschrieben. Regieanweisungen stehen kursiv in Klammern, danach folgt die Kalibrierung: woran du erkennst, ob es wirkt.
+Teil V enthält die Skripte für angeleitete Sessions. Sie folgen dem Ablauf aus Kapitel 11: Pre-Talk und Rapport, Set-Up, Schnellinduktion, Vertiefung, Anker, Ausleitung. Jedes Skript ist zum Vorlesen geschrieben. Was du dabei tust, steht direkt davor. Danach folgt die Kalibrierung: woran du erkennst, ob es wirkt.
 
 <!-- icon: shield-alert -->
 # Kapitel 13: Sprache in Trance und der sichere Rahmen
 
 <!-- bild: KAP01-01 -->
 
-In Trance wird jede Frage zur Anweisung. Wer gerichtet fragt, erzeugt Bilder – echt oder nicht. Deshalb gilt in diesem Buch: Erinnerungsarbeit gehört nur in die Hände ausgebildeter Fachleute. mindful7777-Protokolle arbeiten mit Reset und Ankern, nicht mit Erinnerungs-Rückholung.
+In Trance wird jede Frage zur Anweisung. Wer gerichtet fragt, erzeugt Bilder – echt oder nicht. Deshalb gilt in diesem Buch: Erinnerungsarbeit gehört nur in die Hände von Fachleuten. mindful7777-Protokolle arbeiten mit Reset und Ankern. Nicht mit dem Zurückholen von Erinnerungen.
 
 <!-- icon: book-marked -->
 ## Ein Fall aus der Praxis
 
-In einer Austauschrunde ausgebildeter Hypnotiseure (8–15 Teilnehmende pro Treffen) stellte ein zertifizierter Kollege seine Arbeit mit Menschen vor, die glaubten, von Außerirdischen entführt worden zu sein. Seine erste Frage in Trance: „Wie sah das Raumschiff aus?“
+Eine Austauschrunde ausgebildeter Hypnotiseure, 8 bis 15 Leute pro Treffen. Ein zertifizierter Kollege stellt seine Arbeit vor. Seine Klienten glauben, von Außerirdischen entführt worden zu sein. Seine erste Frage in Trance: „Wie sah das Raumschiff aus?“
 
 Diese Frage setzt das Raumschiff voraus. Das Gehirn in Trance liefert dann ein Bild – ob es je existiert hat, bleibt offen. Für die erfahrenen Zuhörer war damit klar: Alles, was in solchen Sitzungen auftaucht, ist fragwürdig.
 
@@ -1622,6 +1629,19 @@ Jede Session mit mindful7777-Protokollen setzt diesen Rahmen voraus. Er wird im 
 6. **Sicher sitzen:** Induktionen nur sitzend in einem Stuhl mit Lehne, nie stehend.
 7. **Vollständige Ausleitung:** Jede Session endet mit Kapitel 18. Keine Suggestion bleibt offen.
 
+<!-- Protokoll-Box und Messpunkt: KI-Entwurf (Claude, 06.12.2026), André prüft -->
+
+<!-- icon: list-checks -->
+### Protokoll-Box: Heute
+
+- [ ] Schreib dein Stopp-Signal auf. Ein Wort oder ein Handzeichen.
+- [ ] Formuliere drei ungerichtete Fragen für deine nächste Session.
+
+<!-- icon: ruler -->
+### Messpunkt
+
+- **Hausregeln:** Kannst du alle sieben frei aufsagen? Ja oder nein. Erst bei Ja weiter zu Kapitel 14.
+
 <!-- seitenumbruch -->
 
 <!-- Reset on Demand · Teil V · Kapitel 14 · Text von André (Script-Buch, dort Kapitel 2), übernommen am 05.12.2026 -->
@@ -1642,7 +1662,7 @@ Drei kurze Skripte kalibrieren, wie stark jemand auf Suggestionen reagiert. Jede
 
 Stell dir vor, zwischen den Fingern sitzt ein kleiner Magnet. Mit jedem Ausatmen wird er stärker. Die Finger wollen zueinander. Du musst nichts tun – nur beobachten.
 
-Näher … noch näher … genau so. Und wenn sie sich berühren, atmest du einmal tief aus und lässt die Hände locker in den Schoß sinken.“
+Näher … noch näher … genau so. Und wenn sie sich berühren, atmest du einmal tief aus. Die Hände sinken locker in den Schoß.“
 
 **Kalibrierung:** Finger berühren sich in unter 30 Sekunden = gute Reaktion. Kaum Bewegung = mehr Zeit im Pre-Talk.
 
@@ -1672,11 +1692,24 @@ Und jetzt öffne die Augen und schau, wo deine Hände sind.“
 
 Stell dir vor, zwischen deinen Händen liegt Sekundenkleber. Er zieht an. Mit jedem Atemzug wird die Verbindung fester. Die Hände sind eins.
 
-Gleich zähle ich bis drei. Bei drei versuchst du, die Hände zu trennen – und je mehr du es versuchst, desto fester kleben sie. Eins … zwei … drei – versuch es.
+Gleich zähle ich bis drei. Bei drei versuchst du, die Hände zu trennen. Je mehr du es versuchst, desto fester kleben sie. Eins … zwei … drei – versuch es.
 
 Gut. Jetzt hör auf zu versuchen. Ich zähle von drei runter, und bei eins löst sich der Kleber vollständig. Drei … zwei … eins – die Hände sind frei. Schüttle sie kurz aus.“
 
 **Kalibrierung:** Hände kleben spürbar = sicherer Rahmen steht, weiter zu Kapitel 15. Immer die Auflösung sprechen – nie eine Suggestion offen lassen.
+
+<!-- Protokoll-Box und Messpunkt: KI-Entwurf (Claude, 06.12.2026), André prüft -->
+
+<!-- icon: list-checks -->
+### Protokoll-Box: Heute
+
+- [ ] Probiere Skript 14.1 (Magnetische Finger) an dir selbst. Lies es vorher einmal laut.
+- [ ] Notiere, wie lange die Finger brauchen.
+
+<!-- icon: ruler -->
+### Messpunkt
+
+- **Sekunden bis zur Berührung** bei 14.1 und **Handbreiten** bei 14.2. Beides ins Notizbuch.
 
 <!-- seitenumbruch -->
 
@@ -1687,7 +1720,7 @@ Gut. Jetzt hör auf zu versuchen. Ich zähle von drei runter, und bei eins löst
 
 <!-- bild: KAP03-01 -->
 
-Die Schnellinduktion bringt in unter 10 Sekunden in Trance – aber nur, wenn Pre-Talk, Hausregeln und mindestens Skript 14.3 (Klebende Hände) erfolgreich waren. Danach geht es ohne Pause in Kapitel 16 (Vertiefung).
+Die Schnellinduktion führt in unter 10 Sekunden in Trance. Aber nur, wenn Pre-Talk, Hausregeln und Skript 14.3 (Klebende Hände) erfolgreich waren. Danach geht es ohne Pause in Kapitel 16 (Vertiefung).
 
 <!-- icon: clipboard-list -->
 ## Checkliste vor der Induktion
@@ -1701,21 +1734,19 @@ Die Schnellinduktion bringt in unter 10 Sekunden in Trance – aber nur, wenn Pr
 <!-- icon: hand -->
 ## Skript 15.1: Hand-Drop (mit Hypnotiseur)
 
+So läuft es ab: Beim Wort „Sink“ ziehst du deine Hand zügig weg. Mit der anderen Hand führst du die Schulter sanft an die Lehne. Danach geht es direkt mit Skript 16.2 weiter.
+
 „Leg deine rechte Hand flach auf meine Hand. Drück nach unten – fest, als wolltest du meine Hand auf den Tisch drücken. Gut. Schau mir in die Augen. Nur in die Augen.
 
 Atme ein … und aus. Spür den Druck. Spür, wie deine Aufmerksamkeit ganz bei deiner Hand und bei meiner Stimme ist.
 
-Gleich ziehe ich meine Hand weg. In dem Moment, in dem deine Hand fällt, schließen sich deine Augen und du sinkst – zehnmal tiefer als beim Lautstärkeregler.
+Gleich ziehe ich meine Hand weg. Wenn deine Hand fällt, schließen sich deine Augen. Und du sinkst. Zehnmal tiefer als beim Lautstärkeregler.
 
-Drück weiter … weiter …“
+Drück weiter … weiter …
 
-*(Hand zügig wegziehen, mit der anderen Hand die Schulter sanft nach hinten an die Lehne führen.)*
-
-„**Sink.**
+**Sink.**
 
 Genau so. Die Augen bleiben geschlossen. Jeder Atemzug bringt dich tiefer. Deine Hand liegt schwer und locker im Schoß. Und während ich gleich von zehn bis eins zähle, gehst du noch tiefer …“
-
-*(Direkt weiter mit Skript 16.2, Countdown.)*
 
 **Kalibrierung:** Kopf sinkt, Schultern fallen, Atem wird langsamer = Trance. Keine Reaktion: ruhig weitersprechen, Augen schließen lassen, mit Skript 16.1 (Wärmewelle) vertiefen. Nie wiederholt erzwingen.
 
@@ -1730,11 +1761,24 @@ Erster Atemzug: Ich atme tief ein, halte kurz – und beim Ausatmen werden meine
 
 Zweiter Atemzug: Ich atme ein, halte – und beim Ausatmen schließen sich die Augen. Der Regler dreht herunter, alles wird leiser.
 
-Dritter Atemzug: Ich atme ein, halte – und beim Ausatmen sage ich innerlich: **Sink.** Mein Körper wird schwer, mein Kopf wird still.
+Dritter Atemzug: Ich atme ein und halte. Beim Ausatmen sage ich innerlich: **Sink.** Mein Körper wird schwer, mein Kopf wird still.
 
 Jetzt klopfe ich meinen Anker – drei schnell, zwei langsam – und zähle innerlich von zehn bis eins.“
 
 **Ausleitung:** immer mit Skript 18.1 (Count-up 1 bis 10). Für eine Selbsthypnose von 10 Minuten einen Wecker als Sicherheitsnetz stellen.
+
+<!-- Protokoll-Box und Messpunkt: KI-Entwurf (Claude, 06.12.2026), André prüft -->
+
+<!-- icon: list-checks -->
+### Protokoll-Box: Heute
+
+- [ ] Übe Skript 15.2 (Drei Atemzüge) einmal am Abend. Leite mit Skript 18.1 aus.
+- [ ] Den Hand-Drop (15.1) übst du nur mit einer zweiten Person und nach allen Vorübungen.
+
+<!-- icon: ruler -->
+### Messpunkt
+
+- **Anspannung 1–10** vor dem ersten Atemzug und nach dem Count-up.
 
 <!-- seitenumbruch -->
 
@@ -1745,7 +1789,7 @@ Jetzt klopfe ich meinen Anker – drei schnell, zwei langsam – und zähle inne
 
 <!-- bild: KAP04-01 -->
 
-Nach der Induktion führen zwei Bausteine von Alpha Richtung Theta (4–8 Hz): eine Körperwelle von oben nach unten und ein Countdown von 10 bis 1. Zusammen etwa 4 Minuten. Der Reset-Raum (16.3) ist eine Ergänzung für längere Sessions.
+Nach der Induktion führen zwei Bausteine von Alpha Richtung Theta (4–8 Hz). Eine Körperwelle von oben nach unten. Und ein Countdown von 10 bis 1. Zusammen etwa 4 Minuten. Der Reset-Raum (16.3) ist eine Ergänzung für längere Sessions.
 
 <!-- icon: sunset -->
 ## Skript 16.1: Die Wärmewelle
@@ -1768,6 +1812,69 @@ Zehn – das Licht hinter den Lidern wird weich. Neun – schwerer. Acht – die
 
 Das ist dein Raum. Du hast ihn eingerichtet – jedes Detail so, wie es dich zur Ruhe bringt. Keine Uhr, keine Aufgaben. Leg dich hin, die Decke liegt schwer und warm auf dir. Hier kannst du jederzeit zurückkehren. Du entscheidest, wann.“
 
+**Kalibrierung:** Atem langsam und gleichmäßig, Gesicht entspannt, kaum Schlucken = gute Tiefe. Unruhe oder Kichern: kein Problem. Ruhig weitersprechen und den Countdown einmal wiederholen.
+
+<!-- Skripte 16.4 und 16.5: KI-Entwurf (Claude, 06.12.2026) nach Andrés After-Work-Induktion (archiv/mindful7777_afterwork.html), übertragen, gekürzt, an die Markenregeln angepasst. André prüft. -->
+
+<!-- icon: rotate-ccw -->
+## Skript 16.4: Fraktionierung – kurz auftauchen, tiefer sinken
+
+Fraktionierung heißt: Die Person taucht kurz auf und sinkt dann wieder ab. Der zweite Weg nach unten geht meist tiefer als der erste. Nutze das Skript nach 16.2, wenn die Tiefe noch nicht reicht.
+
+„Gleich zähle ich bis drei. Bei drei öffnest du kurz die Augen.
+
+Eins – du wirst etwas leichter. Zwei – Hände und Finger werden wach. Drei – Augen auf.
+
+Schau dich um. Du bist hier. Du bist sicher. Alles ist in Ordnung. Ein Atemzug.
+
+Und jetzt schließ die Augen wieder.
+
+Drei – du sinkst. Zwei – tiefer als vorhin. Viel tiefer. Eins – ganz angekommen.
+
+Der zweite Weg reicht immer weiter als der erste.“
+
+**Kalibrierung:** Die Augen schließen sich beim zweiten Mal schneller, der Kopf sinkt deutlicher = Fraktionierung wirkt. Höchstens zweimal wiederholen.
+
+<!-- icon: sunset -->
+## Skript 16.5: Die Feierabend-Wiese
+
+Ein Bild für das Ende eines langen Tages. Es eignet sich besonders für Menschen, die körperlich arbeiten oder viel trainieren.
+
+„Stell dir vor, du bist draußen. Keine Halle. Kein Bildschirm. Kein Bus. Draußen.
+
+Eine weite Wiese. Langes Gras. Darüber der Himmel.
+
+Die Sonne steht tief. Sie ist weich und golden. Sie liegt warm auf deinen Unterarmen. Nicht heiß. Nur warm.
+
+Ein leichter Wind kommt von links. Du hörst ihn im Gras, bevor du ihn spürst. Er streicht durch dein Haar. Er ist warm.
+
+Und mit dem Wind wird alles leichter, was du heute getragen hast. Die Muskeln, die gearbeitet haben. Der Gedanke, der sich gedreht hat. Die Spannung im Kiefer.
+
+Deine Füße ruhen. Wärme steigt in die Waden, die Knie, die Oberschenkel. Jeder Muskel, der heute gearbeitet hat, wird weich.
+
+Die Wärme geht in den unteren Rücken. Er wird lang und schwer.
+
+Deine Schultern sinken. Ein kleines Stück. Wie weit, ist egal. Das Sinken zählt.
+
+Deine Hände öffnen sich. Jeder Griff von heute ist vorbei.
+
+Dein Kiefer wird locker. Nur einen halben Zentimeter.
+
+Von den Füßen bis zum Scheitel: schwer, warm, gehalten. Du darfst jetzt aufhören.“
+
+**Kalibrierung:** Schultern und Hände sichtbar locker, Kiefer leicht geöffnet. Danach Anker (Kapitel 17) oder direkt Ausleitung (Kapitel 18).
+
+<!-- icon: list-checks -->
+### Protokoll-Box: Heute
+
+- [ ] Lies Skript 16.1 und 16.2 einmal laut. Miss die Zeit. Ziel: etwa 4 Minuten.
+- [ ] Nimm die Feierabend-Wiese mit deiner Stimme auf. Hör sie heute Abend im Liegen.
+
+<!-- icon: ruler -->
+### Messpunkt
+
+- **Anspannung 1–10** vor dem Hören und nach der Ausleitung (Skript 18.1).
+
 <!-- seitenumbruch -->
 
 <!-- Reset on Demand · Teil V · Kapitel 17 · Text von André (Script-Buch, dort Kapitel 5), übernommen am 05.12.2026; Brücke zu Kapitel 5 ergänzt -->
@@ -1777,18 +1884,26 @@ Das ist dein Raum. Du hast ihn eingerichtet – jedes Detail so, wie es dich zur
 
 Ein Rhythmus wird mit dem entspannten Zustand gekoppelt und später zum Reset on demand. Wichtig: Der Anker gehört dir. Du löst ihn selbst aus – nur in sicherer Umgebung.
 
-Der Klopf-Anker folgt denselben vier Regeln der Kopplung wie der Sock-Anchor (Kapitel 5): Er wird gesetzt, wenn der ruhige Zustand da ist, er ist immer gleich, er wird wiederholt, und er kommt im Alltag nicht nebenbei vor. In angeleiteten Sessions ist er besonders praktisch, weil er ohne Hilfsmittel funktioniert.
+Der Klopf-Anker folgt denselben vier Regeln wie der Sock-Anchor (Kapitel 5). Er wird gesetzt, wenn die Ruhe da ist. Er ist immer gleich. Er wird wiederholt. Und er kommt im Alltag nicht nebenbei vor. In angeleiteten Sessions ist er besonders praktisch, weil er ohne Hilfsmittel funktioniert.
 
 <!-- icon: bell-ring -->
 ## Skript 17.1: Den Anker setzen
 
 „Hör auf diesen Rhythmus: drei schnelle, zwei langsame Schläge. Tap-tap-tap … tap … tap.
 
-Dein Atem findet den Rhythmus. Dein Puls wird ruhig. Und jedes Mal, wenn du selbst diesen Rhythmus klopfst – mit dem Finger auf dem Oberschenkel – und dich dazu entscheidest, kommt dieses Gefühl zurück: ruhig, klar, geerdet.
+Dein Atem findet den Rhythmus. Dein Puls wird ruhig. Du klopfst diesen Rhythmus mit dem Finger auf dem Oberschenkel. Und du entscheidest dich dafür. Dann kommt dieses Gefühl zurück. Ruhig. Klar. Geerdet.
 
 Der Anker wirkt nur, wenn du ihn bewusst einsetzt und gerade sicher sitzt oder liegst. Nie beim Autofahren, nie an Maschinen.“
 
 **Kalibrierung:** Anker in drei Sessions wiederholen. Danach im Alltag testen: HRV oder Ruhepuls vor und 2 Minuten nach dem Klopfen messen.
+
+<!-- Protokoll-Box: KI-Entwurf (Claude, 06.12.2026), André prüft -->
+
+<!-- icon: list-checks -->
+### Protokoll-Box: Heute
+
+- [ ] Klopf den Rhythmus dreimal ohne Trance. Drei schnell, zwei langsam. So sitzt er in den Fingern.
+- [ ] Setze den Anker heute nur in einer Session oder nach Skript 15.2.
 
 <!-- icon: ruler -->
 ### Messpunkt
@@ -1816,7 +1931,7 @@ Eins – die Wärme bleibt als angenehme Erinnerung. Zwei – der Atem wird tief
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
-- [ ] Lies den Ablauf aus Teil V einmal laut, von Kapitel 13 bis 18, ohne Person: nur, um Tempo und Pausen zu üben.
+- [ ] Lies den Ablauf aus Teil V einmal laut, von Kapitel 13 bis 18. Ohne Person. Nur, um das Tempo zu üben.
 - [ ] Probiere Skript 15.2 (Drei-Atemzüge) als Selbsthypnose und leite mit 18.1 aus.
 
 <!-- icon: ruler -->
@@ -1857,6 +1972,35 @@ Eine Zeile pro Tag. Morgens Ruhepuls und HRV (falls vorhanden), abends Anspannun
 
 Die vollständige Begriffsliste (78 Begriffe, DE/EN) steht in `docs/buch/glossar-anhang.md` und wird beim Satz hier eingefügt.
 
+<!-- Häufige Fragen: KI-Entwurf (Claude, 06.12.2026), André prüft -->
+
+<!-- icon: circle-help -->
+## Häufige Fragen
+
+**Kann ich in der Trance „hängen bleiben“?**
+Nein. Trance ist ein Zustand fokussierter Aufmerksamkeit. Ohne Ausleitung wirst du von selbst wach oder schläfst ein. Trotzdem endet jede Übung mit einer vollständigen Ausleitung.
+
+**Was ist, wenn ich einschlafe?**
+Dann war dein Körper müde. Das ist keine Panne. Für das Ankern üb lieber im Sitzen. Für den Schlaf-Anker im Liegen.
+
+**Funktioniert das bei jedem?**
+Menschen reagieren unterschiedlich stark. Die Vorübungen in Kapitel 14 zeigen dir, wo du startest. Training verbessert die Reaktion bei den meisten.
+
+**Ist das Hypnose oder Meditation?**
+Beides nutzt fokussierte Aufmerksamkeit. Dieses Buch nennt den Zustand Trance und arbeitet mit Anker und Messwerten. Der Name ist weniger wichtig als die Messung.
+
+**Wie oft soll ich üben?**
+Einmal am Tag, 21 Tage lang. Danach reicht der Anker im Alltag. Ein volles Protokoll pro Woche hält ihn frisch.
+
+**Kann mich jemand mit Hypnose zu etwas zwingen?**
+Nein. Du kannst jede Übung jederzeit beenden. Augen auf, normal atmen, fertig. In Sessions gilt das Stopp-Signal.
+
+**Brauche ich eine Smartwatch?**
+Nein. Die einfachste Messung ist Anspannung 1–10. Puls zählen geht mit zwei Fingern und einer Uhr.
+
+**Ersetzt das eine Therapie?**
+Nein. Dieses Buch trainiert Ruhe im Alltag. Bei Erkrankungen gehört die Behandlung zu Fachleuten.
+
 <!-- icon: book-marked -->
 ## Quellen und Weiterlesen
 
@@ -1871,14 +2015,14 @@ _Vor dem Druck Angaben (Auflage, Seiten) am Original prüfen._
 <!-- icon: shield-alert -->
 ## Disclaimer
 
-Dieses Buch dient der Entspannung, dem persönlichen Wohlbefinden und dem Training von Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Diagnose oder Behandlung. Bitte führe die Übungen nicht beim Autofahren oder beim Bedienen von Maschinen durch. Wenn du unter einer diagnostizierten psychischen Erkrankung leidest, Epilepsie hast oder hattest oder akut belastet bist, sprich vor dem Training mit einer Fachperson. Bei akuten psychischen Beschwerden: Telefonseelsorge 0800 111 0 111 (Deutschland), 142 (Österreich), Dargebotene Hand 143 (Schweiz); kostenlos, rund um die Uhr. Individuelle Ergebnisse variieren.
+Dieses Buch dient der Entspannung, dem persönlichen Wohlbefinden und dem Training von Ruhe im Alltag. Es ersetzt keine psychotherapeutische, psychologische oder medizinische Diagnose oder Behandlung. Bitte führe die Übungen nicht beim Autofahren oder beim Bedienen von Maschinen durch. Sprich vor dem Training mit einer Fachperson, wenn eines davon zutrifft: eine diagnostizierte psychische Erkrankung, Epilepsie (auch früher) oder eine akute Belastung. Bei akuten psychischen Beschwerden hilft die Telefonseelsorge: 0800 111 0 111 (Deutschland), 142 (Österreich). In der Schweiz: Dargebotene Hand, 143. Kostenlos, rund um die Uhr. Individuelle Ergebnisse variieren.
 
 <!-- icon: key-round -->
 ## Leser-Bonus
 
 <!-- bild: qr-leserbonus-de-druck -->
 
-Scanne den QR-Code und melde dich für den kostenlosen VIP-Bereich an: Atem-Timer, der 7-Protokolle-Stack zum Nachlesen, Vorlagen zum Ausdrucken und neue Protokolle. Kein Abo, kein Preis.
+Scanne den QR-Code. Melde dich für den kostenlosen VIP-Bereich an. Dort warten der Atem-Timer, der Stack zum Nachlesen, Vorlagen zum Ausdrucken und neue Protokolle. Kein Abo, kein Preis.
 
 <!-- icon: user-round -->
 ## Über den Autor

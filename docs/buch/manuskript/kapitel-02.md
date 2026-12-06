@@ -7,7 +7,7 @@
 
 Dein Gehirn ist nie still. Auch jetzt, während du diese Zeile liest, feuern Milliarden Nervenzellen in wechselnden Mustern. Wenn viele von ihnen im gleichen Takt arbeiten, entsteht ein Rhythmus, den man von außen messen kann. Diese Rhythmen nennt man **Gehirnwellen**.
 
-Gemessen werden sie mit dem **EEG**, der Elektroenzephalografie: Elektroden auf der Kopfhaut zeichnen winzige Spannungsschwankungen auf. Der deutsche Psychiater Hans Berger hat diese Methode in den 1920er-Jahren am Menschen entwickelt und dabei etwas Bemerkenswertes beobachtet. Sobald seine Versuchspersonen die Augen schlossen und zur Ruhe kamen, tauchte ein gleichmäßiger, langsamerer Rhythmus auf. Öffneten sie die Augen oder rechneten im Kopf, verschwand er wieder.
+Gemessen werden sie mit dem **EEG**, der Elektroenzephalografie: Elektroden auf der Kopfhaut zeichnen winzige Spannungsschwankungen auf. Der deutsche Psychiater Hans Berger entwickelte diese Methode in den 1920er-Jahren. Dabei beobachtete er etwas Bemerkenswertes. Sobald seine Versuchspersonen die Augen schlossen und zur Ruhe kamen, tauchte ein gleichmäßiger, langsamerer Rhythmus auf. Öffneten sie die Augen oder rechneten im Kopf, verschwand er wieder.
 
 Das ist im Kern die Idee dieses Kapitels: **Dein Zustand hat einen Takt.** Und dieser Takt verändert sich, wenn du umschaltest.
 
@@ -28,7 +28,7 @@ Zwei Dinge sind wichtig, damit du diese Tabelle richtig liest. Erstens: Dein Geh
 <!-- icon: gauge -->
 ## Das Problem ist nicht Beta, sondern Beta ohne Pause
 
-Ein typischer Tag eines High-Performers sieht so aus: Wecker, Nachrichten, Mails, Meetings, Entscheidungen, Sport mit Pulsuhr, abends noch kurz aufs Handy. Das Nervensystem läuft dabei fast durchgehend im Leistungsmodus. Der Körper ist darauf eingestellt, zu reagieren.
+Ein typischer Tag eines High-Performers: Wecker, Nachrichten, Mails, Meetings. Entscheidungen. Sport mit Pulsuhr. Abends noch kurz aufs Handy. Das Nervensystem läuft dabei fast durchgehend im Leistungsmodus. Der Körper ist darauf eingestellt, zu reagieren.
 
 Das funktioniert eine Weile erstaunlich gut. Aber irgendwann zeigt sich die Rechnung: Der Kopf schaltet abends nicht ab. Der Schlaf ist kürzer oder flacher. Kleinigkeiten reizen schneller. Erholung fühlt sich an wie eine weitere Aufgabe auf der Liste.
 
@@ -37,25 +37,25 @@ Der Grund ist selten zu viel Leistung. Der Grund ist zu wenig **Wechsel**. Ein M
 <!-- icon: rotate-ccw -->
 ## Was beim Umschalten passiert
 
-Der Weg von Beta nach Theta ist kein Schalter, der klickt. Er ist eher eine Treppe. Wenn du dich hinsetzt, die Augen schließt und langsamer atmest, nimmt zunächst der Anteil an Alpha zu. Die Aufmerksamkeit wird weicher, Geräusche rücken in den Hintergrund. Bleibst du in diesem Zustand, ohne einzuschlafen, kann der Anteil an Theta steigen: Bilder tauchen auf, das Zeitgefühl verändert sich, der Körper fühlt sich schwer oder sehr weit an.
+Der Weg von Beta nach Theta ist kein Schalter, der klickt. Er ist eher eine Treppe. Wenn du dich hinsetzt, die Augen schließt und langsamer atmest, nimmt zunächst der Anteil an Alpha zu. Die Aufmerksamkeit wird weicher, Geräusche rücken in den Hintergrund. Bleibst du in diesem Zustand, ohne einzuschlafen, kann der Anteil an Theta steigen. Bilder tauchen auf. Das Zeitgefühl verändert sich. Der Körper fühlt sich schwer oder sehr weit an.
 
-Viele Menschen kennen diesen Zustand, ohne ihn zu benennen. Kurz vor dem Einschlafen, auf einer langen Autofahrt als Beifahrer, beim Blick aus dem Zugfenster, in einer guten Massage. Es ist der Moment, in dem du noch da bist, aber nicht mehr steuerst.
+Viele Menschen kennen diesen Zustand, ohne ihn zu benennen. Kurz vor dem Einschlafen. Als Beifahrer auf einer langen Fahrt. Beim Blick aus dem Zugfenster. In einer guten Massage. Es ist der Moment, in dem du noch da bist, aber nicht mehr steuerst.
 
-In diesem Buch nennen wir den bewussten Weg dorthin die **Brainwave-Transition**: den Übergang von der schnellen, nach außen gerichteten Aktivität in einen langsameren, nach innen gerichteten Zustand.
+Den bewussten Weg dorthin nennen wir **Brainwave-Transition**. Gemeint ist der Übergang von schneller, nach außen gerichteter Aktivität in einen langsamen, nach innen gerichteten Zustand.
 
 <!-- icon: anchor -->
 ## Warum gerade dieser Zustand für deinen Anker zählt
 
-Hier schließt sich der Kreis zu Kapitel 1. Ein Anker entsteht durch Kopplung: Reiz und Zustand treten gemeinsam auf, wieder und wieder. Damit die Kopplung gelingt, muss der Zustand deutlich genug sein. Ein bisschen weniger gestresst als sonst ist zu vage. Ein klar spürbarer Wechsel in die Ruhe ist ein starkes Signal, das sich gut mit einem Anker verbinden lässt.
+Hier schließt sich der Kreis zu Kapitel 1. Ein Anker entsteht durch Kopplung: Reiz und Zustand treten gemeinsam auf, wieder und wieder. Damit die Kopplung gelingt, muss der Zustand deutlich genug sein. Ein bisschen weniger gestresst als sonst ist zu vage. Ein klar spürbarer Wechsel in die Ruhe ist ein starkes Signal. Es lässt sich gut mit einem Anker verbinden.
 
-Das Sock-Anchor-Protokoll ist deshalb so gebaut, dass du zuerst in diesen ruhigeren Zustand gleitest und erst dann den Anker setzt. Die Atmung öffnet die Tür. Die Geste markiert den Moment, in dem du durchgehst. Mit jeder Wiederholung lernt dein Körper: Diese Geste bedeutet Umschalten.
+Deshalb ist das Sock-Anchor-Protokoll so gebaut: Erst gleitest du in den ruhigen Zustand. Dann setzt du den Anker. Die Atmung öffnet die Tür. Die Geste markiert den Moment, in dem du durchgehst. Mit jeder Wiederholung lernt dein Körper: Diese Geste bedeutet Umschalten.
 
 <!-- icon: ban -->
 ## Was du nicht glauben musst
 
-Rund um Gehirnwellen kursieren viele Versprechen: Musik, die dich in Minuten in Theta bringt, Töne mit angeblicher Wunderwirkung, Geräte, die deinen Geist optimieren. Dieses Buch macht keine solchen Versprechen.
+Rund um Gehirnwellen kursieren viele Versprechen. Musik, die dich in Minuten in Theta bringt. Töne mit angeblicher Wunderwirkung. Geräte, die deinen Geist optimieren. Dieses Buch macht keine solchen Versprechen.
 
-Was gut belegt ist: Entspannung, geschlossene Augen und ruhige Atmung verändern die Mischung der Gehirnwellen messbar. Was du mit diesem Buch trainierst, ist dein Zugang zu diesem Wechsel. Ob du dabei Alpha, Theta oder beides erreichst, kannst du ohne Labor nicht genau sagen, und das musst du auch nicht. Entscheidend ist, was du an Puls, HRV und deinem eigenen Erleben messen kannst. Darum geht es in Kapitel 4.
+Was gut belegt ist: Entspannung, geschlossene Augen und ruhige Atmung verändern die Mischung der Gehirnwellen messbar. Was du mit diesem Buch trainierst, ist dein Zugang zu diesem Wechsel. Ob du dabei Alpha, Theta oder beides erreichst, kannst du ohne Labor nicht genau sagen. Das musst du auch nicht. Entscheidend ist, was du an Puls, HRV und deinem eigenen Erleben messen kannst. Darum geht es in Kapitel 4.
 
 Vorher brauchst du noch ein Stück Anatomie: den Nerv, über den du den Wechsel am direktesten ansprichst.
 
@@ -72,7 +72,7 @@ Damit die Bänder greifbar werden, begleite einmal einen ganz normalen Abend.
 
 **18:55 Uhr.** Du öffnest die Augen. Die Liste ist immer noch da, aber sie fühlt sich anders an. Nicht erledigt, aber auch nicht mehr drängend.
 
-Diese 15 Minuten lassen sich nicht in jedem Detail messen, schon gar nicht ohne Labor. Aber sie beschreiben gut, was die meisten Menschen erleben. Mit dem Protokoll aus diesem Buch wird aus 15 Minuten nach und nach etwa 90 Sekunden, weil dein Anker den Weg abkürzt.
+Diese 15 Minuten lassen sich nicht in jedem Detail messen, schon gar nicht ohne Labor. Aber sie beschreiben gut, was die meisten Menschen erleben. Mit dem Protokoll werden aus 15 Minuten nach und nach etwa 90 Sekunden. Dein Anker kürzt den Weg ab.
 
 <!-- icon: ear -->
 ## Woran du den Wechsel bemerkst
@@ -86,7 +86,7 @@ Ohne EEG bist du auf dein eigenes Erleben angewiesen. Diese Zeichen berichten vi
 - **Der Kiefer löst sich**, die Zunge liegt locker im Mund.
 - **Ein tiefer Atemzug kommt von selbst**, manchmal ein Gähnen.
 
-Du musst nicht alle bemerken. Schon eines davon zeigt dir, dass der Wechsel begonnen hat. Notiere in den nächsten Tagen, welches Zeichen bei dir zuerst auftaucht. Das wird später dein persönlicher Marker: Sobald du ihn spürst, weißt du, dass du im richtigen Zustand für deinen Anker bist.
+Du musst nicht alle bemerken. Schon eines davon zeigt dir, dass der Wechsel begonnen hat. Notiere in den nächsten Tagen, welches Zeichen bei dir zuerst auftaucht. Das wird später dein persönlicher Marker. Spürst du ihn, bist du im richtigen Zustand für deinen Anker.
 
 <!-- icon: target -->
 ## Alpha ist kein Umweg, sondern eine Station
@@ -98,7 +98,7 @@ Theta ist eher die Tiefe, die sich mit Übung einstellt, nicht das Ziel jeder ei
 <!-- icon: list-checks -->
 ### Protokoll-Box: Heute
 
-- [ ] Setz dich heute für drei Minuten bequem hin, schließ die Augen und atme so, wie es von selbst geschieht.
+- [ ] Setz dich heute drei Minuten bequem hin. Schließ die Augen. Atme, wie es von selbst geschieht.
 - [ ] Achte nur darauf, wann Geräusche in den Hintergrund rücken oder dein Zeitgefühl sich verändert. Nichts erzwingen.
 - [ ] Öffne danach die Augen und notiere in einem Satz, wie sich der Wechsel angefühlt hat.
 

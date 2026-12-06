@@ -8,12 +8,12 @@ Englische Fassung: docs/buch/en/reset-on-demand-skripte-en.md -->
 
 <!-- bild: VORWORT-01 -->
 
-Dieser Prolog ist dein erstes Protokoll: ein Pre-Talk, der dich in etwa 3 Minuten von Beta (13–30 Hz) Richtung Alpha bringt. Lies langsam. Atme mit.
+Dieser Prolog ist dein erstes Protokoll. Ein Pre-Talk von etwa 3 Minuten. Er bringt dich von Beta (13–30 Hz) Richtung Alpha. Lies langsam. Atme mit.
 
 <!-- icon: brain -->
 ### Trance ist Alltag
 
-Fokussierte Trance kennst du längst: beim Autofahren auf einer langen Strecke, vor dem Bildschirm, im Flow bei der Arbeit. Dein Gehirn wechselt ständig den Zustand. Hypnose macht diesen Wechsel nur reproduzierbar – on demand.
+Fokussierte Trance kennst du längst. Auf einer langen Autofahrt. Vor dem Bildschirm. Im Flow bei der Arbeit. Dein Gehirn wechselt ständig den Zustand. Hypnose macht diesen Wechsel nur reproduzierbar – on demand.
 
 <!-- icon: sliders-horizontal -->
 ### Der Regler steht auf 10

@@ -9,7 +9,7 @@ Satz: erste Doppelseite, drei Spalten nebeneinander. Kurzfassung für den Rücku
 
 Ich habe lange geglaubt, Ruhe sei eine Frage des Charakters. Manche Menschen haben sie, andere nicht. Dann habe ich gelernt, dass Ruhe auch eine Reaktion ist, die der Körper lernen kann. So wie er lernt, beim Klingeln des Weckers aufzuwachen.
 
-Dieses Buch ist kein Versprechen, dass dein Leben stiller wird. Es ist ein Protokoll. Es zeigt dir, wie du mit Atmung, einem festen Anker und dem Vagus-Nerv einen Reset aufbaust, den du in etwa 90 Sekunden abrufen kannst. Messbar, wiederholbar, ohne Glaubenssätze.
+Dieses Buch ist kein Versprechen, dass dein Leben stiller wird. Es ist ein Protokoll. Es zeigt dir, wie du einen Reset aufbaust. Mit Atmung, einem festen Anker und dem Vagus-Nerv. Abrufbar in etwa 90 Sekunden. Messbar, wiederholbar, ohne Glaubenssätze.
 
 Mach es dir ganz bequem. Und dann fang an.
 
@@ -18,9 +18,9 @@ Mach es dir ganz bequem. Und dann fang an.
 <!-- icon: book-open -->
 ## English
 
-For a long time I believed calm was a matter of character. Some people have it, others don't. Then I learned that calm is also a response the body can learn, just as it learns to wake up when the alarm rings.
+For a long time I believed calm was a matter of character. Some people have it, others don't. Then I learned that calm is also a response. The body can learn it, just as it learns to wake up when the alarm rings.
 
-This book does not promise a quieter life. It is a protocol. It shows you how to build a reset with breathing, a fixed anchor and the vagus nerve, one you can call up in about 90 seconds. Measurable, repeatable, no belief required.
+This book does not promise a quieter life. It is a protocol. It shows you how to build a reset. With breathing, a fixed anchor and the vagus nerve. Ready in about 90 seconds. Measurable, repeatable, no belief required.
 
 Make yourself comfortable. Then begin.
 
@@ -29,9 +29,9 @@ Make yourself comfortable. Then begin.
 <!-- icon: book-open -->
 ## Français
 
-Longtemps, j'ai cru que le calme était une question de caractère. Certains l'ont, d'autres non. Puis j'ai appris que le calme est aussi une réaction que le corps peut apprendre, comme il apprend à se réveiller quand le réveil sonne.
+Longtemps, j'ai cru que le calme était une question de caractère. Certains l'ont, d'autres non. Puis j'ai appris que le calme est aussi une réaction. Le corps peut l'apprendre, comme il apprend à se réveiller quand le réveil sonne.
 
-Ce livre ne promet pas une vie plus silencieuse. C'est un protocole. Il te montre comment construire un reset avec la respiration, un ancrage fixe et le nerf vague, que tu peux activer en 90 secondes environ. Mesurable, reproductible, sans croyance.
+Ce livre ne promet pas une vie plus silencieuse. C'est un protocole. Il te montre comment construire un reset. Avec la respiration, un ancrage fixe et le nerf vague. Prêt en 90 secondes environ. Mesurable, reproductible, sans croyance.
 
 Installe-toi confortablement. Puis commence.
 

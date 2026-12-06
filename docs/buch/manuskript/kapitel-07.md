@@ -5,9 +5,9 @@
 
 <!-- bild: blog07-tracker -->
 
-Ein Anker entsteht nicht an einem Abend. Er entsteht in der Wiederholung. Dieses Kapitel begleitet dich durch die ersten drei Wochen: was in jeder Woche passiert, worauf du achtest und was du tust, wenn es nicht so läuft wie geplant.
+Ein Anker entsteht nicht an einem Abend. Er entsteht in der Wiederholung. Dieses Kapitel begleitet dich durch die ersten drei Wochen. Was passiert in jeder Woche? Worauf achtest du? Und was tust du, wenn es anders läuft als geplant?
 
-Warum 21 Tage? Es ist kein magischer Wert. Aus der Praxis zeigt sich, dass ein Anker nach etwa zwei bis drei Wochen täglicher Kopplung spürbar stabiler wird. Drei Wochen sind lang genug für eine echte Gewohnheit und kurz genug, um durchzuhalten.
+Warum 21 Tage? Es ist kein magischer Wert. Die Praxis zeigt: Nach zwei bis drei Wochen täglicher Kopplung wird ein Anker spürbar stabiler. Drei Wochen sind lang genug für eine echte Gewohnheit und kurz genug, um durchzuhalten.
 
 <!-- bild: buch-d-21-tage -->
 
@@ -27,7 +27,7 @@ In der ersten Woche geht es nur um eines: das Protokoll jeden Tag durchführen. 
 
 Jetzt kennst du die Schritte auswendig. Das Protokoll wird zur Routine.
 
-- Achte auf den Moment in Schritt 3: Spürst du, dass schon beim Beginn der Geste etwas in dir ruhiger wird? Notiere es, wenn ja.
+- Achte auf Schritt 3. Wird schon beim Beginn der Geste etwas in dir ruhiger? Notiere es, wenn ja.
 - Verlängere Schritt 4 an zwei Tagen bewusst auf eine Minute.
 
 **Typisches Erleben:** Bei vielen Menschen setzt jetzt eine erste Vorwegnahme ein. Der Körper beginnt zu reagieren, bevor die Atmung ganz gewirkt hat. Das ist das Zeichen, dass die Kopplung entsteht.
@@ -58,7 +58,7 @@ Schreib das Ergebnis in drei Sätzen auf. Egal, wie es ausfällt: Es ist deine D
 ## Wenn es hakt
 
 **„Ich habe Tage ausgelassen.“**
-Das passiert fast allen. Ein ausgelassener Tag zerstört keinen Anker. Mach einfach am nächsten Tag weiter. Erst wenn mehrere Tage am Stück fehlen, häng die fehlenden Tage hinten an, damit du auf 21 echte Durchgänge kommst.
+Das passiert fast allen. Ein ausgelassener Tag zerstört keinen Anker. Mach einfach am nächsten Tag weiter. Fehlen mehrere Tage am Stück? Dann häng sie hinten an. So kommst du auf 21 echte Durchgänge.
 
 **„Ich spüre auch nach zwei Wochen keine Wirkung des Ankers.“**
 Prüfe drei Dinge. Erstens: Setzt du den Anker wirklich nach der Atmung, also wenn du schon ruhiger bist? Zweitens: Ist die Geste jedes Mal gleich langsam? Drittens: Kommt der Reiz im Alltag oft ohne Ruhe vor? Wenn ja, wähle einen eindeutigeren Anker.
@@ -89,7 +89,7 @@ Ein kurzes Tagebuch macht die drei Wochen sichtbar und hilft dir in der Kalibrie
 2. **Moment:** Wann hast du die Ruhe zum ersten Mal gespürt? (Atmung, Geste oder Stille)
 3. **Notiz:** Was war heute besonders? (Stress, Schlaf, Ort, Uhrzeit)
 
-Nach einer Woche liest du die drei Zeilen am Stück. Oft fällt dir dann etwas auf, das du im Alltag übersehen hättest, zum Beispiel dass das Protokoll nach dem Sport besonders gut wirkt oder dass späte Abende schwieriger sind.
+Nach einer Woche liest du die drei Zeilen am Stück. Oft fällt dir dann etwas auf, das du sonst übersehen hättest. Zum Beispiel: Nach dem Sport wirkt das Protokoll besonders gut. Späte Abende sind schwieriger.
 
 <!-- icon: link-2 -->
 ## Das Protokoll an etwas binden, das du sowieso tust
@@ -121,7 +121,7 @@ Egal welcher Weg: Das Sock-Anchor-Protokoll bleibt dein Basistraining, drei- bis
 ### Protokoll-Box: Heute
 
 - [ ] Führe das Sock-Anchor-Protokoll durch und hak den Tag im 21-Tage-Raster ab.
-- [ ] Trag dir die Termine für die Tests aus Woche 3 schon jetzt in den Kalender ein.
+- [ ] Trag die Tests aus Woche 3 schon jetzt in den Kalender ein.
 
 <!-- icon: ruler -->
 ### Messpunkt
