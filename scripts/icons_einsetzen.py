@@ -35,7 +35,7 @@ VOKABULAR = json.load(open(os.path.join(ICON_DIR, 'vokabular.json'), encoding='u
 # Seiten ohne Icon-Pflicht (reine Rechtstexte)
 AUSNAHMEN = {'impressum.html', 'impressum-en.html', 'datenschutz.html', 'datenschutz-en.html'}
 # Ordner, die nicht öffentlich sind oder eigene Regeln haben
-SKIP_DIRS = {'.git', 'archiv', 'intern', 'sessions', 'tools', 'vip', 'h', 'agents', 'node_modules',
+SKIP_DIRS = {'build', '.git', 'archiv', 'intern', 'sessions', 'tools', 'vip', 'h', 'agents', 'node_modules',
              'docs', 'content', 'outreach', 'stripe-api', 'knowledge', 'reports', 'bonus', 'buch'}
 ARES = ('ares-transformation',)
 
