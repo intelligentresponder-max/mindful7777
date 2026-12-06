@@ -34,7 +34,7 @@ window.MINDFUL_BUCH = {
 
   // Online buchen + bezahlen (Stripe, z. B. über Cal.com). Leer = Knopf „Fernsitzung buchen“ bleibt unsichtbar.
   // Eintragen: Buchungslink der Fernsitzung (https://…). Preise stehen nur dort, nicht auf der Website.
-  buchung: { fernsitzung: '' },
+  buchung: { fernsitzung: 'https://cal.com/andre-schwarz-andi-s-z5gebs/fernsitzung' },
 
   // Cover-Bild (Pfad relativ zur Website, z. B. 'assets/images/ki/buch-cover.webp', ID buch-cover in assets/bilder.json).
   // Leer = Titelkarte og-buch.jpg. Wird als "image" ins Book-JSON-LD auf buch.html übernommen.
