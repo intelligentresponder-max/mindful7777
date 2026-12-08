@@ -49,10 +49,7 @@ git commit -m "🎯 SEO-Optimierung + Impressum-Absicherung + Monetarisierung
 - robots.txt für Crawler-Steuerung
 - sitemap.xml für Google Search Console
 
-✅ Impressum doppelt gesichert:
-- Daten eingefügt: A. Schwarz, Am Lausberg 8, 60435 Frankfurt
-- Doppelklick-Schutz gegen automatisches Scraping
-- JavaScript-Sicherheitsabfrage vor Daten-Anzeige
+✅ Impressum nach § 5 DDG (c/o-Anschrift, direkt sichtbar)
 
 - Embedded Widget in vip.html
 - Fallback Payment Link
