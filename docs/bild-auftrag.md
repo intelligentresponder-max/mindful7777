@@ -1233,13 +1233,6 @@ Herkunft nachtragen (Quelle, Lizenz) oder durch ein eigenes Bild ersetzen. Bis d
 | `qr-leserbonus-en-druck` | `assets/images/qr/qr-leserbonus-en-druck.png` | eigene Grafik | QR-Code zum Leser-Bonus (EN) (Druckfassung) |
 | `qr-leserbonus-en-png` | `assets/images/qr/qr-leserbonus-en.png` | eigene Grafik | QR-Code zum Leser-Bonus (EN) |
 | `qr-leserbonus-en` | `assets/images/qr/qr-leserbonus-en.svg` | eigene Grafik | QR-Code zum Leser-Bonus (EN) |
-| `session-leo7-1` | `assets/images/session-leo7-1.jpg` | eigene Grafik | Platzhalter-Grafik „Kopfbild“ in Gold auf dunklem Grund |
-| `session-leo7-2` | `assets/images/session-leo7-2.jpg` | eigene Grafik | Platzhalter-Grafik „Audio-Bild“ in Gold auf dunklem Grund |
-| `session-leo7-3` | `assets/images/session-leo7-3.jpg` | eigene Grafik | Platzhalter-Grafik „Breites Banner“ in Gold auf dunklem Grund |
-| `session-leo7-4` | `assets/images/session-leo7-4.jpg` | eigene Grafik | Platzhalter-Grafik „Quadratisches Bild“ in Gold auf dunklem Grund |
-| `session-leo7-5` | `assets/images/session-leo7-5.jpg` | eigene Grafik | Platzhalter-Grafik „Skript-Bild“ in Gold auf dunklem Grund |
-| `session-leo7-6` | `assets/images/session-leo7-6.jpg` | eigene Grafik | Platzhalter-Grafik „Kleines Quadrat“ in Gold auf dunklem Grund |
-| `session-leo7-7` | `assets/images/session-leo7-7.jpg` | eigene Grafik | Platzhalter-Grafik „Fußzeilen-Banner“ in Gold auf dunklem Grund |
 | `bedroom` | `assets/images/stock/bedroom.jpg` | Unsplash License | Ruhiges, abgedunkeltes Schlafzimmer mit ungemachtem Bett |
 | `forest-light` | `assets/images/stock/forest-light.jpg` | Unsplash License | Lichtstrahlen fallen durch einen stillen Wald |
 | `meditation` | `assets/images/stock/meditation.jpg` | Unsplash License | Person sitzt ruhig auf einer Holzterrasse im warmen Abendlicht |
