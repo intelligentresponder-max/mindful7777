@@ -198,8 +198,7 @@
     "blog/stress-reset-de.html",
     "blog/stress-reset.html",
     "blog/theta-wellen-de.html",
-    "blog/theta-wellen.html",
-    "sessions/leo7.html"
+    "blog/theta-wellen.html"
    ]
   },
   {
@@ -965,146 +964,6 @@
    "abgerufen_am": "",
    "verwendung": "druck",
    "seiten": []
-  },
-  {
-   "id": "session-leo7-1",
-   "bereich": "privat",
-   "datei": "assets/images/session-leo7-1.jpg",
-   "format": "1200 × 480",
-   "status": "fertig",
-   "alt_de": "Platzhalter-Grafik „Kopfbild“ in Gold auf dunklem Grund",
-   "alt_en": "Placeholder graphic “Kopfbild” in gold on a dark background",
-   "bildunterschrift_de": "",
-   "bildunterschrift_en": "",
-   "quelle": "eigene Platzhalter-Grafik",
-   "lizenz": "eigene Grafik",
-   "lizenz_status": "geklärt",
-   "fotograf": "",
-   "abgerufen_am": "",
-   "verwendung": "privat",
-   "seiten": [
-    "sessions/leo7.html"
-   ]
-  },
-  {
-   "id": "session-leo7-2",
-   "bereich": "privat",
-   "datei": "assets/images/session-leo7-2.jpg",
-   "format": "600 × 400",
-   "status": "fertig",
-   "alt_de": "Platzhalter-Grafik „Audio-Bild“ in Gold auf dunklem Grund",
-   "alt_en": "Placeholder graphic “Audio-Bild” in gold on a dark background",
-   "bildunterschrift_de": "",
-   "bildunterschrift_en": "",
-   "quelle": "eigene Platzhalter-Grafik",
-   "lizenz": "eigene Grafik",
-   "lizenz_status": "geklärt",
-   "fotograf": "",
-   "abgerufen_am": "",
-   "verwendung": "privat",
-   "seiten": [
-    "sessions/leo7.html"
-   ]
-  },
-  {
-   "id": "session-leo7-3",
-   "bereich": "privat",
-   "datei": "assets/images/session-leo7-3.jpg",
-   "format": "800 × 300",
-   "status": "fertig",
-   "alt_de": "Platzhalter-Grafik „Breites Banner“ in Gold auf dunklem Grund",
-   "alt_en": "Placeholder graphic “Breites Banner” in gold on a dark background",
-   "bildunterschrift_de": "",
-   "bildunterschrift_en": "",
-   "quelle": "eigene Platzhalter-Grafik",
-   "lizenz": "eigene Grafik",
-   "lizenz_status": "geklärt",
-   "fotograf": "",
-   "abgerufen_am": "",
-   "verwendung": "privat",
-   "seiten": [
-    "sessions/leo7.html"
-   ]
-  },
-  {
-   "id": "session-leo7-4",
-   "bereich": "privat",
-   "datei": "assets/images/session-leo7-4.jpg",
-   "format": "400 × 400",
-   "status": "fertig",
-   "alt_de": "Platzhalter-Grafik „Quadratisches Bild“ in Gold auf dunklem Grund",
-   "alt_en": "Placeholder graphic “Quadratisches Bild” in gold on a dark background",
-   "bildunterschrift_de": "",
-   "bildunterschrift_en": "",
-   "quelle": "eigene Platzhalter-Grafik",
-   "lizenz": "eigene Grafik",
-   "lizenz_status": "geklärt",
-   "fotograf": "",
-   "abgerufen_am": "",
-   "verwendung": "privat",
-   "seiten": [
-    "sessions/leo7.html"
-   ]
-  },
-  {
-   "id": "session-leo7-5",
-   "bereich": "privat",
-   "datei": "assets/images/session-leo7-5.jpg",
-   "format": "680 × 500",
-   "status": "fertig",
-   "alt_de": "Platzhalter-Grafik „Skript-Bild“ in Gold auf dunklem Grund",
-   "alt_en": "Placeholder graphic “Skript-Bild” in gold on a dark background",
-   "bildunterschrift_de": "",
-   "bildunterschrift_en": "",
-   "quelle": "eigene Platzhalter-Grafik",
-   "lizenz": "eigene Grafik",
-   "lizenz_status": "geklärt",
-   "fotograf": "",
-   "abgerufen_am": "",
-   "verwendung": "privat",
-   "seiten": [
-    "sessions/leo7.html"
-   ]
-  },
-  {
-   "id": "session-leo7-6",
-   "bereich": "privat",
-   "datei": "assets/images/session-leo7-6.jpg",
-   "format": "300 × 300",
-   "status": "fertig",
-   "alt_de": "Platzhalter-Grafik „Kleines Quadrat“ in Gold auf dunklem Grund",
-   "alt_en": "Placeholder graphic “Kleines Quadrat” in gold on a dark background",
-   "bildunterschrift_de": "",
-   "bildunterschrift_en": "",
-   "quelle": "eigene Platzhalter-Grafik",
-   "lizenz": "eigene Grafik",
-   "lizenz_status": "geklärt",
-   "fotograf": "",
-   "abgerufen_am": "",
-   "verwendung": "privat",
-   "seiten": [
-    "sessions/leo7.html"
-   ]
-  },
-  {
-   "id": "session-leo7-7",
-   "bereich": "privat",
-   "datei": "assets/images/session-leo7-7.jpg",
-   "format": "900 × 360",
-   "status": "fertig",
-   "alt_de": "Platzhalter-Grafik „Fußzeilen-Banner“ in Gold auf dunklem Grund",
-   "alt_en": "Placeholder graphic “Fußzeilen-Banner” in gold on a dark background",
-   "bildunterschrift_de": "",
-   "bildunterschrift_en": "",
-   "quelle": "eigene Platzhalter-Grafik",
-   "lizenz": "eigene Grafik",
-   "lizenz_status": "geklärt",
-   "fotograf": "",
-   "abgerufen_am": "",
-   "verwendung": "privat",
-   "seiten": [
-    "sessions/leo7.html"
-   ]
   },
   {
    "id": "bedroom",
@@ -1990,8 +1849,7 @@
    "verwendung": "inhalt",
    "seiten": [
     "blog/08-weisse-socke-modetrend.html",
-    "index.html",
-    "sessions/leo7.html"
+    "index.html"
    ]
   },
   {
