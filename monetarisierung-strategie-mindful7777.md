@@ -210,7 +210,7 @@ Nach Download des Lead Magnets → 7 Emails in 14 Tagen:
 
 ## 📱 **COMMUNITY-AUFBAU**
 
-### **WhatsApp Business (+49 163 4692255)**
+### **WhatsApp Business**
 
 **Setup:**
 1. WhatsApp Business App → Unternehmensprofil: "mindful7777 | Hypnose & Regeneration"

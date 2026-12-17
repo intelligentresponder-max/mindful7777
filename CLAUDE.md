@@ -176,7 +176,6 @@ mindful7777/
 ├── pages/                           ← Statische Seiten
 │   └── about / blog / contact / discord / glossar / membership / newsletter / sessions
 │
-├── sessions/leo7.html               ← PRIVAT — niemals öffentlich
 │
 └── vip/                             ← VIP-Bereich
     ├── ares-transformation.html / -en.html
@@ -276,5 +275,4 @@ if (!sessionStorage.getItem('vip-access')) {
 - assets/bilder.json → alle Bilder mit Lizenz und Alt-Text
 - docs/mehrsprachigkeit.md → Sprachumschaltung, hreflang, Screenreader (neue Seiten)
 - docs/content-workflow.md → Ablauf + SEO-Pflichtfelder für neue Inhalte
-- sessions/leo7.html → PRIVAT, niemals verlinken
 - intern/auth.js → Login-Logik, nicht ändern ohne Test
