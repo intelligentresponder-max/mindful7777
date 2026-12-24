@@ -61,7 +61,8 @@ Gumroad und Ko-fi sind abgelöst und werden nicht mehr verlinkt (Ko-fi entfernt
 17.11.2026). Ausnahme: `intern/links_0.html` und `intern/links_2.html` verlinken
 bewusst noch auf das Gumroad-Verkäufer-Dashboard für Andrés eigene
 Verwaltung/Historie, nicht für Kunden. Keine Preise und keine Zahlungslinks auf
-den Seiten (Entscheidung 17.11.2026).
+den Seiten (Entscheidung 17.11.2026). **Einzige Ausnahme** (André, 24.12.2026):
+`sock-anchor-app.html` behält den Stripe-Knopf „Ab 5 € unterstützen“ (freiwillige Unterstützung).
 
 ### Buch (Amazon) + VIP für Leser — Stand 01.12.2026
 - **Titel seit 05.12.2026: „Reset on Demand“** – Das Hypnose-Protokoll für High-Performer (vorher Arbeitstitel
@@ -90,7 +91,7 @@ den Seiten (Entscheidung 17.11.2026).
   (amazonDe, amazonCom, asin, isbn). Alles andere schaltet automatisch um.
 - Leseproben: sock-anchor-ebook.html, lead-magnet.html (self-hosted)
 - Verboten ohne Freigabe: erfundene Rezensionen/Testimonials/Verkaufszahlen,
-  „Bestseller“, Preise oder Zahlungslinks, Secrets im Repo, Löschen (→ archiv/)
+  „Bestseller“, Preise oder Zahlungslinks (Ausnahme: `sock-anchor-app.html`, siehe oben), Secrets im Repo, Löschen (→ archiv/)
 
 ### Plattform-Regeln
 - Gumroad/Ko-fi werden nicht mehr verlinkt; der einzige Kaufweg ist das Buch auf Amazon
