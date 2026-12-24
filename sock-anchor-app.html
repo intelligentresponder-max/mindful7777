@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sock-Anchor App: 90 Sekunden Reset · mindful7777</title>
+<meta name="description" content="Interaktive 90-Sekunden-Routine nach dem Sock-Anchor Protokoll: 4-6-Atmung, feste Geste, 21-Tage-Tracker. Deutsch, Englisch, Spanisch.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://intelligentresponder-max.github.io/mindful7777/sock-anchor-app.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sock-Anchor App: 90 Sekunden Reset">
+<meta property="og:description" content="4-6-Atmung und eine feste Geste mit deinen Socken. Abends aus, morgens an.">
+<meta property="og:url" content="https://intelligentresponder-max.github.io/mindful7777/sock-anchor-app.html">
+<meta property="og:image" content="https://intelligentresponder-max.github.io/mindful7777/assets/images/og-buch.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d3534;--bg2:#0a2a29;--ink:#f3efe6;--mut:#b9cbc6;--acc:#ff7a59;--sock:#f6f3ec}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:800;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(32px,6vw,52px)}h2{font-size:clamp(26px,4vw,36px)}
+.m7-icon{width:1em;height:1em;margin-right:.4em;vertical-align:-.12em;color:var(--acc)}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mut);font-size:17px;max-width:34em}
+button{font:inherit;font-weight:800;border:0;border-radius:999px;min-height:48px;padding:0 22px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.ghost{background:transparent;color:var(--ink);box-shadow:0 0 0 2px #3c7a75 inset}
+
+.top{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:clamp(200px,34vw,420px);background:var(--bg2)}
+.top figure{margin:0;position:relative;overflow:hidden;display:grid;place-items:center}
+.top figure:nth-child(1){background:#174a48}.top figure:nth-child(2){background:#cdd8d3}.top figure:nth-child(3){background:#0a2a29}
+.top figure svg{height:72%;max-width:70%}
+.top figcaption{position:absolute;left:12px;bottom:12px;background:rgba(13,53,52,.9);color:var(--ink);font-weight:800;font-size:14px;border-radius:999px;padding:4px 12px}
+.lang{position:absolute;top:12px;right:max(5vw,16px);display:flex;gap:6px;background:rgba(13,53,52,.92);padding:5px;border-radius:999px}
+.lang button{min-height:40px;padding:0 14px;background:transparent;color:var(--ink);font-size:14px}
+.lang button[aria-pressed=true]{background:var(--sock);color:#0d3534}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.badge{display:inline-block;background:var(--sock);color:#0d3534;font-weight:800;font-size:14px;border-radius:999px;padding:4px 14px;margin-bottom:14px}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.way{background:var(--bg2);color:var(--ink);border-radius:18px;min-height:0;padding:14px 16px;text-align:left}
+.way small{display:block;font-weight:400;color:var(--mut);font-size:14px;line-height:1.35;margin-top:2px}
+.way[aria-pressed=true]{box-shadow:0 0 0 2px var(--acc) inset}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+#go{background:var(--acc);color:#2a0f06}
+.stage{position:relative;aspect-ratio:1;max-width:520px;width:100%;margin:0 auto;display:grid;place-items:center}
+#ring{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#1d5a57,#0f4341 70%);box-shadow:0 0 0 2px #2a6b67 inset;transform:scale(.62);transition:transform 4s ease-in-out}
+#arc{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.sock{position:relative;width:34%;transition:transform .8s ease}
+.read{position:absolute;bottom:7%;left:0;right:0;text-align:center}
+#phase{font-size:clamp(22px,4vw,30px);font-weight:800}
+#count{color:var(--mut)}
+
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:20px 0 0}
+.steps li{background:var(--bg);border-radius:16px;padding:18px;border:2px solid transparent;transition:border-color .3s}
+.steps li.on{border-color:var(--acc)}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps span{color:var(--mut);font-size:15px}
+.steps i{font-style:normal;color:var(--acc);font-weight:800;font-size:14px}
+.photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:clamp(28px,4vw,48px)}
+.photo svg{width:100%;max-height:360px;border-radius:18px;display:block}
+.photo svg[hidden]{display:none}
+
+.track{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:start}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.day{background:#174a48;border-radius:12px;padding:6px 4px;text-align:center}
+.day div{color:var(--mut);font-size:13px}
+.day button{min-height:32px;width:46%;padding:0;margin:2px 1%;border-radius:8px;background:#0d3534;color:var(--mut);font-size:13px}
+.day button.done{background:var(--sock);color:#0d3534}
+#big{display:flex;gap:28px;font-weight:800;line-height:1}
+#big b{display:block;font-size:clamp(36px,7vw,60px);color:var(--acc)}
+#big span{font-size:14px;color:var(--mut);font-weight:600}
+
+.focus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:20px}
+.focus figure{margin:0;background:var(--bg2);border-radius:20px;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;position:relative}
+.focus figcaption{position:absolute;left:14px;bottom:12px;color:var(--mut);font-size:14px;font-weight:600}
+#spiral{width:82%;height:82%;animation:spin 8s linear infinite paused}
+#pend{width:80%;height:86%}
+#arm{transform-origin:100px 10px;animation:swing 1.6s ease-in-out infinite alternate paused}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes swing{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+.focus .ctl{position:absolute;right:12px;bottom:10px}.focus .ctl button{min-height:40px;padding:6px 14px;font-size:14px}
+
+.mail{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;margin-top:6px}
+.cta{background:var(--sock);color:#0d3534}
+.cta .lead{color:#36514e}
+.cta .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:#2a0f06;font-weight:800;text-decoration:none}
+.fine{font-size:14px;color:#4b6461;margin-top:22px;max-width:60em}
+footer{background:var(--bg2);color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero,.photo,.track{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.focus{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Spirale und Pendel laufen nur nach eigenem Klick, deshalb auch bei reduzierter Bewegung */
+.sOn #spiral{animation:spin 8s linear infinite!important}.pOn #arm{animation:swing 1.6s ease-in-out infinite alternate!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sockShape" viewBox="0 0 120 150">
+    <path d="M42 8h44v78c0 6 3 10 8 14l14 11c10 8 9 24-3 30-6 3-13 3-19-1L48 118C40 112 36 104 36 95V8z" fill="var(--c1)"/>
+    <path d="M36 8h50v16H36z" fill="var(--c2)"/>
+    <path d="M36 13h50M36 18h50" stroke="var(--c3)" stroke-width="1.5"/>
+    <path d="M102 112c8 8 6 20-5 24-5 2-11 1-16-2l-6-4c8-2 17-9 27-18z" fill="var(--c2)"/>
+    <path d="M44 30v60c0 8 4 15 10 19" fill="none" stroke="var(--c4)" stroke-width="3" opacity=".6" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<header class="top">
+  <figure><svg viewBox="0 0 120 150" aria-hidden="true" style="--c1:#f6f3ec;--c2:#e3ded2;--c3:#cfc8b8;--c4:#fff"><use href="#sockShape"/></svg><figcaption data-t="cWhite">Weiß</figcaption></figure>
+  <figure><svg viewBox="0 0 120 150" aria-hidden="true" style="--c1:#1d1f21;--c2:#2c2f32;--c3:#44494d;--c4:#5a6065"><use href="#sockShape"/></svg><figcaption data-t="cBlack">Schwarz</figcaption></figure>
+  <figure><svg viewBox="0 0 120 150" aria-hidden="true" style="--c1:#9ba1a3;--c2:#83898b;--c3:#6d7375;--c4:#c3c8ca"><use href="#sockShape"/></svg><figcaption data-t="cGrey">Grau</figcaption></figure>
+  <div class="lang" role="group" aria-label="Sprache / Language / Idioma">
+    <button data-l="de" lang="de" aria-label="Deutsch" aria-pressed="true">DE</button><button data-l="en" lang="en" aria-label="English" aria-pressed="false">EN</button><button data-l="es" lang="es" aria-label="Español" aria-pressed="false">ES</button>
+  </div>
+</header>
+
+<main>
+<section class="band"><div class="wrap hero">
+  <div>
+    <span class="badge" data-t="badge">In der Praxis erprobt</span>
+    <h1><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6v16" /> <path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /> <path d="M9 11h6" /> <circle cx="12" cy="4" r="2" /></svg><span data-t="h1">Sock-Anchor: zwei Wege, ein Anker</span></h1>
+    <p class="lead" data-t="intro"></p>
+    <div class="ways" role="group">
+      <button class="way" id="wA" aria-pressed="true"><span data-t="wA"></span><small data-t="wAs"></small></button>
+      <button class="way" id="wM" aria-pressed="false"><span data-t="wM"></span><small data-t="wMs"></small></button>
+    </div>
+    <div class="ctl">
+      <button id="go"></button>
+      <button id="snd" class="ghost" aria-pressed="true"></button>
+    </div>
+    <p id="step" class="lead" style="margin-top:14px" aria-live="polite"></p>
+  </div>
+  <div class="stage">
+    <div id="ring"></div>
+    <svg id="arc" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="none" stroke="#24625e" stroke-width="2"/><circle id="prog" cx="50" cy="50" r="47" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="295.3" stroke-dashoffset="295.3"/></svg>
+    <svg class="sock" id="sockimg" viewBox="0 0 120 150" aria-hidden="true" style="--c1:#f6f3ec;--c2:#e3ded2;--c3:#cfc8b8;--c4:#fff"><use href="#sockShape"/></svg>
+    <div class="read"><div id="phase"></div><div id="count"></div></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--bg2)"><div class="wrap">
+  <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" /> <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" /> <path d="M16 17h4" /> <path d="M4 13h4" /></svg><span id="stepsH">Weg 1 · Abends: Socken aus</span></h2>
+  <ol class="steps" id="list"></ol>
+  <div class="photo">
+    <svg id="imgA" viewBox="0 0 400 260" aria-hidden="true" style="--c1:#f6f3ec;--c2:#e3ded2;--c3:#cfc8b8;--c4:#fff"><rect width="400" height="260" fill="#123f3e"/><circle cx="312" cy="66" r="30" fill="#f3efe6"/><circle cx="325" cy="57" r="27" fill="#123f3e"/><path d="M0 222h400v38H0z" fill="#0d3534"/><use href="#sockShape" x="120" y="42" width="150" height="188"/></svg>
+    <svg id="imgM" viewBox="0 0 400 260" aria-hidden="true" hidden style="--c1:#f6f3ec;--c2:#e3ded2;--c3:#cfc8b8;--c4:#fff"><rect width="400" height="260" fill="#2a6b67"/><circle cx="312" cy="70" r="30" fill="#ff7a59"/><path d="M312 22v-12M312 130v-12M264 70h-12M372 70h-12" stroke="#ff7a59" stroke-width="5" stroke-linecap="round"/><path d="M0 222h400v38H0z" fill="#174a48"/><use href="#sockShape" x="120" y="42" width="150" height="188"/></svg>
+    <p class="lead" id="ptxt"></p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap track">
+  <div>
+    <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="m9 15 2 2 4-4" /></svg><span data-t="trackH">21 Tage üben</span></h2>
+    <p class="lead" id="tp" style="color:var(--ink)"></p>
+    <p class="lead" data-t="trackT"></p>
+    <div id="big"><div><b id="cA">0</b><span data-t="eve"></span></div><div><b id="cM">0</b><span data-t="mor"></span></div></div>
+    <div class="ctl"><button id="reset" class="ghost" data-t="reset"></button></div>
+    <p class="lead" style="margin-top:20px;color:var(--ink);font-weight:600" data-t="try"></p>
+  </div>
+  <div class="days" id="days"></div>
+</div></section>
+
+<section class="band" id="focusSec" style="background:var(--bg)"><div class="wrap">
+  <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></svg><span data-t="fH">Spirale und Pendel</span></h2>
+  <p class="lead" data-t="fT"></p>
+  <div class="ctl"><button id="fBtn" class="ghost"></button></div>
+  <div class="focus">
+    <figure><svg id="spiral" viewBox="-100 -100 200 200" aria-hidden="true"><path id="spPath" fill="none" stroke="var(--sock)" stroke-width="5" stroke-linecap="round"/><circle r="5" fill="var(--acc)"/></svg><figcaption data-t="fS"></figcaption><div class="ctl"><button id="bSp" class="ghost"></button></div></figure>
+    <figure><svg id="pend" viewBox="0 0 200 230" aria-hidden="true"><circle cx="100" cy="10" r="5" fill="var(--mut)"/><g id="arm"><line x1="100" y1="10" x2="100" y2="170" stroke="var(--mut)" stroke-width="2"/><circle cx="100" cy="186" r="20" fill="var(--acc)"/><circle cx="93" cy="179" r="6" fill="#ffb39f"/></g></svg><figcaption data-t="fP"></figcaption><div class="ctl"><button id="bPe" class="ghost"></button></div></figure>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--bg2)" id="feedback"><div class="wrap">
+  <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /> <path d="M7 11h10" /> <path d="M7 15h6" /> <path d="M7 7h8" /></svg><span data-t="fbH">Dein Feedback</span></h2>
+  <p class="lead" data-t="fbT"></p>
+  <a class="mail ghost" id="fbMail" href="mailto:mindful7777@gmail.com" data-t="fbB"></a>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14" /> <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /> <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /> <rect x="3" y="7" width="18" height="4" rx="1" /></svg><span data-t="ctaH">Sock-Anchor App unterstützen</span></h2>
+  <p class="lead" data-t="ctaT"></p>
+  <a class="btn" href="https://buy.stripe.com/6oU7sN66y6Uc1DH6UQes002" target="_blank" rel="noopener noreferrer" data-t="ctaB"></a>
+  <p class="fine" data-t="fine"></p>
+</div></section>
+</main>
+
+<footer class="band" style="padding-block:18px"><div class="wrap">
+  <a href="index.html">mindful7777</a><a href="buch.html" data-t="lBook">Das Buch</a><a href="impressum.html" id="lImp" data-t="lImp">Impressum</a><a href="datenschutz.html" id="lPriv" data-t="lPriv">Datenschutz</a>
+</div></footer>
+
+<script>
+{
+const L={
+de:{lBook:"Das Buch",lImp:"Impressum",lPriv:"Datenschutz",sGo:"Spirale starten",sStop:"Spirale anhalten",pGo:"Pendel starten",pStop:"Pendel anhalten",bGo:"Beide starten",bStop:"Beide anhalten",
+ fbH:"Dein Feedback",fbT:"Wie hat sich der Anker für dich angefühlt? Schreib ein paar Sätze per E-Mail. Bitte keine Gesundheitsdaten und keine Bilder von anderen Personen.",fbB:"Feedback per E-Mail senden",fbS:"Feedback zur Sock-Anchor App",
+ cWhite:"Weiß",cBlack:"Schwarz",cGrey:"Grau",badge:"In der Praxis erprobt",h1:"Sock-Anchor: zwei Wege, ein Anker",
+ intro:"90 Sekunden aus ruhiger 4-6-Atmung und einer festen Geste mit deinen Socken. Abends ziehst du sie aus, morgens ziehst du sie an. Wähle deinen Weg und folge dem Kreis und den Tönen.",
+ wA:"Abends: Socken aus",wAs:"Für einen Moment der Ruhe nach einem langen Tag auf den Beinen.",wM:"Morgens: Socken an",wMs:"Nach einer Nacht barfuß im Bett.",
+ stop:"Abbrechen",son:"Ton an",soff:"Ton aus",ready:"Bereit",sec:"90 Sekunden",done:"Geschafft",inh:"Einatmen",exh:"Ausatmen",
+ trackH:"21 Tage üben",trackT:"Der Anker, den du hier setzt, verbindet die Geste mit reiner Entspannung und einem guten Gefühl. Durch die tägliche Wiederholung verknüpft sich beides immer leichter: Mit der Zeit kann die Geste allein dieses Gefühl wecken. A steht für abends, M für morgens. Nach einer Übung wird der Tag automatisch abgehakt. Der Fortschritt bleibt nur in diesem Browser.",
+ fH:"Spirale und Pendel",fT:"Zum Einstimmen vor der Übung: Richte den Blick weich auf die langsame Spirale oder folge dem Pendel mit den Augen. Atme dabei ruhig weiter. Wenn dir schwindelig wird, schau einfach weg.",fS:"Langsame Spirale",fP:"Pendel",
+ eve:"abends",mor:"morgens",reset:"Zurücksetzen",day:"Tag",try:"Probier es aus und finde selbst heraus, ob es dir guttut.",
+ ctaH:"Sock-Anchor App unterstützen",ctaT:"Die App ist frei nutzbar. Wenn sie dir guttut, unterstütze das Projekt mit mindestens 5 €.",ctaB:"Ab 5 € unterstützen",
+ fine:"Diese Übung ist eine Entspannungsroutine und ersetzt keine medizinische oder psychotherapeutische Beratung. Nicht beim Autofahren oder bei der Arbeit anwenden. Wenn dir schwindelig wird, atme normal weiter und brich die Übung ab.",
+ A:{b:"Abends starten",h:"Weg 1 · Abends: Socken aus",start:"Setz dich auf einen festen Stuhl, beide Füße auf dem Boden. Handy auf lautlos.",
+  p:"Abends: Spür die weiche Baumwolle und die Wärme des Tages im Stoff, bevor du die Socke langsam ausziehst. Weiß, schwarz oder grau: Es zählt, dass du die Geste jedes Mal gleich und bewusst ausführst.",
+  S:[["Ankommen","Setz dich auf einen festen Stuhl, beide Füße flach auf dem Boden. Handy lautlos. Spür, wie deine Füße nach dem langen Tag in den Socken stecken."],
+     ["4-6-Atmung","4 Sekunden durch die Nase ein, 6 Sekunden langsam aus. Lass beim Ausatmen die Schultern sinken. Folge dem Kreis."],
+     ["Die Geste","Spür die weiche Baumwolle und die Wärme des Tages im Stoff, bevor du die Socke langsam ausziehst, Stück für Stück, und spür, wie die Luft deinen Fuß berührt. Weiß, schwarz oder grau: Es zählt, dass du die Geste jedes Mal gleich und bewusst ausführst."],
+     ["Stille","Stell den nackten Fuß auf den Boden. Spür die Kühle und den Halt unter dir. Atme ruhig weiter."],
+     ["Abschluss","Leg die Socke bewusst zur Seite. Augen auf, kurz strecken. Der Tag wird abgehakt."]]},
+ M:{b:"Morgens starten",h:"Weg 2 · Morgens: Socken an",start:"Setz dich auf die Bettkante, die nackten Füße auf dem Boden.",
+  p:"Morgens: Fühl die Maschen und die Weichheit der frischen Socke in deiner Hand, bevor du sie langsam anziehst. Spür, wie der Stoff deinen Fuß nach der Nacht barfuß warm umschließt.",
+  S:[["Ankommen","Setz dich auf die Bettkante, die nackten Füße auf dem Boden. Spür den Boden unter den Sohlen nach der Nacht barfuß im Bett."],
+     ["4-6-Atmung","4 Sekunden durch die Nase ein, 6 Sekunden langsam aus. Mit jedem Atemzug ein bisschen wacher. Folge dem Kreis."],
+     ["Die Geste","Fühl die Maschen und die Weichheit der frischen Socke in deiner Hand, bevor du sie langsam über Zehen, Ferse und Knöchel ziehst. Spür, wie der Stoff deinen Fuß nach der Nacht barfuß warm umschließt. Weiß, schwarz oder grau: Es zählt, dass du die Geste jedes Mal gleich und bewusst ausführst."],
+     ["Aufrichten","Stell den Fuß auf den Boden und spür die Socke unter der Sohle. Richte dich auf und atme weiter."],
+     ["Start","Steh langsam auf und mach den ersten Schritt bewusst. Der Tag wird abgehakt."]]}},
+en:{lBook:"The book",lImp:"Legal notice",lPriv:"Privacy",sGo:"Start spiral",sStop:"Stop spiral",pGo:"Start pendulum",pStop:"Stop pendulum",bGo:"Start both",bStop:"Stop both",
+ fbH:"Your feedback",fbT:"How did the anchor feel for you? Write a few sentences by email. Please share no health details and no pictures of other people.",fbB:"Send feedback by email",fbS:"Feedback on the Sock-Anchor app",
+ cWhite:"White",cBlack:"Black",cGrey:"Grey",badge:"Tried and tested in practice",h1:"Sock-Anchor: two ways, one anchor",
+ intro:"90 seconds of calm 4-6 breathing and one fixed gesture with your socks. In the evening you take them off, in the morning you put them on. Choose your way and follow the circle and the tones.",
+ wA:"Evening: socks off",wAs:"For a moment of calm after a long day on your feet.",wM:"Morning: socks on",wMs:"After a night barefoot in bed.",
+ stop:"Stop",son:"Sound on",soff:"Sound off",ready:"Ready",sec:"90 seconds",done:"Done",inh:"Breathe in",exh:"Breathe out",
+ trackH:"Practise for 21 days",trackT:"The anchor you set here links the gesture with pure relaxation and a good feeling. Through daily repetition the two connect more and more easily: over time, the gesture alone can bring that feeling back. E stands for evening, M for morning. After each exercise the day is ticked off automatically. Your progress stays in this browser only.",
+ fH:"Spiral and pendulum",fT:"To settle in before the exercise: rest your gaze softly on the slow spiral or follow the pendulum with your eyes. Keep breathing calmly. If you feel dizzy, simply look away.",fS:"Slow spiral",fP:"Pendulum",
+ eve:"evening",mor:"morning",reset:"Reset",day:"Day",try:"Try it and find out for yourself whether it does you good.",
+ ctaH:"Support the Sock-Anchor app",ctaT:"The app is free to use. If it does you good, support the project with at least €5.",ctaB:"Support from €5",
+ fine:"This exercise is a relaxation routine and does not replace medical or psychotherapeutic advice. Do not use while driving or working. If you feel dizzy, breathe normally and stop.",
+ A:{b:"Start evening routine",h:"Way 1 · Evening: socks off",start:"Sit on a solid chair, both feet on the floor. Phone on silent.",
+  p:"Evening: feel the soft cotton and the warmth of the day in the fabric before you slowly take off your sock. White, black or grey: what counts is doing the gesture the same mindful way every time.",
+  S:[["Arrive","Sit on a solid chair, both feet flat on the floor. Phone on silent. Notice how your feet feel in your socks after the long day."],
+     ["4-6 breathing","4 seconds in through the nose, 6 seconds slowly out. Let your shoulders drop as you breathe out. Follow the circle."],
+     ["The gesture","Feel the soft cotton and the warmth of the day in the fabric before you slowly take off your sock, bit by bit, and notice the air touching your foot. White, black or grey: what counts is doing the gesture the same mindful way every time."],
+     ["Stillness","Place your bare foot on the floor. Feel the coolness and the support beneath you. Keep breathing calmly."],
+     ["Close","Lay the sock aside mindfully. Open your eyes, stretch briefly. The day is ticked off."]]},
+ M:{b:"Start morning routine",h:"Way 2 · Morning: socks on",start:"Sit on the edge of the bed, bare feet on the floor.",
+  p:"Morning: feel the stitches and the softness of the fresh sock in your hand before you slowly put it on. Notice how the fabric warmly wraps your foot after a night barefoot.",
+  S:[["Arrive","Sit on the edge of the bed, bare feet on the floor. Feel the floor under your soles after a night barefoot in bed."],
+     ["4-6 breathing","4 seconds in through the nose, 6 seconds slowly out. A little more awake with every breath. Follow the circle."],
+     ["The gesture","Feel the stitches and the softness of the fresh sock in your hand before you slowly pull it over toes, heel and ankle. Notice how the fabric warmly wraps your foot after a night barefoot. White, black or grey: what counts is doing the gesture the same mindful way every time."],
+     ["Sit up","Place your foot on the floor and feel the sock under your sole. Sit upright and keep breathing."],
+     ["Start","Stand up slowly and take the first step mindfully. The day is ticked off."]]}},
+es:{lBook:"El libro",lImp:"Aviso legal",lPriv:"Privacidad",sGo:"Iniciar espiral",sStop:"Parar espiral",pGo:"Iniciar péndulo",pStop:"Parar péndulo",bGo:"Iniciar ambos",bStop:"Parar ambos",
+ fbH:"Tu opinión",fbT:"¿Cómo has sentido el ancla? Escribe unas frases por correo. Por favor, no compartas datos de salud ni fotos de otras personas.",fbB:"Enviar opinión por correo",fbS:"Opinión sobre la app Sock-Anchor",
+ cWhite:"Blanco",cBlack:"Negro",cGrey:"Gris",badge:"Probado en la práctica",h1:"Sock-Anchor: dos caminos, un ancla",
+ intro:"90 segundos de respiración tranquila 4-6 y un gesto fijo con tus calcetines. Por la noche te los quitas, por la mañana te los pones. Elige tu camino y sigue el círculo y los tonos.",
+ wA:"Noche: quitarse los calcetines",wAs:"Para un momento de calma después de un largo día de pie.",wM:"Mañana: ponerse los calcetines",wMs:"Después de una noche descalzo en la cama.",
+ stop:"Parar",son:"Sonido sí",soff:"Sonido no",ready:"Listo",sec:"90 segundos",done:"Hecho",inh:"Inspira",exh:"Espira",
+ trackH:"Practica 21 días",trackT:"El ancla que creas aquí une el gesto con relajación pura y una buena sensación. Con la repetición diaria ambos se conectan cada vez con más facilidad: con el tiempo, el gesto por sí solo puede despertar esa sensación. N significa noche, M mañana. Después de cada ejercicio el día se marca automáticamente. Tu progreso se guarda solo en este navegador.",
+ fH:"Espiral y péndulo",fT:"Para entrar en calma antes del ejercicio: posa la mirada suavemente en la espiral lenta o sigue el péndulo con los ojos. Sigue respirando con calma. Si te mareas, simplemente aparta la vista.",fS:"Espiral lenta",fP:"Péndulo",
+ eve:"noche",mor:"mañana",reset:"Reiniciar",day:"Día",try:"Pruébalo y descubre tú mismo si te sienta bien.",
+ ctaH:"Apoya la app Sock-Anchor",ctaT:"La app es de uso libre. Si te sienta bien, apoya el proyecto con al menos 5 €.",ctaB:"Apoyar desde 5 €",
+ fine:"Este ejercicio es una rutina de relajación y no sustituye el consejo médico ni psicoterapéutico. No lo uses mientras conduces o trabajas. Si te mareas, respira con normalidad y detén el ejercicio.",
+ A:{b:"Empezar rutina de noche",h:"Camino 1 · Noche: quitarse los calcetines",start:"Siéntate en una silla firme, los dos pies en el suelo. Móvil en silencio.",
+  p:"Por la noche: siente el algodón suave y el calor del día en la tela antes de quitarte el calcetín despacio. Blanco, negro o gris: lo que cuenta es hacer el gesto siempre igual y con atención.",
+  S:[["Llegar","Siéntate en una silla firme, los dos pies apoyados en el suelo. Móvil en silencio. Siente cómo están tus pies en los calcetines después del largo día."],
+     ["Respiración 4-6","Inspira 4 segundos por la nariz y espira 6 segundos despacio. Deja caer los hombros al espirar. Sigue el círculo."],
+     ["El gesto","Siente el algodón suave y el calor del día en la tela antes de quitarte el calcetín despacio, poco a poco, y nota cómo el aire toca tu pie. Blanco, negro o gris: lo que cuenta es hacer el gesto siempre igual y con atención."],
+     ["Quietud","Apoya el pie descalzo en el suelo. Siente el frescor y el apoyo bajo ti. Sigue respirando con calma."],
+     ["Cierre","Deja el calcetín a un lado con atención. Abre los ojos y estírate. El día se marca."]]},
+ M:{b:"Empezar rutina de mañana",h:"Camino 2 · Mañana: ponerse los calcetines",start:"Siéntate en el borde de la cama, los pies descalzos en el suelo.",
+  p:"Por la mañana: siente los puntos y la suavidad del calcetín limpio en tu mano antes de ponértelo despacio. Nota cómo la tela envuelve tu pie con calidez después de una noche descalzo.",
+  S:[["Llegar","Siéntate en el borde de la cama, los pies descalzos en el suelo. Siente el suelo bajo las plantas después de una noche descalzo en la cama."],
+     ["Respiración 4-6","Inspira 4 segundos por la nariz y espira 6 segundos despacio. Un poco más despierto con cada respiración. Sigue el círculo."],
+     ["El gesto","Siente los puntos y la suavidad del calcetín limpio en tu mano antes de pasarlo despacio por los dedos, el talón y el tobillo. Nota cómo la tela envuelve tu pie con calidez después de una noche descalzo. Blanco, negro o gris: lo que cuenta es hacer el gesto siempre igual y con atención."],
+     ["Erguirse","Apoya el pie en el suelo y siente el calcetín bajo la planta. Siéntate erguido y sigue respirando."],
+     ["Empezar","Levántate despacio y da el primer paso con atención. El día se marca."]]}}};
+const T=[[0,10],[10,50],[50,70],[70,85],[85,90]];
+const AB={de:["A","M"],en:["E","M"],es:["N","M"]};
+const $=id=>document.getElementById(id);
+let sOn=false,pOn=false,lang="de",way="A",ac=null,sound=true,run=false,t0=0,raf=0,last=-1,lastStep=-1;
+const ring=$("ring"),prog=$("prog");
+const store=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const load=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+
+function render(){
+  const X=L[lang],D=X[way];
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>{e.textContent=X[e.dataset.t]});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+  $("wA").setAttribute("aria-pressed",way==="A");$("wM").setAttribute("aria-pressed",way==="M");
+  $("go").textContent=run?X.stop:D.b;
+  $("snd").textContent=sound?X.son:X.soff;
+  $("stepsH").textContent=D.h;
+  if(!run){$("step").textContent=D.start;$("phase").textContent=X.ready;$("count").textContent=X.sec}
+  $("list").innerHTML=D.S.map((x,i)=>`<li${i===lastStep?' class="on"':''}><i>${T[i][0]}–${T[i][1]} s</i><b>${x[0]}</b><span>${x[1]}</span></li>`).join("");
+  $("tp").textContent=D.p;$("ptxt").textContent=D.p;updF();
+  $("imgA").toggleAttribute("hidden",way!=="A");$("imgM").toggleAttribute("hidden",way!=="M");
+  $("fbMail").href="mailto:mindful7777@gmail.com?subject="+encodeURIComponent(X.fbS);
+  const s=lang==="de"?"":"-en";$("lImp").href="impressum"+s+".html";$("lPriv").href="datenschutz"+s+".html";
+  drawDays();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{lang=b.dataset.l;store("sockanchor.lang",lang);render()});
+$("wA").onclick=()=>{if(run)stop();way="A";store("sockanchor.way",way);render()};
+$("wM").onclick=()=>{if(run)stop();way="M";store("sockanchor.way",way);render()};
+
+function tone(f1,f2,dur,vol){
+  if(!sound)return;
+  try{
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime;
+    o.type="sine";o.frequency.setValueAtTime(f1,n);o.frequency.linearRampToValueAtTime(f2,n+dur);
+    g.gain.setValueAtTime(0,n);g.gain.linearRampToValueAtTime(vol,n+.4);g.gain.linearRampToValueAtTime(0,n+dur);
+    o.connect(g).connect(ac.destination);o.start(n);o.stop(n+dur+.05);
+  }catch(e){}
+}
+const bell=()=>{way==="M"?(tone(660,660,1.6,.11),tone(990,990,1.2,.05)):(tone(528,528,1.8,.12),tone(792,792,1.4,.05))};
+
+function stop(msg){
+  run=false;cancelAnimationFrame(raf);last=-1;lastStep=-1;
+  ring.style.transition="transform 1.5s ease";ring.style.transform="scale(.62)";
+  prog.style.strokeDashoffset=295.3;$("sockimg").style.transform="";
+  render();if(msg)$("phase").textContent=msg;
+}
+function loop(){
+  const X=L[lang],S=X[way].S,el=(performance.now()-t0)/1000;
+  if(el>=90){bell();markToday(way);stop(X.done);return}
+  prog.style.strokeDashoffset=295.3*(1-el/90);
+  $("count").textContent=Math.ceil(90-el)+" s";
+  const si=T.findIndex(x=>el>=x[0]&&el<x[1]);
+  if(si!==lastStep){
+    lastStep=si;bell();
+    document.querySelectorAll(".steps li").forEach((l,i)=>l.classList.toggle("on",i===si));
+    $("step").textContent=S[si][1];
+    $("sockimg").style.transform=si===2?(way==="A"?"translateY(14%) scale(.9)":"translateY(-6%) scale(1.05)"):"";
+  }
+  if(si===1){
+    const c=(el-10)%10,ph=c<4?"in":"out",k=Math.floor((el-10)/10)*2+(ph==="in"?0:1);
+    if(k!==last){
+      last=k;
+      if(ph==="in"){ring.style.transition="transform 4s ease-in-out";ring.style.transform="scale(1)";tone(220,330,4,.08)}
+      else{ring.style.transition="transform 6s ease-in-out";ring.style.transform="scale(.62)";tone(330,196,6,.07)}
+    }
+    $("phase").textContent=ph==="in"?X.inh:X.exh;
+  }else{
+    $("phase").textContent=S[si][0];
+    if(last!==-2){last=-2;ring.style.transition="transform 3s ease";ring.style.transform="scale(.78)"}
+  }
+  raf=requestAnimationFrame(loop);
+}
+$("go").onclick=()=>{
+  if(run){stop();return}
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
+  run=true;t0=performance.now();$("go").textContent=L[lang].stop;loop();
+};
+$("snd").onclick=e=>{sound=!sound;e.currentTarget.setAttribute("aria-pressed",sound);e.currentTarget.textContent=sound?L[lang].son:L[lang].soff};
+
+const KEY="sockanchor.days2";
+let D={A:[],M:[]};
+try{const v=JSON.parse(load(KEY)||"null");if(v&&Array.isArray(v.A)&&Array.isArray(v.M))D=v}catch(e){}
+const save=()=>store(KEY,JSON.stringify(D));
+function drawDays(){
+  const X=L[lang],ab=AB[lang];
+  $("days").innerHTML=Array.from({length:21},(_,i)=>`<div class="day"><div>${i+1}</div>${["A","M"].map((w,j)=>`<button data-i="${i}" data-w="${w}" class="${D[w][i]?"done":""}" aria-pressed="${!!D[w][i]}" aria-label="${X.day} ${i+1} ${w==="A"?X.eve:X.mor}">${ab[j]}</button>`).join("")}</div>`).join("");
+  $("cA").textContent=D.A.filter(Boolean).length+"/21";$("cM").textContent=D.M.filter(Boolean).length+"/21";
+}
+$("days").onclick=e=>{const b=e.target.closest("button");if(!b)return;const w=b.dataset.w,i=+b.dataset.i;D[w][i]=!D[w][i];save();drawDays()};
+function markToday(w){let k=0;while(k<21&&D[w][k])k++;if(k<21){D[w][k]=true;save()}}
+$("reset").onclick=()=>{D={A:[],M:[]};save();drawDays()};
+
+{let d="";for(let t=0;t<=16*Math.PI;t+=0.06){const r=1.85*t;d+=(d?"L":"M")+(r*Math.cos(t)).toFixed(1)+" "+(r*Math.sin(t)).toFixed(1)}$("spPath").setAttribute("d",d)}
+function updF(){const X=L[lang];$("focusSec").classList.toggle("sOn",sOn);$("focusSec").classList.toggle("pOn",pOn);
+  $("bSp").textContent=sOn?X.sStop:X.sGo;$("bPe").textContent=pOn?X.pStop:X.pGo;$("fBtn").textContent=(sOn&&pOn)?X.bStop:X.bGo}
+$("bSp").onclick=()=>{sOn=!sOn;updF()};$("bPe").onclick=()=>{pOn=!pOn;updF()};
+$("fBtn").onclick=()=>{const v=!(sOn&&pOn);sOn=pOn=v;updF()};
+
+const sl=new URLSearchParams(location.search).get("lang")||load("sockanchor.lang"),sw=load("sockanchor.way");
+if(L[sl])lang=sl;else{const n=(navigator.language||"de").slice(0,2);if(L[n])lang=n}
+if(sw==="A"||sw==="M")way=sw;
+render();
+}
+</script>
+</body>
+</html>
