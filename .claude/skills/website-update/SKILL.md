@@ -14,7 +14,7 @@ Live: https://intelligentresponder-max.github.io/mindful7777/ · Deploy: `.githu
    bei Sprachen `docs/mehrsprachigkeit.md`. DE und EN auf jeder Seite.
 3. **Seite schreiben** nach Vorlage (`docs/content-workflow.md`): `<title>` ≤ 60 Zeichen, `meta description` ≤ 155,
    `canonical`, `og:title`, `og:description`, `og:image` (1200 × 630, vorhandenes Bild aus `assets/images/`).
-   Jede öffentliche Seite höchstens 1 Klick vom Buch (`buch.html`). Keine Preise, keine Zahlungslinks.
+   Jede öffentliche Seite höchstens 1 Klick vom Buch (`buch.html`). Keine Preise, keine Zahlungslinks (einzige Ausnahme: `sock-anchor-app.html`).
 4. **Bilder** (siehe unten), dann die Skripte laufen lassen:
    ```bash
    python3 scripts/icons_einsetzen.py      # Icon an jeder Überschrift

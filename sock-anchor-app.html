@@ -5,18 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sock-Anchor App: 90 Sekunden Reset · mindful7777</title>
 <meta name="description" content="Interaktive 90-Sekunden-Routine nach dem Sock-Anchor Protokoll: 4-6-Atmung, feste Geste, 21-Tage-Tracker. Deutsch, Englisch, Spanisch.">
-<meta name="robots" content="noindex">
 <link rel="canonical" href="https://intelligentresponder-max.github.io/mindful7777/sock-anchor-app.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sock-Anchor App: 90 Sekunden Reset">
 <meta property="og:description" content="4-6-Atmung und eine feste Geste mit deinen Socken. Abends aus, morgens an.">
 <meta property="og:url" content="https://intelligentresponder-max.github.io/mindful7777/sock-anchor-app.html">
 <meta property="og:image" content="https://intelligentresponder-max.github.io/mindful7777/assets/images/og-buch.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sock-Anchor App: 90 Sekunden Reset">
+<meta name="twitter:description" content="4-6-Atmung und eine feste Geste mit deinen Socken. Abends aus, morgens an.">
+<meta name="twitter:image:alt" content="Buchkarte: Titel „Reset on Demand“ mit Untertitel, rechts das Buchcover in Mitternachtsblau">
+<meta property="og:image:alt" content="Buchkarte: Titel „Reset on Demand“ mit Untertitel, rechts das Buchcover in Mitternachtsblau">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0d3534;--bg2:#0a2a29;--ink:#f3efe6;--mut:#b9cbc6;--acc:#ff7a59;--sock:#f6f3ec}
+:root{color-scheme:dark;--m7-icon:#ff7a59;--bg:#0d3534;--bg2:#0a2a29;--ink:#f3efe6;--mut:#b9cbc6;--acc:#ff7a59;--sock:#f6f3ec}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
@@ -101,6 +105,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 /* Spirale und Pendel laufen nur nach eigenem Klick, deshalb auch bei reduzierter Bewegung */
 .sOn #spiral{animation:spin 8s linear infinite!important}.pOn #arm{animation:swing 1.6s ease-in-out infinite alternate!important}
 </style>
+<style id="m7-icon-css">.m7-icon{display:inline-block;width:1em;height:1em;vertical-align:-.125em;margin-right:.4em;flex:none;stroke:var(--m7-icon,#D4A574);fill:none;overflow:visible}:where(img[width][height]){height:auto}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -126,7 +131,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 <section class="band"><div class="wrap hero">
   <div>
     <span class="badge" data-t="badge">In der Praxis erprobt</span>
-    <h1><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6v16" /> <path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /> <path d="M9 11h6" /> <circle cx="12" cy="4" r="2" /></svg><span data-t="h1">Sock-Anchor: zwei Wege, ein Anker</span></h1>
+    <h1><svg class="m7-icon" data-icon="anchor" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v16" /><path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /><path d="M9 11h6" /><circle cx="12" cy="4" r="2" /></svg><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6v16" /> <path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /> <path d="M9 11h6" /> <circle cx="12" cy="4" r="2" /></svg><span data-t="h1">Sock-Anchor: zwei Wege, ein Anker</span></h1>
     <p class="lead" data-t="intro"></p>
     <div class="ways" role="group">
       <button class="way" id="wA" aria-pressed="true"><span data-t="wA"></span><small data-t="wAs"></small></button>
@@ -147,7 +152,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 </div></section>
 
 <section class="band" style="background:var(--bg2)"><div class="wrap">
-  <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" /> <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" /> <path d="M16 17h4" /> <path d="M4 13h4" /></svg><span id="stepsH">Weg 1 · Abends: Socken aus</span></h2>
+  <h2><svg class="m7-icon" data-icon="footprints" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" /><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" /><path d="M16 17h4" /><path d="M4 13h4" /></svg><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" /> <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" /> <path d="M16 17h4" /> <path d="M4 13h4" /></svg><span id="stepsH">Weg 1 · Abends: Socken aus</span></h2>
   <ol class="steps" id="list"></ol>
   <div class="photo">
     <svg id="imgA" viewBox="0 0 400 260" aria-hidden="true" style="--c1:#f6f3ec;--c2:#e3ded2;--c3:#cfc8b8;--c4:#fff"><rect width="400" height="260" fill="#123f3e"/><circle cx="312" cy="66" r="30" fill="#f3efe6"/><circle cx="325" cy="57" r="27" fill="#123f3e"/><path d="M0 222h400v38H0z" fill="#0d3534"/><use href="#sockShape" x="120" y="42" width="150" height="188"/></svg>
@@ -158,7 +163,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 
 <section class="band"><div class="wrap track">
   <div>
-    <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="m9 15 2 2 4-4" /></svg><span data-t="trackH">21 Tage üben</span></h2>
+    <h2><svg class="m7-icon" data-icon="calendar-check" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="m9 15 2 2 4-4" /></svg><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="m9 15 2 2 4-4" /></svg><span data-t="trackH">21 Tage üben</span></h2>
     <p class="lead" id="tp" style="color:var(--ink)"></p>
     <p class="lead" data-t="trackT"></p>
     <div id="big"><div><b id="cA">0</b><span data-t="eve"></span></div><div><b id="cM">0</b><span data-t="mor"></span></div></div>
@@ -169,7 +174,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 </div></section>
 
 <section class="band" id="focusSec" style="background:var(--bg)"><div class="wrap">
-  <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></svg><span data-t="fH">Spirale und Pendel</span></h2>
+  <h2><svg class="m7-icon" data-icon="target" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></svg><span data-t="fH">Spirale und Pendel</span></h2>
   <p class="lead" data-t="fT"></p>
   <div class="ctl"><button id="fBtn" class="ghost"></button></div>
   <div class="focus">
@@ -179,13 +184,13 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 </div></section>
 
 <section class="band" style="background:var(--bg2)" id="feedback"><div class="wrap">
-  <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /> <path d="M7 11h10" /> <path d="M7 15h6" /> <path d="M7 7h8" /></svg><span data-t="fbH">Dein Feedback</span></h2>
+  <h2><svg class="m7-icon" data-icon="message-square-text" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /><path d="M7 11h10" /><path d="M7 15h6" /><path d="M7 7h8" /></svg><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /> <path d="M7 11h10" /> <path d="M7 15h6" /> <path d="M7 7h8" /></svg><span data-t="fbH">Dein Feedback</span></h2>
   <p class="lead" data-t="fbT"></p>
   <a class="mail ghost" id="fbMail" href="mailto:mindful7777@gmail.com" data-t="fbB"></a>
 </div></section>
 
 <section class="band cta"><div class="wrap">
-  <h2><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14" /> <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /> <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /> <rect x="3" y="7" width="18" height="4" rx="1" /></svg><span data-t="ctaH">Sock-Anchor App unterstützen</span></h2>
+  <h2><svg class="m7-icon" data-icon="gift" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14" /><path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /><path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /><rect x="3" y="7" width="18" height="4" rx="1" /></svg><svg class="m7-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14" /> <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /> <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /> <rect x="3" y="7" width="18" height="4" rx="1" /></svg><span data-t="ctaH">Sock-Anchor App unterstützen</span></h2>
   <p class="lead" data-t="ctaT"></p>
   <a class="btn" href="https://buy.stripe.com/6oU7sN66y6Uc1DH6UQes002" target="_blank" rel="noopener noreferrer" data-t="ctaB"></a>
   <p class="fine" data-t="fine"></p>
